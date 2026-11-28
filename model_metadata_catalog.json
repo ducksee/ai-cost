@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-11-28T07:50:27.608518+00:00",
+  "generatedAt": "2026-11-28T20:04:12.748583+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -12647,7 +12647,7 @@
       "family": "qwen3-5",
       "inputCostPerMillionUSD": 0.17,
       "outputCostPerMillionUSD": 0.25,
-      "cacheReadCostPerMillionUSD": 0.0765,
+      "cacheReadCostPerMillionUSD": 0.069,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language des · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
