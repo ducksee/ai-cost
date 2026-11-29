@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-11-28T20:04:12.748583+00:00",
+  "generatedAt": "2026-11-29T07:28:47.340591+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -8110,7 +8110,7 @@
       "family": "gpt-oss",
       "inputCostPerMillionUSD": 0.2,
       "outputCostPerMillionUSD": 0.3,
-      "cacheReadCostPerMillionUSD": 0.03,
+      "cacheReadCostPerMillionUSD": 0.0375,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for... · context=131072 · LiteLLM supports_reasoning, supports_function_calling, max_input=128000, max_output=128000",
       "brandAssetName": "codex",
@@ -9157,25 +9157,6 @@
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Jev Router picks the best model and reasoning effort for each request, balancing quality, speed, and cost. It runs on [Jev](https://openrouter.ai/~typesafe/jev-latest), TypeSafe's first System One model, and adapts as yo · context=1000000"
-    },
-    {
-      "id": "moonshotai/kimi-k2",
-      "displayName": "Kimi K2 0711",
-      "aliases": [
-        "moonshotai/kimi-k2",
-        "kimi-k2-0711",
-        "kimi-k2",
-        "vercel-ai-gateway/moonshotai/kimi-k2"
-      ],
-      "providerID": "kimi",
-      "family": "kimi-k2",
-      "inputCostPerMillionUSD": 0.55,
-      "outputCostPerMillionUSD": 2.2,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Kimi K2 Instruct is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32 billion active per forward pass. It is optimized for... · context=131072 · LiteLLM supports_function_calling, max_input=131072, max_output=16384",
-      "brandAssetName": "kimi",
-      "organizationName": "Kimi / MoonshotAI"
     },
     {
       "id": "kimi/kimi-k2-0711-preview",
@@ -12647,7 +12628,7 @@
       "family": "qwen3-5",
       "inputCostPerMillionUSD": 0.17,
       "outputCostPerMillionUSD": 0.25,
-      "cacheReadCostPerMillionUSD": 0.069,
+      "cacheReadCostPerMillionUSD": 0.068,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language des · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
