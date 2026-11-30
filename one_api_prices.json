@@ -13030,8 +13030,8 @@
     "model": "~deepseek/deepseek-v4-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.02266,
-    "output": 0.06798
+    "input": 0.0228,
+    "output": 0.135
   },
   {
     "model": "~google/gemini-flash-latest",
@@ -13114,8 +13114,8 @@
     "model": "~z-ai/glm-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.03495,
-    "output": 0.7
+    "input": 0.0349,
+    "output": 0.66
   },
   {
     "model": "gemini-1.5-flash",
