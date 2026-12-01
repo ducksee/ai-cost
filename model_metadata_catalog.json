@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-11-30T08:24:23.496495+00:00",
+  "generatedAt": "2026-12-01T02:05:07.133553+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -1570,31 +1570,6 @@
       "organizationName": "Anthropic"
     },
     {
-      "id": "anthropic/claude-sonnet-4.5:batch",
-      "displayName": "Claude Sonnet 4.5 (batch)",
-      "aliases": [
-        "anthropic/claude-sonnet-4.5:batch",
-        "anthropic/claude-4.5-sonnet-20250929",
-        "anthropic/claude-4-5-sonnet-20250929",
-        "claude-sonnet-4.5-(batch)",
-        "claude-sonnet-4-5-(batch)",
-        "claude-4.5-sonnet-(batch)",
-        "claude-4-5-sonnet-(batch)",
-        "claude-sonnet-4.5:batch",
-        "claude-4.5-sonnet:batch",
-        "claude-4-5-sonnet:batch"
-      ],
-      "providerID": "claude",
-      "family": "claude-sonnet",
-      "inputCostPerMillionUSD": 1.5,
-      "outputCostPerMillionUSD": 7.5,
-      "cacheReadCostPerMillionUSD": 0.15,
-      "cacheWriteCostPerMillionUSD": 1.875,
-      "notes": "Claude Sonnet 4.5 is Anthropic’s most advanced Sonnet model to date, optimized for real-world agents and coding workflows. It delivers state-of-the-art performance on coding benchmarks such as SWE-bench Verified, with... · context=1000000",
-      "brandAssetName": "claude",
-      "organizationName": "Claude"
-    },
-    {
       "id": "claude/claude-sonnet-4.5-200k",
       "displayName": "Claude Sonnet 4.5 >200k",
       "aliases": [
@@ -2075,9 +2050,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-flash",
-      "inputCostPerMillionUSD": 0.036,
-      "outputCostPerMillionUSD": 0.5,
-      "cacheReadCostPerMillionUSD": 0.01,
+      "inputCostPerMillionUSD": 0.02,
+      "outputCostPerMillionUSD": 0.2,
+      "cacheReadCostPerMillionUSD": 0.001,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Flash family. · context=1048576"
     },
@@ -3900,7 +3875,7 @@
         "google/gemini-4-neon",
         "google/gemini-4-neon-20261118",
         "gemini-4-neon",
-        "gemini/gemini-4-neon"
+        "perplexity/google/gemini-4-neon"
       ],
       "providerID": "gemini",
       "family": "gemini-4",
@@ -3908,7 +3883,7 @@
       "outputCostPerMillionUSD": 15,
       "cacheReadCostPerMillionUSD": 0.15,
       "cacheWriteCostPerMillionUSD": 0.083333,
-      "notes": "Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic work. It is suited for repository and terminal coding, web... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576, reasoning_output_pricing · Direct vendor pricing with cached-input tier from llm-prices",
+      "notes": "Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic work. It is suited for repository and terminal coding, web... · context=1048576 · Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
     },
@@ -3918,7 +3893,8 @@
       "aliases": [
         "gemini-4-neon",
         "google/gemini-4-neon",
-        "gemini/gemini-4-neon"
+        "gemini/gemini-4-neon",
+        "perplexity/google/gemini-4-neon"
       ],
       "providerID": "gemini",
       "family": "gemini-4",
@@ -3926,7 +3902,7 @@
       "outputCostPerMillionUSD": 15,
       "cacheReadCostPerMillionUSD": 0.15,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576, reasoning_output_pricing",
+      "notes": "Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
     },
@@ -3950,6 +3926,21 @@
       "organizationName": "Gemini CLI"
     },
     {
+      "id": "~google/gemini-carbon-latest",
+      "displayName": "Gemini Carbon Latest",
+      "aliases": [
+        "~google/gemini-carbon-latest",
+        "gemini-carbon-latest"
+      ],
+      "providerID": "~google",
+      "family": "gemini-carbon",
+      "inputCostPerMillionUSD": 2.0,
+      "outputCostPerMillionUSD": 10.0,
+      "cacheReadCostPerMillionUSD": 0.1,
+      "cacheWriteCostPerMillionUSD": 0.1875,
+      "notes": "This model always redirects to the latest model in the Gemini Carbon family. · context=1048576"
+    },
+    {
       "id": "~google/gemini-flash-latest",
       "displayName": "Gemini Flash Latest",
       "aliases": [
@@ -3964,6 +3955,36 @@
       "cacheReadCostPerMillionUSD": 0.075,
       "cacheWriteCostPerMillionUSD": 0.083333,
       "notes": "This model always redirects to the latest model in the Gemini Flash family. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=65536, reasoning_output_pricing"
+    },
+    {
+      "id": "~google/gemini-hydrogen-latest",
+      "displayName": "Gemini Hydrogen Latest",
+      "aliases": [
+        "~google/gemini-hydrogen-latest",
+        "gemini-hydrogen-latest"
+      ],
+      "providerID": "~google",
+      "family": "gemini-hydrogen",
+      "inputCostPerMillionUSD": 1.5,
+      "outputCostPerMillionUSD": 7.5,
+      "cacheReadCostPerMillionUSD": 0.075,
+      "cacheWriteCostPerMillionUSD": 0.083333,
+      "notes": "This model always redirects to the latest model in the Gemini Hydrogen family. · context=1048576"
+    },
+    {
+      "id": "~google/gemini-neon-latest",
+      "displayName": "Gemini Neon Latest",
+      "aliases": [
+        "~google/gemini-neon-latest",
+        "gemini-neon-latest"
+      ],
+      "providerID": "~google",
+      "family": "gemini-neon",
+      "inputCostPerMillionUSD": 3.0,
+      "outputCostPerMillionUSD": 15.0,
+      "cacheReadCostPerMillionUSD": 0.15,
+      "cacheWriteCostPerMillionUSD": 0.083333,
+      "notes": "This model always redirects to the latest model in the Gemini Neon family. · context=1048576"
     },
     {
       "id": "google/gemini-omni-1.1-flash",
@@ -4076,7 +4097,7 @@
       "family": "gemma-3",
       "inputCostPerMillionUSD": 0.08,
       "outputCostPerMillionUSD": 0.16,
-      "cacheReadCostPerMillionUSD": null,
+      "cacheReadCostPerMillionUSD": 0.04,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilitie · context=131072 · LiteLLM supports_function_calling, max_input=131072, max_output=131072",
       "brandAssetName": "gemini",
@@ -7652,8 +7673,8 @@
         "openai/gpt-6-2-astra-20261117",
         "gpt-6.2-astra",
         "gpt-6-2-astra",
-        "perplexity/openai/gpt-6.2-astra",
-        "perplexity/openai/gpt-6-2-astra"
+        "azure-ai/gpt-6.2-astra",
+        "azure-ai/gpt-6-2-astra"
       ],
       "providerID": "codex",
       "family": "gpt-6",
@@ -7661,7 +7682,7 @@
       "outputCostPerMillionUSD": 40,
       "cacheReadCostPerMillionUSD": 0.4,
       "cacheWriteCostPerMillionUSD": 10.0,
-      "notes": "GPT-6.2 Astra is the flagship model in the GPT-6.2 series from OpenAI, built for the hardest projects. It is suited for real-world engineering, professional work and scientific research, with stronger... · context=1050000 · LiteLLM supports_function_calling · Direct vendor pricing with cached-input tier from llm-prices",
+      "notes": "GPT-6.2 Astra is the flagship model in the GPT-6.2 series from OpenAI, built for the hardest projects. It is suited for real-world engineering, professional work and scientific research, with stronger... · context=1050000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=922000, max_output=128000 · Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "codex",
       "organizationName": "Codex"
     },
@@ -7767,8 +7788,8 @@
         "codex/gpt-6-2-astra",
         "gpt-6.2-astra-≤272k",
         "gpt-6-2-astra-≤272k",
-        "perplexity/openai/gpt-6.2-astra",
-        "perplexity/openai/gpt-6-2-astra"
+        "azure-ai/gpt-6.2-astra",
+        "azure-ai/gpt-6-2-astra"
       ],
       "providerID": "codex",
       "family": "gpt-6",
@@ -7776,7 +7797,7 @@
       "outputCostPerMillionUSD": 40,
       "cacheReadCostPerMillionUSD": 0.4,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_function_calling",
+      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=922000, max_output=128000",
       "brandAssetName": "codex",
       "organizationName": "Codex"
     },
@@ -7790,8 +7811,8 @@
         "openai/gpt-6-2-sol-20261117",
         "gpt-6.2-sol",
         "gpt-6-2-sol",
-        "perplexity/openai/gpt-6.2-sol",
-        "perplexity/openai/gpt-6-2-sol"
+        "azure-ai/gpt-6.2-sol",
+        "azure-ai/gpt-6-2-sol"
       ],
       "providerID": "codex",
       "family": "gpt-6",
@@ -7799,7 +7820,7 @@
       "outputCostPerMillionUSD": 10,
       "cacheReadCostPerMillionUSD": 0.1,
       "cacheWriteCostPerMillionUSD": 2.5,
-      "notes": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited... · context=1050000 · LiteLLM supports_function_calling · Direct vendor pricing with cached-input tier from llm-prices",
+      "notes": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited... · context=1050000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=922000, max_output=128000 · Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "codex",
       "organizationName": "Codex"
     },
@@ -7905,8 +7926,8 @@
         "codex/gpt-6-2-sol",
         "gpt-6.2-sol-≤272k",
         "gpt-6-2-sol-≤272k",
-        "perplexity/openai/gpt-6.2-sol",
-        "perplexity/openai/gpt-6-2-sol"
+        "azure-ai/gpt-6.2-sol",
+        "azure-ai/gpt-6-2-sol"
       ],
       "providerID": "codex",
       "family": "gpt-6",
@@ -7914,7 +7935,7 @@
       "outputCostPerMillionUSD": 10,
       "cacheReadCostPerMillionUSD": 0.1,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_function_calling",
+      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=922000, max_output=128000",
       "brandAssetName": "codex",
       "organizationName": "Codex"
     },
@@ -9045,15 +9066,16 @@
       "aliases": [
         "thinkingmachines/inkling-2-mini",
         "thinkingmachines/inkling-2-mini-20261120",
-        "inkling-2-mini"
+        "inkling-2-mini",
+        "fireworks-ai/accounts/fireworks/models/inkling-2-mini"
       ],
       "providerID": "thinkingmachines",
       "family": "inkling-2",
-      "inputCostPerMillionUSD": 0.06,
-      "outputCostPerMillionUSD": 0.24,
-      "cacheReadCostPerMillionUSD": 0.012,
+      "inputCostPerMillionUSD": 0.15,
+      "outputCostPerMillionUSD": 0.5,
+      "cacheReadCostPerMillionUSD": 0.015,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared... · context=1048576"
+      "notes": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1040000"
     },
     {
       "id": "thinkingmachines/inkling-2-small",
@@ -9318,7 +9340,7 @@
       "family": "kimi-k2",
       "inputCostPerMillionUSD": 0.95,
       "outputCostPerMillionUSD": 4,
-      "cacheReadCostPerMillionUSD": 0.12,
+      "cacheReadCostPerMillionUSD": 0.15,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "MoonshotAI: Kimi K2.7 Code is a coding-focused model in Moonshot AI's Kimi K2 family, built to complete end-to-end programming tasks reliably over long contexts. It uses a native multimodal mixture-of-experts... · context=262144 · LiteLLM supports_reasoning, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "kimi",
@@ -9512,6 +9534,21 @@
       "notes": "This model always redirects to the latest model in the Kimi family. · context=1048576"
     },
     {
+      "id": "~moonshotai/kimi-pro-latest",
+      "displayName": "Kimi Pro Latest",
+      "aliases": [
+        "~moonshotai/kimi-pro-latest",
+        "kimi-pro-latest"
+      ],
+      "providerID": "~moonshotai",
+      "family": "kimi-pro",
+      "inputCostPerMillionUSD": 0.2403,
+      "outputCostPerMillionUSD": 8.1523,
+      "cacheReadCostPerMillionUSD": 0.2,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "This model always redirects to the latest model in the Kimi Pro family. · context=1048576"
+    },
+    {
       "id": "liquid/lfm-2.5-24b-a2b",
       "displayName": "LFM2.5-24B-A2B",
       "aliases": [
@@ -9623,6 +9660,25 @@
       "cacheReadCostPerMillionUSD": 0.015,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total. · context=1048576"
+    },
+    {
+      "id": "inclusionai/ling-3.2-air",
+      "displayName": "Ling 3.2 Air",
+      "aliases": [
+        "inclusionai/ling-3.2-air",
+        "inclusionai/ling-3-2-air",
+        "inclusionai/ling-3.2-air-20261125",
+        "inclusionai/ling-3-2-air-20261125",
+        "ling-3.2-air",
+        "ling-3-2-air"
+      ],
+      "providerID": "inclusionai",
+      "family": "ling-3",
+      "inputCostPerMillionUSD": 0.5,
+      "outputCostPerMillionUSD": 1.0,
+      "cacheReadCostPerMillionUSD": 0.05,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybr · context=262144"
     },
     {
       "id": "inclusionai/ling-3.2-flash",
@@ -10664,41 +10720,6 @@
       "notes": "LiteLLM max_input=32000, max_output=8192"
     },
     {
-      "id": "moondream/moondream3-preview",
-      "displayName": "Moondream 3 Preview",
-      "aliases": [
-        "moondream/moondream3-preview",
-        "moondream/moondream3-preview-20261013",
-        "moondream-3-preview",
-        "moondream3-preview"
-      ],
-      "providerID": "moondream",
-      "family": "moondream3-preview",
-      "inputCostPerMillionUSD": 0.3,
-      "outputCostPerMillionUSD": 2.5,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Moondream 3 Preview is a vision-language model from Moondream with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and visual reasoning over images, with... · context=32000"
-    },
-    {
-      "id": "moondream/moondream3.1-9b-a2b",
-      "displayName": "Moondream 3.1",
-      "aliases": [
-        "moondream/moondream3.1-9b-a2b",
-        "moondream/moondream3.1-9b-a2b-20261013",
-        "moondream-3.1",
-        "moondream-3-1",
-        "moondream3.1-9b-a2b"
-      ],
-      "providerID": "moondream",
-      "family": "moondream3-1",
-      "inputCostPerMillionUSD": 0.3,
-      "outputCostPerMillionUSD": 2.5,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Moondream 3.1 is a vision-language model from Moondream, the successor to Moondream 3 Preview, with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and... · context=32000"
-    },
-    {
       "id": "morph/morph-v3-fast",
       "displayName": "Morph V3 Fast",
       "aliases": [
@@ -11492,54 +11513,6 @@
       "notes": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video... · context=1000000",
       "brandAssetName": "nvidia",
       "organizationName": "Nvidia"
-    },
-    {
-      "id": "nex-agi/nex-n2.5-mini",
-      "displayName": "Nex-N2.5-Mini",
-      "aliases": [
-        "nex-agi/nex-n2.5-mini",
-        "nex-agi/nex-n2.5-mini-20260908",
-        "nex-n2.5-mini"
-      ],
-      "providerID": "nex-agi",
-      "family": "nex-n2",
-      "inputCostPerMillionUSD": 0.025,
-      "outputCostPerMillionUSD": 0.1,
-      "cacheReadCostPerMillionUSD": 0.0025,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file... · context=262144"
-    },
-    {
-      "id": "nex-agi/nex-n2.5-pro",
-      "displayName": "Nex-N2.5-Pro",
-      "aliases": [
-        "nex-agi/nex-n2.5-pro",
-        "nex-agi/nex-n2.5-pro-20260907",
-        "nex-n2.5-pro"
-      ],
-      "providerID": "nex-agi",
-      "family": "nex-n2",
-      "inputCostPerMillionUSD": 0.075,
-      "outputCostPerMillionUSD": 0.25,
-      "cacheReadCostPerMillionUSD": 0.015,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file... · context=262144"
-    },
-    {
-      "id": "nex-agi/nex-n2.6",
-      "displayName": "Nex-N2.6",
-      "aliases": [
-        "nex-agi/nex-n2.6",
-        "nex-agi/nex-n2.6-20261110",
-        "nex-n2.6"
-      ],
-      "providerID": "nex-agi",
-      "family": "nex-n2",
-      "inputCostPerMillionUSD": 0.12,
-      "outputCostPerMillionUSD": 0.4,
-      "cacheReadCostPerMillionUSD": 0.024,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Nex-N2.6 is an agentic model from Nex AGI, built on [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash-BF16) with about 321B parameters. It is suited for computer use, coding, and long-horizon tasks that involv · context=262144"
     },
     {
       "id": "amazon/nova-2-lite-v1",
@@ -12567,7 +12540,7 @@
       "family": "qwen3-5",
       "inputCostPerMillionUSD": 0.17,
       "outputCostPerMillionUSD": 0.25,
-      "cacheReadCostPerMillionUSD": 0.0765,
+      "cacheReadCostPerMillionUSD": 0.074,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language des · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
@@ -13378,6 +13351,25 @@
       "organizationName": "StepFun"
     },
     {
+      "id": "stepfun/step-5",
+      "displayName": "Step 5",
+      "aliases": [
+        "stepfun/step-5",
+        "stepfun/step-5-20261130",
+        "stepfun/step-5.20261130",
+        "step-5"
+      ],
+      "providerID": "stepfun",
+      "family": "step-5",
+      "inputCostPerMillionUSD": 1.0,
+      "outputCostPerMillionUSD": 2.7,
+      "cacheReadCostPerMillionUSD": 0.1,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it... · context=1000000",
+      "brandAssetName": "stepfun",
+      "organizationName": "StepFun"
+    },
+    {
       "id": "stepfun/step-5-preview",
       "displayName": "Step 5 Preview",
       "aliases": [
@@ -13392,7 +13384,7 @@
       "outputCostPerMillionUSD": 2.7,
       "cacheReadCostPerMillionUSD": 0.1,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional... · context=1000000 · LiteLLM supports_function_calling, max_output=1048576",
+      "notes": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional... · context=262144 · LiteLLM supports_function_calling, max_output=1048576",
       "brandAssetName": "stepfun",
       "organizationName": "StepFun"
     },
