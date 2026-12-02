@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T02:05:08.330171Z",
+  "updatedAt": "2026-12-02T02:32:15.821294Z",
   "files": {
     "provider": {
       "path": "provider_metadata_catalog.json",
@@ -9,14 +9,14 @@
     },
     "model": {
       "path": "model_metadata_catalog.json",
-      "sha256": "01120f9e98490ae2d184323fc9e64c5c2feb8e399d2ff9fdc9775d3685266379",
-      "modelCount": 664
+      "sha256": "8f3772bc07816fd7ec51f72d6ebac1c5d824ec0759a3492032482bc270ba4912",
+      "modelCount": 662
     },
     "oneApiPrices": {
       "path": "one_api_prices.json",
       "format": "MartialBE one-api prices.json; ratio = USD per 1M tokens / 2",
-      "sha256": "87e80a9e48184484024ef9aff85f02d683221aec874ecd0feb9ffa4f74a53387",
-      "priceCount": 2304
+      "sha256": "388eda7fea8e49a481281a7aaf6b4d0f676ffc855362f4438b13adc55c7416bc",
+      "priceCount": 2307
     }
   }
 }

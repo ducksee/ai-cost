@@ -7553,6 +7553,13 @@
     "output": 0
   },
   {
+    "model": "amazon/amazon-ergo",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.5,
+    "output": 1.5
+  },
+  {
     "model": "amazon/amazon-nova-lite",
     "type": "tokens",
     "channel_type": 20,
@@ -7579,6 +7586,13 @@
     "channel_type": 20,
     "input": 0.4,
     "output": 1.6
+  },
+  {
+    "model": "amazon/ergo-1.0",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.5,
+    "output": 1.5
   },
   {
     "model": "amazon/nova-2-lite-v1",
@@ -9306,8 +9320,8 @@
     "model": "google/gemini-4-argon:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.5,
-    "output": 2.5
+    "input": 1.0,
+    "output": 5.0
   },
   {
     "model": "google/gemini-4-carbon",
@@ -9320,8 +9334,8 @@
     "model": "google/gemini-4-carbon:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.5,
-    "output": 2.5
+    "input": 1.0,
+    "output": 5.0
   },
   {
     "model": "google/gemini-4-hydrogen",
@@ -11287,15 +11301,15 @@
     "model": "openai/gpt-5.6-sol-pro:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 1.0,
-    "output": 5.0
+    "input": 1.25,
+    "output": 7.5
   },
   {
     "model": "openai/gpt-5.6-sol:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 1.0,
-    "output": 5.0
+    "input": 1.25,
+    "output": 7.5
   },
   {
     "model": "openai/gpt-5.6-terra",
@@ -12257,6 +12271,13 @@
     "output": 0
   },
   {
+    "model": "scaledown/toolcall:free",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0,
+    "output": 0
+  },
+  {
     "model": "snowflake/arctic-embed-l",
     "type": "tokens",
     "channel_type": 20,
@@ -13045,7 +13066,7 @@
     "type": "tokens",
     "channel_type": 20,
     "input": 0.04995,
-    "output": 2.5
+    "output": 2.2
   },
   {
     "model": "~deepseek/deepseek-v4-flash-latest",
@@ -13058,8 +13079,8 @@
     "model": "~google/gemini-carbon-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 1.0,
-    "output": 5.0
+    "input": 2.0,
+    "output": 10.0
   },
   {
     "model": "~google/gemini-flash-latest",

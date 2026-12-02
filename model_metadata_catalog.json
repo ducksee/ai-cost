@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-01T02:05:07.133553+00:00",
+  "generatedAt": "2026-12-02T02:32:15.012183+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -115,6 +115,45 @@
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Aion-RP-Llama-3.1-8B ranks the highest in the character evaluation portion of the RPBench-Auto benchmark, a roleplaying-specific variant of Arena-Hard-Auto, where LLMs evaluate each other’s responses. It is a fine-tuned  · context=32768"
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "displayName": "Amazon Ergo",
+      "aliases": [
+        "amazon/ergo-1.0",
+        "amazon/ergo-1-0",
+        "amazon/ergo-1.0-20261201",
+        "amazon/ergo-1-0-20261201",
+        "amazon-ergo",
+        "ergo-1.0",
+        "ergo-1-0"
+      ],
+      "providerID": "amazon",
+      "family": "ergo-1",
+      "inputCostPerMillionUSD": 1,
+      "outputCostPerMillionUSD": 3,
+      "cacheReadCostPerMillionUSD": 0.03,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights... · context=1048576 · Direct vendor pricing with cached-input tier from llm-prices",
+      "brandAssetName": "amazon",
+      "organizationName": "Amazon"
+    },
+    {
+      "id": "amazon/amazon-ergo",
+      "displayName": "Amazon Ergo",
+      "aliases": [
+        "amazon-ergo",
+        "amazon/amazon-ergo"
+      ],
+      "providerID": "amazon",
+      "family": "amazon-ergo",
+      "inputCostPerMillionUSD": 1,
+      "outputCostPerMillionUSD": 3,
+      "cacheReadCostPerMillionUSD": 0.03,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Direct vendor pricing with cached-input tier from llm-prices",
+      "brandAssetName": "amazon",
+      "organizationName": "Amazon"
     },
     {
       "id": "amazon/amazon-nova-lite",
@@ -2067,7 +2106,7 @@
       "providerID": "~deepseek",
       "family": "deepseek-pro",
       "inputCostPerMillionUSD": 0.0999,
-      "outputCostPerMillionUSD": 5.0,
+      "outputCostPerMillionUSD": 4.4,
       "cacheReadCostPerMillionUSD": 0.0999,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Pro family. · context=1048576"
@@ -2797,27 +2836,6 @@
       "organizationName": "Google"
     },
     {
-      "id": "google/gemini-2.5-flash",
-      "displayName": "Gemini 2.5 Flash",
-      "aliases": [
-        "google/gemini-2.5-flash",
-        "google/gemini-2-5-flash",
-        "gemini-2.5-flash",
-        "gemini-2-5-flash",
-        "deepinfra/google/gemini-2.5-flash",
-        "deepinfra/google/gemini-2-5-flash"
-      ],
-      "providerID": "gemini",
-      "family": "gemini-2",
-      "inputCostPerMillionUSD": 0.3,
-      "outputCostPerMillionUSD": 2.5,
-      "cacheReadCostPerMillionUSD": 0.03,
-      "cacheWriteCostPerMillionUSD": 0.083333,
-      "notes": "Gemini 2.5 Flash is Google's state-of-the-art workhorse model, specifically designed for advanced reasoning, coding, mathematics, and scientific tasks. It includes built-in \"thinking\" capabilities, enabling it to provide · context=1048576 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=1000000, max_output=1000000 · Direct vendor pricing with cached-input tier from llm-prices",
-      "brandAssetName": "gemini",
-      "organizationName": "Google"
-    },
-    {
       "id": "gemini/gemini-2.5-flash",
       "displayName": "Gemini 2.5 Flash",
       "aliases": [
@@ -2903,27 +2921,6 @@
       "cacheReadCostPerMillionUSD": 0.01,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=65536, reasoning_output_pricing",
-      "brandAssetName": "gemini",
-      "organizationName": "Google"
-    },
-    {
-      "id": "google/gemini-2.5-pro",
-      "displayName": "Gemini 2.5 Pro",
-      "aliases": [
-        "google/gemini-2.5-pro",
-        "google/gemini-2-5-pro",
-        "gemini-2.5-pro",
-        "gemini-2-5-pro",
-        "deepinfra/google/gemini-2.5-pro",
-        "deepinfra/google/gemini-2-5-pro"
-      ],
-      "providerID": "gemini",
-      "family": "gemini-2",
-      "inputCostPerMillionUSD": 1.25,
-      "outputCostPerMillionUSD": 10,
-      "cacheReadCostPerMillionUSD": 0.125,
-      "cacheWriteCostPerMillionUSD": 0.375,
-      "notes": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced a · context=1048576 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=1000000, max_output=1000000 · Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "gemini",
       "organizationName": "Google"
     },
@@ -3711,7 +3708,7 @@
       "inputCostPerMillionUSD": 4,
       "outputCostPerMillionUSD": 20,
       "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": 0.1875,
+      "cacheWriteCostPerMillionUSD": 0.375,
       "notes": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across... · context=1048576 · LiteLLM supports_function_calling · Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
@@ -3746,10 +3743,10 @@
       ],
       "providerID": "gemini",
       "family": "gemini-4",
-      "inputCostPerMillionUSD": 1.0,
-      "outputCostPerMillionUSD": 5.0,
-      "cacheReadCostPerMillionUSD": 0.05,
-      "cacheWriteCostPerMillionUSD": 0.1875,
+      "inputCostPerMillionUSD": 2.0,
+      "outputCostPerMillionUSD": 10.0,
+      "cacheReadCostPerMillionUSD": 0.1,
+      "cacheWriteCostPerMillionUSD": 0.375,
       "notes": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across... · context=1048576",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
@@ -3768,7 +3765,7 @@
       "inputCostPerMillionUSD": 4,
       "outputCostPerMillionUSD": 20,
       "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": 0.1875,
+      "cacheWriteCostPerMillionUSD": 0.375,
       "notes": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode... · context=1048576 · LiteLLM supports_function_calling · Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
@@ -3803,10 +3800,10 @@
       ],
       "providerID": "gemini",
       "family": "gemini-4",
-      "inputCostPerMillionUSD": 1.0,
-      "outputCostPerMillionUSD": 5.0,
-      "cacheReadCostPerMillionUSD": 0.05,
-      "cacheWriteCostPerMillionUSD": 0.1875,
+      "inputCostPerMillionUSD": 2.0,
+      "outputCostPerMillionUSD": 10.0,
+      "cacheReadCostPerMillionUSD": 0.1,
+      "cacheWriteCostPerMillionUSD": 0.375,
       "notes": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode... · context=1048576",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
@@ -3934,10 +3931,10 @@
       ],
       "providerID": "~google",
       "family": "gemini-carbon",
-      "inputCostPerMillionUSD": 2.0,
-      "outputCostPerMillionUSD": 10.0,
-      "cacheReadCostPerMillionUSD": 0.1,
-      "cacheWriteCostPerMillionUSD": 0.1875,
+      "inputCostPerMillionUSD": 4.0,
+      "outputCostPerMillionUSD": 20.0,
+      "cacheReadCostPerMillionUSD": 0.2,
+      "cacheWriteCostPerMillionUSD": 0.375,
       "notes": "This model always redirects to the latest model in the Gemini Carbon family. · context=1048576"
     },
     {
@@ -4044,7 +4041,7 @@
       "inputCostPerMillionUSD": 2.0,
       "outputCostPerMillionUSD": 12.0,
       "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": 0.1875,
+      "cacheWriteCostPerMillionUSD": 0.375,
       "notes": "This model always redirects to the latest model in the Gemini Pro family. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=65536"
     },
     {
@@ -4116,7 +4113,7 @@
       "family": "gemma-3",
       "inputCostPerMillionUSD": 0.05,
       "outputCostPerMillionUSD": 0.1,
-      "cacheReadCostPerMillionUSD": 0.02,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilitie · context=131072 · LiteLLM supports_function_calling, max_input=131072, max_output=131072",
       "brandAssetName": "gemini",
@@ -5402,23 +5399,6 @@
       "cacheReadCostPerMillionUSD": 1.25,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "[GPT-5](https://openrouter.ai/openai/gpt-5) Image combines OpenAI's GPT-5 model with state-of-the-art image generation capabilities. It offers major improvements in reasoning, code quality, and user experience while inco · context=400000",
-      "brandAssetName": "codex",
-      "organizationName": "Codex"
-    },
-    {
-      "id": "openai/gpt-5-image-mini",
-      "displayName": "GPT-5 Image Mini",
-      "aliases": [
-        "openai/gpt-5-image-mini",
-        "gpt-5-image-mini"
-      ],
-      "providerID": "codex",
-      "family": "gpt-5",
-      "inputCostPerMillionUSD": 2.5,
-      "outputCostPerMillionUSD": 2.0,
-      "cacheReadCostPerMillionUSD": 0.25,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "GPT-5 Image Mini combines OpenAI's advanced language capabilities, powered by [GPT-5 Mini](https://openrouter.ai/openai/gpt-5-mini), with GPT Image 1 Mini for efficient image generation. This natively multimodal model fe · context=400000",
       "brandAssetName": "codex",
       "organizationName": "Codex"
     },
@@ -6783,7 +6763,7 @@
       "inputCostPerMillionUSD": 4.0,
       "outputCostPerMillionUSD": 20.0,
       "cacheReadCostPerMillionUSD": 0.4,
-      "cacheWriteCostPerMillionUSD": 5.0,
+      "cacheWriteCostPerMillionUSD": 6.25,
       "notes": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks... · context=1050000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=922000, max_output=128000 · Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "codex",
       "organizationName": "Codex"
@@ -6803,10 +6783,10 @@
       ],
       "providerID": "codex",
       "family": "gpt-5",
-      "inputCostPerMillionUSD": 2.0,
-      "outputCostPerMillionUSD": 10.0,
-      "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": 2.5,
+      "inputCostPerMillionUSD": 2.5,
+      "outputCostPerMillionUSD": 15.0,
+      "cacheReadCostPerMillionUSD": 0.25,
+      "cacheWriteCostPerMillionUSD": 3.125,
       "notes": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks... · context=1050000",
       "brandAssetName": "codex",
       "organizationName": "Codex"
@@ -6852,7 +6832,7 @@
       "inputCostPerMillionUSD": 5.4,
       "outputCostPerMillionUSD": 27.0,
       "cacheReadCostPerMillionUSD": 0.675,
-      "cacheWriteCostPerMillionUSD": 5.0,
+      "cacheWriteCostPerMillionUSD": 6.25,
       "notes": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode sp · context=1050000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1050000, max_output=128000",
       "brandAssetName": "codex",
       "organizationName": "Codex"
@@ -6872,10 +6852,10 @@
       ],
       "providerID": "codex",
       "family": "gpt-5",
-      "inputCostPerMillionUSD": 2.0,
-      "outputCostPerMillionUSD": 10.0,
-      "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": 2.5,
+      "inputCostPerMillionUSD": 2.5,
+      "outputCostPerMillionUSD": 15.0,
+      "cacheReadCostPerMillionUSD": 0.25,
+      "cacheWriteCostPerMillionUSD": 3.125,
       "notes": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode sp · context=1050000",
       "brandAssetName": "codex",
       "organizationName": "Codex"
@@ -8075,7 +8055,7 @@
       "family": "gpt-oss",
       "inputCostPerMillionUSD": 0.15,
       "outputCostPerMillionUSD": 0.6,
-      "cacheReadCostPerMillionUSD": 0.05,
+      "cacheReadCostPerMillionUSD": 0.03,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward  · context=131072 · LiteLLM supports_function_calling, max_input=131072, max_output=131072",
       "brandAssetName": "codex",
@@ -8112,7 +8092,7 @@
       "family": "gpt-oss",
       "inputCostPerMillionUSD": 0.2,
       "outputCostPerMillionUSD": 0.3,
-      "cacheReadCostPerMillionUSD": 0.0375,
+      "cacheReadCostPerMillionUSD": 0.09,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for... · context=131072 · LiteLLM supports_reasoning, supports_function_calling, max_input=128000, max_output=128000",
       "brandAssetName": "codex",
@@ -9013,7 +8993,7 @@
         "tencent/hy4-flash",
         "tencent/hy4-flash-20261116",
         "hy4-flash",
-        "fireworks-ai/accounts/fireworks/models/hy4-flash"
+        "gmi/tencent/hy4-flash"
       ],
       "providerID": "tencent",
       "family": "hy4-flash",
@@ -9021,7 +9001,7 @@
       "outputCostPerMillionUSD": 0.281,
       "cacheReadCostPerMillionUSD": 0.003,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agen · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=524288",
+      "notes": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agen · context=1048576 · LiteLLM max_input=1000000",
       "brandAssetName": "tencent",
       "organizationName": "Tencent"
     },
@@ -9075,7 +9055,7 @@
       "outputCostPerMillionUSD": 0.5,
       "cacheReadCostPerMillionUSD": 0.015,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1040000"
+      "notes": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576"
     },
     {
       "id": "thinkingmachines/inkling-2-small",
@@ -9775,23 +9755,6 @@
       "notes": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to... · context=131072",
       "brandAssetName": "meta",
       "organizationName": "Meta"
-    },
-    {
-      "id": "sao10k/l3.1-euryale-70b",
-      "displayName": "Llama 3.1 Euryale 70B v2.2",
-      "aliases": [
-        "sao10k/l3.1-euryale-70b",
-        "llama-3.1-euryale-70b-v2.2",
-        "llama-3-1-euryale-70b-v2.2",
-        "l3.1-euryale-70b"
-      ],
-      "providerID": "sao10k",
-      "family": "l3-1",
-      "inputCostPerMillionUSD": 0.85,
-      "outputCostPerMillionUSD": 0.85,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Euryale L3.1 70B v2.2 is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k). It is the successor of [Euryale L3 70B v2.1](/models/sao10k/l3-euryale-70b). · context=131072"
     },
     {
       "id": "meta-llama/llama-3.2-3b-instruct",
@@ -11959,24 +11922,6 @@
       "notes": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data... · context=1048576"
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "displayName": "Particle-1 (free)",
-      "aliases": [
-        "particle-ai/particle-1:free",
-        "particle-ai/particle-1-20261027",
-        "particle-ai/particle-1.20261027",
-        "particle-1-(free)",
-        "particle-1:free"
-      ],
-      "providerID": "particle-ai",
-      "family": "particle-1",
-      "inputCostPerMillionUSD": 0.0,
-      "outputCostPerMillionUSD": 0.0,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data... · context=1048576"
-    },
-    {
       "id": "perceptron/perceptron-mk1",
       "displayName": "Perceptron Mk1",
       "aliases": [
@@ -12540,7 +12485,7 @@
       "family": "qwen3-5",
       "inputCostPerMillionUSD": 0.17,
       "outputCostPerMillionUSD": 0.25,
-      "cacheReadCostPerMillionUSD": 0.074,
+      "cacheReadCostPerMillionUSD": 0.0765,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language des · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
@@ -12580,7 +12525,7 @@
       "family": "qwen3-6",
       "inputCostPerMillionUSD": 0.15,
       "outputCostPerMillionUSD": 0.5,
-      "cacheReadCostPerMillionUSD": null,
+      "cacheReadCostPerMillionUSD": 0.025,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs... · context=262144 · LiteLLM supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
@@ -13452,6 +13397,23 @@
       "cacheReadCostPerMillionUSD": 0.04,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Ternary Bonsai 2 9B is PrismML’s compact, open-weight language model for conversational AI, reasoning, and tool use. Built on Qwen3.5, it uses ternary weights packed into 2 bits for efficient... · context=262144"
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "displayName": "Toolcall (free)",
+      "aliases": [
+        "scaledown/toolcall:free",
+        "scaledown/toolcall-20261201",
+        "toolcall-(free)",
+        "toolcall:free"
+      ],
+      "providerID": "scaledown",
+      "family": "toolcall-free",
+      "inputCostPerMillionUSD": 0.0,
+      "outputCostPerMillionUSD": 0.0,
+      "cacheReadCostPerMillionUSD": null,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool... · context=1000000"
     },
     {
       "id": "bytedance/ui-tars-1.5-7b",
