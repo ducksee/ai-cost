@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-02T02:32:15.012183+00:00",
+  "generatedAt": "2026-12-03T07:23:12.379431+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -243,7 +243,7 @@
         "openrouter/auto",
         "auto-router",
         "auto",
-        "fireworks-ai/accounts/fireworks/routers/auto"
+        "zoom-ai/auto"
       ],
       "providerID": "openrouter",
       "family": "auto",
@@ -251,7 +251,7 @@
       "outputCostPerMillionUSD": null,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Auto is OpenRouter’s flagship model router, built for general-purpose usage. It adapts to each request, choosing cost-optimal models and adjusting reasoning effort. It balances task difficulty, benchmark results, live pr · context=2000000 · LiteLLM supports_reasoning, supports_function_calling",
+      "notes": "Auto is OpenRouter’s flagship model router, built for general-purpose usage. It adapts to each request, choosing cost-optimal models and adjusting reasoning effort. It balances task difficulty, benchmark results, live pr · context=2000000",
       "brandAssetName": "openrouter",
       "organizationName": "OpenRouter"
     },
@@ -797,7 +797,7 @@
       "outputCostPerMillionUSD": 0.5,
       "cacheReadCostPerMillionUSD": 0.01,
       "cacheWriteCostPerMillionUSD": 0.125,
-      "notes": "Claude Haiku 5.5 is Anthropic's small, fast model for high-volume, cost-sensitive work such as summarization, subagents, and browser use. It succeeds Claude Haiku 4.5 with stronger coding, computer use, and... · context=1000000 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=128000, max_output=16000 · Direct vendor pricing with cached-input tier from llm-prices",
+      "notes": "Claude Haiku 5.5 is Anthropic's small, fast model for high-volume, cost-sensitive work such as summarization, subagents, and browser use. It succeeds Claude Haiku 4.5 with stronger coding, computer use, and... · context=1000000 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=936000, max_output=128000 · Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "claude",
       "organizationName": "Claude"
     },
@@ -878,7 +878,7 @@
       "outputCostPerMillionUSD": 0.5,
       "cacheReadCostPerMillionUSD": 0.01,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=128000, max_output=16000",
+      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=936000, max_output=128000",
       "brandAssetName": "claude",
       "organizationName": "Claude"
     },
@@ -2096,6 +2096,23 @@
       "notes": "This model always redirects to the latest model in the DeepSeek Flash family. · context=1048576"
     },
     {
+      "id": "~deepseek/deepseek-flash-latest:tee",
+      "displayName": "DeepSeek Flash Latest (TEE)",
+      "aliases": [
+        "~deepseek/deepseek-flash-latest:tee",
+        "~deepseek/deepseek-flash-latest",
+        "deepseek-flash-latest-(tee)",
+        "deepseek-flash-latest:tee"
+      ],
+      "providerID": "~deepseek",
+      "family": "deepseek-flash",
+      "inputCostPerMillionUSD": 0.3,
+      "outputCostPerMillionUSD": 1.2,
+      "cacheReadCostPerMillionUSD": 0.006,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "This model always redirects to the latest model in the DeepSeek Flash family. · context=1048576"
+    },
+    {
       "id": "~deepseek/deepseek-pro-latest",
       "displayName": "DeepSeek Pro Latest",
       "aliases": [
@@ -2105,9 +2122,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-pro",
-      "inputCostPerMillionUSD": 0.0999,
+      "inputCostPerMillionUSD": 0.2475,
       "outputCostPerMillionUSD": 4.4,
-      "cacheReadCostPerMillionUSD": 0.0999,
+      "cacheReadCostPerMillionUSD": 0.25,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Pro family. · context=1048576"
     },
@@ -2460,6 +2477,25 @@
       "organizationName": "DeepSeek"
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "displayName": "DeepSeek V4.1 Flash 1017 (TEE)",
+      "aliases": [
+        "deepseek/deepseek-v4.1-flash-1017:tee",
+        "deepseek/deepseek-v4.1-flash-20261017",
+        "deepseek-v4.1-flash-1017-(tee)",
+        "deepseek-v4.1-flash-1017:tee"
+      ],
+      "providerID": "deepseek",
+      "family": "deepseek-v4",
+      "inputCostPerMillionUSD": 0.3,
+      "outputCostPerMillionUSD": 1.2,
+      "cacheReadCostPerMillionUSD": 0.006,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model... · context=1048576",
+      "brandAssetName": "deepseek",
+      "organizationName": "DeepSeek"
+    },
+    {
       "id": "mistralai/devstral-2512",
       "displayName": "Devstral 2 2512",
       "aliases": [
@@ -2559,13 +2595,14 @@
       "notes": "Extract is a description-driven entity extraction model from ScaleDown. Instead of a fixed set of entity types, callers describe the fields they want in plain English through `provider.options.scaledown.entities`, and th · context=1000000"
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "displayName": "Flint (free)",
+      "id": "recursive/flint-v1.1:free",
+      "displayName": "Flint 1.1 (free)",
       "aliases": [
-        "recursive/flint-v1.0:free",
-        "recursive/flint-v1.0-20261021",
-        "flint-(free)",
-        "flint-v1.0:free"
+        "recursive/flint-v1.1:free",
+        "recursive/flint-v1.1-20261202",
+        "flint-1.1-(free)",
+        "flint-1-1-(free)",
+        "flint-v1.1:free"
       ],
       "providerID": "recursive",
       "family": "flint-v1",
@@ -2573,7 +2610,24 @@
       "outputCostPerMillionUSD": 0.0,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited... · context=262144"
+      "notes": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and... · context=262144"
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "displayName": "Flint Latest (free)",
+      "aliases": [
+        "~recursive/flint-latest:free",
+        "~recursive/flint-latest",
+        "flint-latest-(free)",
+        "flint-latest:free"
+      ],
+      "providerID": "~recursive",
+      "family": "flint-latest",
+      "inputCostPerMillionUSD": 0.0,
+      "outputCostPerMillionUSD": 0.0,
+      "cacheReadCostPerMillionUSD": null,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "This model always redirects to the latest model in the Flint family. · context=262144"
     },
     {
       "id": "openrouter/free",
@@ -3880,7 +3934,7 @@
       "outputCostPerMillionUSD": 15,
       "cacheReadCostPerMillionUSD": 0.15,
       "cacheWriteCostPerMillionUSD": 0.083333,
-      "notes": "Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic work. It is suited for repository and terminal coding, web... · context=1048576 · Direct vendor pricing with cached-input tier from llm-prices",
+      "notes": "Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic work. It is suited for repository and terminal coding, web... · context=1048576 · LiteLLM supports_function_calling · Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
     },
@@ -3899,7 +3953,7 @@
       "outputCostPerMillionUSD": 15,
       "cacheReadCostPerMillionUSD": 0.15,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Direct vendor pricing with cached-input tier from llm-prices",
+      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_function_calling",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
     },
@@ -4331,7 +4385,7 @@
       "outputCostPerMillionUSD": 2.2,
       "cacheReadCostPerMillionUSD": 0.12,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing comple · context=204800 · LiteLLM supports_prompt_caching, supports_function_calling, max_input=200000, max_output=200000",
+      "notes": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing comple · context=202752 · LiteLLM supports_prompt_caching, supports_function_calling, max_input=200000, max_output=200000",
       "brandAssetName": "zai",
       "organizationName": "ZAI"
     },
@@ -4520,6 +4574,27 @@
       "notes": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while... · context=1048576"
     },
     {
+      "id": "z-ai/glm-5.3-flash:tee",
+      "displayName": "GLM 5.3 Flash (TEE)",
+      "aliases": [
+        "z-ai/glm-5.3-flash:tee",
+        "z-ai/glm-5-3-flash:tee",
+        "z-ai/glm-5.3-flash-20260826",
+        "z-ai/glm-5-3-flash-20260826",
+        "glm-5.3-flash-(tee)",
+        "glm-5-3-flash-(tee)",
+        "glm-5.3-flash:tee",
+        "glm-5-3-flash:tee"
+      ],
+      "providerID": "z-ai",
+      "family": "glm-5",
+      "inputCostPerMillionUSD": 0.08,
+      "outputCostPerMillionUSD": 0.5,
+      "cacheReadCostPerMillionUSD": 0.012,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while... · context=1048576"
+    },
+    {
       "id": "z-ai/glm-5.3-flashx",
       "displayName": "GLM 5.3 FlashX",
       "aliases": [
@@ -4579,6 +4654,27 @@
       "notes": "GLM-5.3-Prime is the high-speed variant of Z.ai's GLM-5.3, inheriting its full capabilities while delivering 1.5–2× the output throughput through inference acceleration. It supports text input and output with a 1M-token. · context=1000000"
     },
     {
+      "id": "z-ai/glm-5.4",
+      "displayName": "GLM 5.4",
+      "aliases": [
+        "z-ai/glm-5.4",
+        "z-ai/glm-5-4",
+        "z-ai/glm-5.4-20261202",
+        "z-ai/glm-5-4-20261202",
+        "glm-5.4",
+        "glm-5-4",
+        "nebius/zai-org/glm-5.4",
+        "nebius/zai-org/glm-5-4"
+      ],
+      "providerID": "z-ai",
+      "family": "glm-5",
+      "inputCostPerMillionUSD": 1.4,
+      "outputCostPerMillionUSD": 4.4,
+      "cacheReadCostPerMillionUSD": 0.26,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=1048576"
+    },
+    {
       "id": "z-ai/glm-5v-turbo",
       "displayName": "GLM 5V Turbo",
       "aliases": [
@@ -4612,6 +4708,23 @@
       "notes": "This model always redirects to the latest model in the GLM Flash family. · context=1048576"
     },
     {
+      "id": "~z-ai/glm-flash-latest:tee",
+      "displayName": "GLM Flash Latest (TEE)",
+      "aliases": [
+        "~z-ai/glm-flash-latest:tee",
+        "~z-ai/glm-flash-latest",
+        "glm-flash-latest-(tee)",
+        "glm-flash-latest:tee"
+      ],
+      "providerID": "~z-ai",
+      "family": "glm-flash",
+      "inputCostPerMillionUSD": 0.08,
+      "outputCostPerMillionUSD": 0.5,
+      "cacheReadCostPerMillionUSD": 0.012,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "This model always redirects to the latest model in the GLM Flash family. · context=1048576"
+    },
+    {
       "id": "~z-ai/glm-latest",
       "displayName": "GLM Latest",
       "aliases": [
@@ -4621,9 +4734,9 @@
       ],
       "providerID": "~z-ai",
       "family": "glm-latest",
-      "inputCostPerMillionUSD": 0.0698,
-      "outputCostPerMillionUSD": 1.32,
-      "cacheReadCostPerMillionUSD": 0.0703,
+      "inputCostPerMillionUSD": 1.2,
+      "outputCostPerMillionUSD": 4.0,
+      "cacheReadCostPerMillionUSD": 0.1,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest GLM model from Z.ai. · context=1048576"
     },
@@ -4843,25 +4956,6 @@
       "organizationName": "OpenAI"
     },
     {
-      "id": "openai/gpt-4-turbo:batch",
-      "displayName": "GPT-4 Turbo (batch)",
-      "aliases": [
-        "openai/gpt-4-turbo:batch",
-        "openai/gpt-4-turbo",
-        "gpt-4-turbo-(batch)",
-        "gpt-4-turbo:batch"
-      ],
-      "providerID": "codex",
-      "family": "gpt-4",
-      "inputCostPerMillionUSD": 5.0,
-      "outputCostPerMillionUSD": 15.0,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "The latest GPT-4 Turbo model with vision capabilities. Vision requests can now use JSON mode and function calling.\n\nTraining data: up to December 2023. · context=128000",
-      "brandAssetName": "codex",
-      "organizationName": "Codex"
-    },
-    {
       "id": "openai/gpt-4.1",
       "displayName": "GPT-4.1",
       "aliases": [
@@ -5065,30 +5159,6 @@
       "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_vision, supports_function_calling, max_input=1047576, max_output=32768",
       "brandAssetName": "codex",
       "organizationName": "OpenAI"
-    },
-    {
-      "id": "openai/gpt-4.1-nano:batch",
-      "displayName": "GPT-4.1 Nano (batch)",
-      "aliases": [
-        "openai/gpt-4.1-nano:batch",
-        "openai/gpt-4-1-nano:batch",
-        "openai/gpt-4.1-nano-2025-04-14",
-        "openai/gpt-4.1-nano-2025.04-14",
-        "openai/gpt-4-1-nano-2025-04-14",
-        "gpt-4.1-nano-(batch)",
-        "gpt-4-1-nano-(batch)",
-        "gpt-4.1-nano:batch",
-        "gpt-4-1-nano:batch"
-      ],
-      "providerID": "codex",
-      "family": "gpt-4",
-      "inputCostPerMillionUSD": 0.05,
-      "outputCostPerMillionUSD": 0.2,
-      "cacheReadCostPerMillionUSD": 0.0125,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "For tasks that demand low latency, GPT‑4.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers exceptional performance at a small size with its 1 million... · context=1047576",
-      "brandAssetName": "codex",
-      "organizationName": "Codex"
     },
     {
       "id": "codex/gpt-4.5",
@@ -9064,15 +9134,15 @@
         "thinkingmachines/inkling-2-small",
         "thinkingmachines/inkling-2-small-20261107",
         "inkling-2-small",
-        "together-ai/thinkingmachines/inkling-2-small"
+        "nvidia-nim/thinkingmachines/inkling-2-small"
       ],
       "providerID": "thinkingmachines",
       "family": "inkling-2",
-      "inputCostPerMillionUSD": 0.3,
-      "outputCostPerMillionUSD": 1.0,
+      "inputCostPerMillionUSD": 0.15,
+      "outputCostPerMillionUSD": 0.5,
       "cacheReadCostPerMillionUSD": 0.03,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576"
+      "notes": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second... · context=1048576 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=131072"
     },
     {
       "id": "thinkingmachines/inkling-small",
@@ -9158,24 +9228,6 @@
       "notes": "Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "kimi",
       "organizationName": "Kimi / MoonshotAI"
-    },
-    {
-      "id": "moonshotai/kimi-k2-0905",
-      "displayName": "Kimi K2 0905",
-      "aliases": [
-        "moonshotai/kimi-k2-0905",
-        "kimi-k2-0905",
-        "novita/moonshotai/kimi-k2-0905"
-      ],
-      "providerID": "kimi",
-      "family": "kimi-k2",
-      "inputCostPerMillionUSD": 0.6,
-      "outputCostPerMillionUSD": 2.5,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Kimi K2 0905 is the September update of [Kimi K2 0711](moonshotai/kimi-k2). It is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32... · context=262144 · LiteLLM supports_function_calling, max_input=262144, max_output=100352",
-      "brandAssetName": "kimi",
-      "organizationName": "MoonshotAI"
     },
     {
       "id": "kimi/kimi-k2-0905-preview",
@@ -9661,25 +9713,6 @@
       "notes": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybr · context=262144"
     },
     {
-      "id": "inclusionai/ling-3.2-flash",
-      "displayName": "Ling 3.2 Flash",
-      "aliases": [
-        "inclusionai/ling-3.2-flash",
-        "inclusionai/ling-3-2-flash",
-        "inclusionai/ling-3.2-flash-20261113",
-        "inclusionai/ling-3-2-flash-20261113",
-        "ling-3.2-flash",
-        "ling-3-2-flash"
-      ],
-      "providerID": "inclusionai",
-      "family": "ling-3",
-      "inputCostPerMillionUSD": 0.3,
-      "outputCostPerMillionUSD": 0.9,
-      "cacheReadCostPerMillionUSD": 0.06,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can... · context=1048576"
-    },
-    {
       "id": "inclusionai/lingsante-3.1-air-vl",
       "displayName": "LingSante 3.1 Air VL",
       "aliases": [
@@ -9971,9 +10004,9 @@
       ],
       "providerID": "xiaomi",
       "family": "mimo-v2",
-      "inputCostPerMillionUSD": 0.5,
-      "outputCostPerMillionUSD": 1.0,
-      "cacheReadCostPerMillionUSD": 0.05,
+      "inputCostPerMillionUSD": 0.25,
+      "outputCostPerMillionUSD": 0.5,
+      "cacheReadCostPerMillionUSD": 0.025,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-tea · context=1048576",
       "brandAssetName": "xiaomi",
@@ -10777,7 +10810,7 @@
       "inputCostPerMillionUSD": 0.1,
       "outputCostPerMillionUSD": 0.5,
       "cacheReadCostPerMillionUSD": 0.004,
-      "cacheWriteCostPerMillionUSD": 0.125,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "Muse Ember is the smallest and most efficient model from Meta that’s designed for complex reasoning execution and the work agents repeat all day: tool calls, coding agent subtasks, routing,... · context=1048576",
       "brandAssetName": "meta",
       "organizationName": "Meta"
@@ -10833,9 +10866,9 @@
       ],
       "providerID": "meta",
       "family": "muse-glimmer",
-      "inputCostPerMillionUSD": 0.3,
-      "outputCostPerMillionUSD": 1.2,
-      "cacheReadCostPerMillionUSD": 0.04,
+      "inputCostPerMillionUSD": 0.25,
+      "outputCostPerMillionUSD": 1.1,
+      "cacheReadCostPerMillionUSD": 0.03,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon... · context=131072 · LiteLLM max_output=16384",
       "brandAssetName": "meta",
@@ -11717,26 +11750,6 @@
       "organizationName": "Codex"
     },
     {
-      "id": "openai/o3-mini:batch",
-      "displayName": "o3 Mini (batch)",
-      "aliases": [
-        "openai/o3-mini:batch",
-        "openai/o3-mini-2025-01-31",
-        "openai/o3-mini-2025.01-31",
-        "o3-mini-(batch)",
-        "o3-mini:batch"
-      ],
-      "providerID": "codex",
-      "family": "o3-mini",
-      "inputCostPerMillionUSD": 0.55,
-      "outputCostPerMillionUSD": 2.2,
-      "cacheReadCostPerMillionUSD": 0.275,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "OpenAI o3-mini is a cost-efficient language model optimized for STEM reasoning tasks, particularly excelling in science, mathematics, and coding. This model supports the `reasoning_effort` parameter, which can be set to. · context=200000",
-      "brandAssetName": "codex",
-      "organizationName": "Codex"
-    },
-    {
       "id": "openai/o3-pro",
       "displayName": "o3 Pro",
       "aliases": [
@@ -11797,26 +11810,6 @@
       "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, max_input=200000, max_output=100000",
       "brandAssetName": "codex",
       "organizationName": "OpenAI"
-    },
-    {
-      "id": "openai/o4-mini:batch",
-      "displayName": "o4 Mini (batch)",
-      "aliases": [
-        "openai/o4-mini:batch",
-        "openai/o4-mini-2025-04-16",
-        "openai/o4-mini-2025.04-16",
-        "o4-mini-(batch)",
-        "o4-mini:batch"
-      ],
-      "providerID": "codex",
-      "family": "o4-mini",
-      "inputCostPerMillionUSD": 0.55,
-      "outputCostPerMillionUSD": 2.2,
-      "cacheReadCostPerMillionUSD": 0.1375,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "OpenAI o4-mini is a compact reasoning model in the o-series, optimized for fast, cost-efficient performance while retaining strong multimodal and agentic capabilities. It supports tool use and demonstrates competitive re · context=200000",
-      "brandAssetName": "codex",
-      "organizationName": "Codex"
     },
     {
       "id": "codex/o4-mini",
@@ -11918,6 +11911,24 @@
       "inputCostPerMillionUSD": 0.07,
       "outputCostPerMillionUSD": 0.5,
       "cacheReadCostPerMillionUSD": 0.03,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data... · context=1048576"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "displayName": "Particle-1 (free)",
+      "aliases": [
+        "particle-ai/particle-1:free",
+        "particle-ai/particle-1-20261027",
+        "particle-ai/particle-1.20261027",
+        "particle-1-(free)",
+        "particle-1:free"
+      ],
+      "providerID": "particle-ai",
+      "family": "particle-1",
+      "inputCostPerMillionUSD": 0.0,
+      "outputCostPerMillionUSD": 0.0,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data... · context=1048576"
     },
@@ -13117,34 +13128,15 @@
       "notes": "Skyfall 36B v2 is an enhanced iteration of Mistral Small 2501, specifically fine-tuned for improved creativity, nuanced writing, role-playing, and coherent storytelling. · context=32768"
     },
     {
-      "id": "upstage/solar-mini4",
-      "displayName": "Solar Mini 4",
-      "aliases": [
-        "upstage/solar-mini4",
-        "upstage/solar-mini4-20260922",
-        "solar-mini-4",
-        "solar-mini4"
-      ],
-      "providerID": "upstage",
-      "family": "solar-mini4",
-      "inputCostPerMillionUSD": 0.05,
-      "outputCostPerMillionUSD": 0.2,
-      "cacheReadCostPerMillionUSD": 0.005,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response... · context=524288"
-    },
-    {
       "id": "upstage/solar-mini-4-5",
-      "displayName": "Solar Mini 4.5 (Preview)",
+      "displayName": "Solar Mini 4.5",
       "aliases": [
         "upstage/solar-mini-4-5",
         "upstage/solar-mini-4.5",
         "upstage/solar-mini-4-5-20261125",
         "upstage/solar-mini-4.5-20261125",
-        "solar-mini-4.5-(preview)",
-        "solar-mini-4-5-(preview)",
-        "solar-mini-4-5",
-        "solar-mini-4.5"
+        "solar-mini-4.5",
+        "solar-mini-4-5"
       ],
       "providerID": "upstage",
       "family": "solar-mini",
@@ -13152,7 +13144,7 @@
       "outputCostPerMillionUSD": 0.04,
       "cacheReadCostPerMillionUSD": 0.001,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step... · context=524288"
+      "notes": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step... · context=524288"
     },
     {
       "id": "upstage/solar-pro4",
@@ -13302,7 +13294,8 @@
         "stepfun/step-5",
         "stepfun/step-5-20261130",
         "stepfun/step-5.20261130",
-        "step-5"
+        "step-5",
+        "together-ai/stepfun-ai/step-5"
       ],
       "providerID": "stepfun",
       "family": "step-5",
@@ -13310,26 +13303,7 @@
       "outputCostPerMillionUSD": 2.7,
       "cacheReadCostPerMillionUSD": 0.1,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it... · context=1000000",
-      "brandAssetName": "stepfun",
-      "organizationName": "StepFun"
-    },
-    {
-      "id": "stepfun/step-5-preview",
-      "displayName": "Step 5 Preview",
-      "aliases": [
-        "stepfun/step-5-preview",
-        "stepfun/step-5-preview-20261008",
-        "step-5-preview",
-        "nvidia-nim/stepfun-ai/step-5-preview"
-      ],
-      "providerID": "stepfun",
-      "family": "step-5",
-      "inputCostPerMillionUSD": 1.0,
-      "outputCostPerMillionUSD": 2.7,
-      "cacheReadCostPerMillionUSD": 0.1,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional... · context=262144 · LiteLLM supports_function_calling, max_output=1048576",
+      "notes": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it... · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "stepfun",
       "organizationName": "StepFun"
     },

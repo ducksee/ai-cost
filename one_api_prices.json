@@ -2383,8 +2383,8 @@
     "model": "accounts/fireworks/routers/kimi-k3-spot",
     "type": "tokens",
     "channel_type": 1,
-    "input": 1.05,
-    "output": 5.25
+    "input": 0.75,
+    "output": 3.75
   },
   {
     "model": "accounts/fireworks/routers/kimi-k3-us",
@@ -8820,6 +8820,13 @@
     "output": 0.0745
   },
   {
+    "model": "deepseek/deepseek-v4.1-flash-1017:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.15,
+    "output": 0.6
+  },
+  {
     "model": "deepseek/deepseek-v4.1-flash:batch",
     "type": "tokens",
     "channel_type": 20,
@@ -9915,8 +9922,8 @@
     "model": "meta/muse-glimmer-30b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.15,
-    "output": 0.6
+    "input": 0.125,
+    "output": 0.55
   },
   {
     "model": "meta/muse-glimmer-30b:batch",
@@ -10909,8 +10916,8 @@
     "model": "openai/gpt-4-turbo",
     "type": "tokens",
     "channel_type": 20,
-    "input": 2.5,
-    "output": 7.5
+    "input": 5.0,
+    "output": 15.0
   },
   {
     "model": "openai/gpt-4-turbo:batch",
@@ -12166,6 +12173,13 @@
     "output": 0
   },
   {
+    "model": "recursive/flint-v1.1:free",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0,
+    "output": 0
+  },
+  {
     "model": "reflection/beam-1.0-501b-a23b",
     "type": "tokens",
     "channel_type": 20,
@@ -12421,8 +12435,8 @@
     "model": "thinkingmachines/inkling-2-small",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.15,
-    "output": 0.5
+    "input": 0.075,
+    "output": 0.25
   },
   {
     "model": "thinkingmachines/inkling-2-small:free",
@@ -12855,8 +12869,8 @@
     "model": "xiaomi/mimo-v2.6-flash-mopd",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.25,
-    "output": 0.5
+    "input": 0.125,
+    "output": 0.25
   },
   {
     "model": "xiaomi/mimo-v2.6-pro",
@@ -12985,6 +12999,13 @@
     "output": 0.034
   },
   {
+    "model": "z-ai/glm-5.3-flash:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.04,
+    "output": 0.25
+  },
+  {
     "model": "z-ai/glm-5.3-flashx",
     "type": "tokens",
     "channel_type": 20,
@@ -13011,6 +13032,13 @@
     "channel_type": 20,
     "input": 0.14,
     "output": 0.6245
+  },
+  {
+    "model": "z-ai/glm-5.4",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.7,
+    "output": 2.2
   },
   {
     "model": "z-ai/glm-5v-turbo",
@@ -13062,10 +13090,17 @@
     "output": 0.1
   },
   {
+    "model": "~deepseek/deepseek-flash-latest:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.15,
+    "output": 0.6
+  },
+  {
     "model": "~deepseek/deepseek-pro-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.04995,
+    "input": 0.12375,
     "output": 2.2
   },
   {
@@ -13160,6 +13195,13 @@
     "output": 2.5
   },
   {
+    "model": "~recursive/flint-latest:free",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0,
+    "output": 0
+  },
+  {
     "model": "~unbiased/pareto-latest",
     "type": "tokens",
     "channel_type": 20,
@@ -13181,11 +13223,18 @@
     "output": 0.04075
   },
   {
+    "model": "~z-ai/glm-flash-latest:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.04,
+    "output": 0.25
+  },
+  {
     "model": "~z-ai/glm-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0349,
-    "output": 0.66
+    "input": 0.6,
+    "output": 2.0
   },
   {
     "model": "gemini-1.5-flash",
