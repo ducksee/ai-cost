@@ -9586,8 +9586,8 @@
     "model": "inclusionai/ling-3.1-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0375,
-    "output": 0.1125
+    "input": 0.15,
+    "output": 0.45
   },
   {
     "model": "inclusionai/ling-3.2-air",
@@ -9922,8 +9922,8 @@
     "model": "meta/muse-glimmer-30b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.125,
-    "output": 0.55
+    "input": 0.15,
+    "output": 0.6
   },
   {
     "model": "meta/muse-glimmer-30b:batch",
@@ -10092,6 +10092,13 @@
     "channel_type": 20,
     "input": 0.112,
     "output": 0.44
+  },
+  {
+    "model": "minimax/minimax-m4",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.4,
+    "output": 1.55
   },
   {
     "model": "mistral/codestral-latest",
@@ -12246,8 +12253,8 @@
     "model": "sakana/sakana-namazu",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.475,
-    "output": 2.0
+    "input": 0.95,
+    "output": 3.0
   },
   {
     "model": "sao10k/l3-lunaris-8b",
@@ -13100,7 +13107,7 @@
     "model": "~deepseek/deepseek-pro-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.12375,
+    "input": 0.1446,
     "output": 2.2
   },
   {

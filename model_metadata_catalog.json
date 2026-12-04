@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-03T07:23:12.379431+00:00",
+  "generatedAt": "2026-12-04T07:56:31.027052+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -2122,26 +2122,11 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-pro",
-      "inputCostPerMillionUSD": 0.2475,
+      "inputCostPerMillionUSD": 0.2892,
       "outputCostPerMillionUSD": 4.4,
-      "cacheReadCostPerMillionUSD": 0.25,
+      "cacheReadCostPerMillionUSD": 0.29,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Pro family. · context=1048576"
-    },
-    {
-      "id": "tngtech/deepseek-r1t2-chimera",
-      "displayName": "DeepSeek R1T2 Chimera",
-      "aliases": [
-        "tngtech/deepseek-r1t2-chimera",
-        "deepseek-r1t2-chimera"
-      ],
-      "providerID": "tngtech",
-      "family": "deepseek-r1t2",
-      "inputCostPerMillionUSD": 1.0,
-      "outputCostPerMillionUSD": 2.625,
-      "cacheReadCostPerMillionUSD": 0.02,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI’s R1-0528, R1, and V3-0324 checkpoints with an A · context=131072"
     },
     {
       "id": "deepseek/deepseek-reasoner",
@@ -4736,7 +4721,7 @@
       "family": "glm-latest",
       "inputCostPerMillionUSD": 1.2,
       "outputCostPerMillionUSD": 4.0,
-      "cacheReadCostPerMillionUSD": 0.1,
+      "cacheReadCostPerMillionUSD": 0.22,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest GLM model from Z.ai. · context=1048576"
     },
@@ -9687,9 +9672,9 @@
       ],
       "providerID": "inclusionai",
       "family": "ling-3",
-      "inputCostPerMillionUSD": 0.075,
-      "outputCostPerMillionUSD": 0.225,
-      "cacheReadCostPerMillionUSD": 0.015,
+      "inputCostPerMillionUSD": 0.3,
+      "outputCostPerMillionUSD": 0.9,
+      "cacheReadCostPerMillionUSD": 0.06,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total. · context=1048576"
     },
@@ -10155,6 +10140,24 @@
       "cacheReadCostPerMillionUSD": 0.015,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for  · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1000000",
+      "brandAssetName": "minimax",
+      "organizationName": "MiniMax"
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "displayName": "MiniMax M4",
+      "aliases": [
+        "minimax/minimax-m4",
+        "minimax/minimax-m4-20261203",
+        "minimax-m4"
+      ],
+      "providerID": "minimax",
+      "family": "minimax-m4",
+      "inputCostPerMillionUSD": 0.8,
+      "outputCostPerMillionUSD": 3.1,
+      "cacheReadCostPerMillionUSD": 0.05,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon.. · context=1000000",
       "brandAssetName": "minimax",
       "organizationName": "MiniMax"
     },
@@ -10866,9 +10869,9 @@
       ],
       "providerID": "meta",
       "family": "muse-glimmer",
-      "inputCostPerMillionUSD": 0.25,
-      "outputCostPerMillionUSD": 1.1,
-      "cacheReadCostPerMillionUSD": 0.03,
+      "inputCostPerMillionUSD": 0.3,
+      "outputCostPerMillionUSD": 1.2,
+      "cacheReadCostPerMillionUSD": 0.04,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon... · context=131072 · LiteLLM max_output=16384",
       "brandAssetName": "meta",
@@ -11437,7 +11440,7 @@
       "outputCostPerMillionUSD": 0.24,
       "cacheReadCostPerMillionUSD": 0.03,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that... · context=1048576 · LiteLLM supports_reasoning, supports_function_calling, max_input=1048576, max_output=1048576",
+      "notes": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that... · context=262144 · LiteLLM supports_reasoning, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "nvidia",
       "organizationName": "Nvidia"
     },
@@ -12974,7 +12977,7 @@
       "outputCostPerMillionUSD": 0.6,
       "cacheReadCostPerMillionUSD": 0.05,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16. · context=1048576 · LiteLLM max_input=1000000"
+      "notes": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16. · context=131072 · LiteLLM max_input=1000000"
     },
     {
       "id": "mistralai/mistral-saba",
@@ -13005,9 +13008,9 @@
       ],
       "providerID": "sakana",
       "family": "sakana-namazu",
-      "inputCostPerMillionUSD": 0.95,
-      "outputCostPerMillionUSD": 4.0,
-      "cacheReadCostPerMillionUSD": 0.15,
+      "inputCostPerMillionUSD": 1.9,
+      "outputCostPerMillionUSD": 6.0,
+      "cacheReadCostPerMillionUSD": 0.3,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Sakana Namazu is a Japanese-specialized reasoning model from Sakana AI, based on Kimi K2.6 with additional training for Japanese language and business contexts. It is suited for Japanese instruction following,... · context=262144"
     },
@@ -13303,7 +13306,7 @@
       "outputCostPerMillionUSD": 2.7,
       "cacheReadCostPerMillionUSD": 0.1,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it... · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
+      "notes": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "stepfun",
       "organizationName": "StepFun"
     },
