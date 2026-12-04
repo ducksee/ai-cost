@@ -3717,6 +3717,13 @@
     "output": 0
   },
   {
+    "model": "subq-savant-1.4-free",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0,
+    "output": 0
+  },
+  {
     "model": "text-embedding-3-large",
     "type": "tokens",
     "channel_type": 1,
@@ -7598,8 +7605,8 @@
     "model": "amazon/nova-2-lite-v1",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.15,
-    "output": 1.25
+    "input": 0.165,
+    "output": 1.375
   },
   {
     "model": "amazon/nova-lite-v1",
@@ -7705,6 +7712,27 @@
     "channel_type": 20,
     "input": 0.025,
     "output": 0.125
+  },
+  {
+    "model": "anthropic/claude-mythos-5",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 5.0,
+    "output": 25.0
+  },
+  {
+    "model": "anthropic/claude-mythos-5.1",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 5.0,
+    "output": 25.0
+  },
+  {
+    "model": "anthropic/claude-mythos-5.2",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 4.0,
+    "output": 20.0
   },
   {
     "model": "anthropic/claude-opus-4.1",
@@ -11270,6 +11298,13 @@
     "output": 7.5
   },
   {
+    "model": "openai/gpt-5.6-cyber",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 6.25,
+    "output": 37.5
+  },
+  {
     "model": "openai/gpt-5.6-luna",
     "type": "tokens",
     "channel_type": 20,
@@ -12157,6 +12192,13 @@
     "channel_type": 20,
     "input": 0.075,
     "output": 0.235
+  },
+  {
+    "model": "qwen/qwen4-35b-a3b",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.03,
+    "output": 0.18
   },
   {
     "model": "qwen/qwen4-max",
@@ -13107,14 +13149,14 @@
     "model": "~deepseek/deepseek-pro-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.1446,
+    "input": 0.06535,
     "output": 2.2
   },
   {
     "model": "~deepseek/deepseek-v4-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0228,
+    "input": 0.0229,
     "output": 0.135
   },
   {
