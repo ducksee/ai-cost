@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-04T20:51:47.886251+00:00",
+  "generatedAt": "2026-12-05T07:48:06.656679+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -8211,7 +8211,7 @@
       "family": "gpt-oss",
       "inputCostPerMillionUSD": 0.15,
       "outputCostPerMillionUSD": 0.6,
-      "cacheReadCostPerMillionUSD": 0.03,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward  · context=131072 · LiteLLM supports_function_calling, max_input=131072, max_output=131072",
       "brandAssetName": "codex",
@@ -8283,9 +8283,9 @@
       ],
       "providerID": "codex",
       "family": "gpt-oss",
-      "inputCostPerMillionUSD": 0.075,
-      "outputCostPerMillionUSD": 0.3,
-      "cacheReadCostPerMillionUSD": 0.0375,
+      "inputCostPerMillionUSD": 0.17,
+      "outputCostPerMillionUSD": 0.36,
+      "cacheReadCostPerMillionUSD": 0.09,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM  · context=131072 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=131072, max_output=65536",
       "brandAssetName": "codex",
@@ -9420,7 +9420,7 @@
       "family": "kimi-k2",
       "inputCostPerMillionUSD": 0.95,
       "outputCostPerMillionUSD": 4,
-      "cacheReadCostPerMillionUSD": 0.15,
+      "cacheReadCostPerMillionUSD": 0.16,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust · context=262144 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "kimi",
@@ -10026,21 +10026,6 @@
       "brandAssetName": "mistral",
       "organizationName": "Mistral",
       "notes": "LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144"
-    },
-    {
-      "id": "anthracite-org/magnum-v4-72b",
-      "displayName": "Magnum v4 72B",
-      "aliases": [
-        "anthracite-org/magnum-v4-72b",
-        "magnum-v4-72b"
-      ],
-      "providerID": "anthracite-org",
-      "family": "magnum-v4",
-      "inputCostPerMillionUSD": 2.5,
-      "outputCostPerMillionUSD": 5.0,
-      "cacheReadCostPerMillionUSD": 2.5,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "This is a series of models designed to replicate the prose quality of the Claude 3 models, specifically Sonnet(https://openrouter.ai/anthropic/claude-3.5-sonnet) and Opus(https://openrouter.ai/anthropic/claude-3-opus).\n\n · context=32768"
     },
     {
       "id": "kt/midm-k-3.0-pro",
@@ -11267,9 +11252,9 @@
       "family": "mythomax-l2",
       "inputCostPerMillionUSD": 0.4,
       "outputCostPerMillionUSD": 0.4,
-      "cacheReadCostPerMillionUSD": 0.2,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge · context=8192 · LiteLLM supports_function_calling, max_input=4096, max_output=4096"
+      "notes": "One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge · context=4096 · LiteLLM supports_function_calling, max_input=4096, max_output=4096"
     },
     {
       "id": "google/gemini-2.5-flash-image",
@@ -13066,22 +13051,6 @@
       "notes": "The relace-search model uses 4-12 `view_file` and `grep` tools in parallel to explore a codebase and return relevant files to the user request. In contrast to RAG, relace-search performs agentic... · context=256000"
     },
     {
-      "id": "undi95/remm-slerp-l2-13b",
-      "displayName": "ReMM SLERP 13B",
-      "aliases": [
-        "undi95/remm-slerp-l2-13b",
-        "remm-slerp-13b",
-        "remm-slerp-l2-13b"
-      ],
-      "providerID": "undi95",
-      "family": "remm-slerp",
-      "inputCostPerMillionUSD": 0.3,
-      "outputCostPerMillionUSD": 0.5,
-      "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge · context=6144"
-    },
-    {
       "id": "ricursiveai/ripple-65b-preview",
       "displayName": "Ripple 65B Preview",
       "aliases": [
@@ -13495,6 +13464,21 @@
       "notes": "Ternary Bonsai 2 9B is PrismML’s compact, open-weight language model for conversational AI, reasoning, and tool use. Built on Qwen3.5, it uses ternary weights packed into 2 bits for efficient... · context=262144"
     },
     {
+      "id": "stealth/tinsel-alpha",
+      "displayName": "Tinsel Alpha",
+      "aliases": [
+        "stealth/tinsel-alpha",
+        "tinsel-alpha"
+      ],
+      "providerID": "stealth",
+      "family": "tinsel-alpha",
+      "inputCostPerMillionUSD": 0.0,
+      "outputCostPerMillionUSD": 0.0,
+      "cacheReadCostPerMillionUSD": null,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,... · context=1048576"
+    },
+    {
       "id": "scaledown/toolcall:free",
       "displayName": "Toolcall (free)",
       "aliases": [
@@ -13579,22 +13563,6 @@
       "notes": "Voxtral Small is an enhancement of Mistral Small 3, incorporating state-of-the-art audio input capabilities while retaining best-in-class text performance. It excels at speech transcription, translation and audio underst · context=32768",
       "brandAssetName": "mistral",
       "organizationName": "Mistral"
-    },
-    {
-      "id": "mancer/weaver",
-      "displayName": "Weaver (alpha)",
-      "aliases": [
-        "mancer/weaver",
-        "weaver-(alpha)",
-        "weaver"
-      ],
-      "providerID": "mancer",
-      "family": "weaver",
-      "inputCostPerMillionUSD": 0.3,
-      "outputCostPerMillionUSD": 0.5,
-      "cacheReadCostPerMillionUSD": 0.3,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations. · context=8000"
     }
   ]
 }

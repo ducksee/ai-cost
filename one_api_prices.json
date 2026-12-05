@@ -3759,6 +3759,13 @@
     "output": 0
   },
   {
+    "model": "tinsel-alpha-free",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0,
+    "output": 0
+  },
+  {
     "model": "trinity-large-preview-free",
     "type": "tokens",
     "channel_type": 1,
@@ -11644,8 +11651,8 @@
     "model": "openai/gpt-oss-safeguard-20b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0375,
-    "output": 0.15
+    "input": 0.085,
+    "output": 0.18
   },
   {
     "model": "openai/o1",
@@ -12349,6 +12356,13 @@
   },
   {
     "model": "stealth/crouton-alpha",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0,
+    "output": 0
+  },
+  {
+    "model": "stealth/tinsel-alpha",
     "type": "tokens",
     "channel_type": 20,
     "input": 0,
