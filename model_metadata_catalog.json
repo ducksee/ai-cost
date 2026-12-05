@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-05T07:48:06.656679+00:00",
+  "generatedAt": "2026-12-05T20:30:21.615190+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -2561,25 +2561,6 @@
       "organizationName": "DeepSeek"
     },
     {
-      "id": "mistralai/devstral-2512",
-      "displayName": "Devstral 2 2512",
-      "aliases": [
-        "mistralai/devstral-2512",
-        "devstral-2-2512",
-        "devstral-2.2512",
-        "devstral-2512"
-      ],
-      "providerID": "mistral",
-      "family": "devstral-2512",
-      "inputCostPerMillionUSD": 0.4,
-      "outputCostPerMillionUSD": 2.0,
-      "cacheReadCostPerMillionUSD": 0.04,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window. Devstral 2 supports exploring... · context=262144",
-      "brandAssetName": "mistral",
-      "organizationName": "Mistral"
-    },
-    {
       "id": "fireworks/ember-1",
       "displayName": "Ember-1",
       "aliases": [
@@ -4957,68 +4938,6 @@
       "cacheWriteCostPerMillionUSD": null,
       "brandAssetName": "codex",
       "organizationName": "Codex"
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-0613",
-      "displayName": "GPT-3.5 Turbo (older v0613)",
-      "aliases": [
-        "openai/gpt-3.5-turbo-0613",
-        "openai/gpt-3-5-turbo-0613",
-        "gpt-3.5-turbo-(older-v0613)",
-        "gpt-3-5-turbo-(older-v0613)",
-        "gpt-3.5-turbo-0613",
-        "gpt-3-5-turbo-0613",
-        "github-copilot/gpt-3.5-turbo-0613",
-        "github-copilot/gpt-3-5-turbo-0613"
-      ],
-      "providerID": "codex",
-      "family": "gpt-3",
-      "inputCostPerMillionUSD": 1.0,
-      "outputCostPerMillionUSD": 2.0,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "GPT-3.5 Turbo is OpenAI's fastest model. It can understand and generate natural language or code, and is optimized for chat and traditional completion tasks.\n\nTraining data up to Sep 2021. · context=4095 · LiteLLM supports_function_calling, max_input=16384, max_output=4096",
-      "brandAssetName": "codex",
-      "organizationName": "Codex"
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-16k",
-      "displayName": "GPT-3.5 Turbo 16k",
-      "aliases": [
-        "openai/gpt-3.5-turbo-16k",
-        "openai/gpt-3-5-turbo-16k",
-        "gpt-3.5-turbo-16k",
-        "gpt-3-5-turbo-16k"
-      ],
-      "providerID": "codex",
-      "family": "gpt-3",
-      "inputCostPerMillionUSD": 3.0,
-      "outputCostPerMillionUSD": 4.0,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up... · context=16385 · LiteLLM supports_prompt_caching, max_input=16385, max_output=4096",
-      "brandAssetName": "codex",
-      "organizationName": "Codex"
-    },
-    {
-      "id": "openai/gpt-4",
-      "displayName": "GPT-4",
-      "aliases": [
-        "openai/gpt-4",
-        "gpt-4",
-        "gpt-4-0613",
-        "gpt-4.0613",
-        "github-copilot/gpt-4"
-      ],
-      "providerID": "codex",
-      "family": "gpt-4",
-      "inputCostPerMillionUSD": 30.0,
-      "outputCostPerMillionUSD": 60.0,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and advanced reasoning... · context=8191 · LiteLLM supports_function_calling, max_input=32768, max_output=4096",
-      "brandAssetName": "codex",
-      "organizationName": "OpenAI"
     },
     {
       "id": "openai/gpt-4.1",
@@ -8248,7 +8167,7 @@
       "family": "gpt-oss",
       "inputCostPerMillionUSD": 0.2,
       "outputCostPerMillionUSD": 0.3,
-      "cacheReadCostPerMillionUSD": 0.09,
+      "cacheReadCostPerMillionUSD": 0.03,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for... · context=131072 · LiteLLM supports_reasoning, supports_function_calling, max_input=128000, max_output=128000",
       "brandAssetName": "codex",
@@ -10383,24 +10302,6 @@
       "notes": "LiteLLM max_input=32000, max_output=8192"
     },
     {
-      "id": "mistralai/mistral-large",
-      "displayName": "Mistral Large",
-      "aliases": [
-        "mistralai/mistral-large",
-        "mistral-large",
-        "nvidia-nim/mistralai/mistral-large"
-      ],
-      "providerID": "mistral",
-      "family": "mistral-large",
-      "inputCostPerMillionUSD": 2.0,
-      "outputCostPerMillionUSD": 6.0,
-      "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "This is Mistral AI's flagship model, Mistral Large 2 (version `mistral-large-2407`). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](htt · context=128000",
-      "brandAssetName": "mistral",
-      "organizationName": "Mistral"
-    },
-    {
       "id": "mistral/mistral-large-latest",
       "displayName": "Mistral Large 24.11",
       "aliases": [
@@ -10420,23 +10321,6 @@
       "brandAssetName": "mistral",
       "organizationName": "Mistral",
       "notes": "LiteLLM supports_function_calling, max_input=32000, max_output=32000"
-    },
-    {
-      "id": "mistralai/mistral-large-2407",
-      "displayName": "Mistral Large 2407",
-      "aliases": [
-        "mistralai/mistral-large-2407",
-        "mistral-large-2407"
-      ],
-      "providerID": "mistral",
-      "family": "mistral-large",
-      "inputCostPerMillionUSD": 2.0,
-      "outputCostPerMillionUSD": 6.0,
-      "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https · context=131072",
-      "brandAssetName": "mistral",
-      "organizationName": "Mistral"
     },
     {
       "id": "mistralai/mistral-large-2512",
@@ -10766,24 +10650,6 @@
       "brandAssetName": "mistral",
       "organizationName": "Mistral",
       "notes": "LiteLLM max_input=65536, max_output=65536"
-    },
-    {
-      "id": "mistralai/mixtral-8x22b-instruct",
-      "displayName": "Mixtral 8x22B Instruct",
-      "aliases": [
-        "mistralai/mixtral-8x22b-instruct",
-        "mixtral-8x22b-instruct",
-        "vercel-ai-gateway/mistral/mixtral-8x22b-instruct"
-      ],
-      "providerID": "mistral",
-      "family": "mixtral-8x22b",
-      "inputCostPerMillionUSD": 1.2,
-      "outputCostPerMillionUSD": 1.2,
-      "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: -  · context=65536 · LiteLLM supports_function_calling, max_input=65536, max_output=2048",
-      "brandAssetName": "mistral",
-      "organizationName": "Mistral"
     },
     {
       "id": "mistral/open-mixtral-8x7b",
@@ -12585,7 +12451,7 @@
       "family": "qwen3-5",
       "inputCostPerMillionUSD": 0.17,
       "outputCostPerMillionUSD": 0.25,
-      "cacheReadCostPerMillionUSD": 0.0765,
+      "cacheReadCostPerMillionUSD": 0.076,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language des · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
@@ -13066,25 +12932,6 @@
       "cacheReadCostPerMillionUSD": 0.05,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16. · context=131072 · LiteLLM max_input=1000000"
-    },
-    {
-      "id": "mistralai/mistral-saba",
-      "displayName": "Saba",
-      "aliases": [
-        "mistralai/mistral-saba",
-        "mistralai/mistral-saba-2502",
-        "saba",
-        "mistral-saba"
-      ],
-      "providerID": "mistral",
-      "family": "mistral-saba",
-      "inputCostPerMillionUSD": 0.2,
-      "outputCostPerMillionUSD": 0.6,
-      "cacheReadCostPerMillionUSD": 0.02,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated · context=32768",
-      "brandAssetName": "mistral",
-      "organizationName": "Mistral"
     },
     {
       "id": "sakana/sakana-namazu",
