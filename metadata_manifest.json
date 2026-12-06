@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T20:30:22.171459Z",
+  "updatedAt": "2026-12-06T07:35:28.809604Z",
   "files": {
     "provider": {
       "path": "provider_metadata_catalog.json",
@@ -9,7 +9,7 @@
     },
     "model": {
       "path": "model_metadata_catalog.json",
-      "sha256": "57a7fa9eb45730562e118e56f7a25e9c893f6207d2ef560c5dbeb70206b58a6d",
+      "sha256": "12e23cbd33e38184279df6edef50df7080296d6e807adb53857704c78ccf34b2",
       "modelCount": 657
     },
     "oneApiPrices": {
