@@ -7917,6 +7917,13 @@
     "output": 0.4
   },
   {
+    "model": "baidu/ernie-5.5-flash-preview",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.14,
+    "output": 0.565
+  },
+  {
     "model": "baidu/ernie-5.5-flash-preview:free",
     "type": "tokens",
     "channel_type": 20,
@@ -13163,7 +13170,7 @@
     "model": "~deepseek/deepseek-pro-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.06535,
+    "input": 0.15,
     "output": 2.2
   },
   {
