@@ -3430,6 +3430,13 @@
     "output": 0.25
   },
   {
+    "model": "muse-ember-1.1-free",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0,
+    "output": 0
+  },
+  {
     "model": "muse-spark-1.2",
     "type": "tokens",
     "channel_type": 1,
@@ -7616,6 +7623,13 @@
     "output": 1.5
   },
   {
+    "model": "amazon/ergo-1.0:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.3825,
+    "output": 1.1925
+  },
+  {
     "model": "amazon/nova-2-lite-v1",
     "type": "tokens",
     "channel_type": 20,
@@ -9261,6 +9275,13 @@
     "output": 0.75
   },
   {
+    "model": "google/gemini-3.1-flash-lite-image:batch",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.0625,
+    "output": 0.375
+  },
+  {
     "model": "google/gemini-3.1-flash-lite-preview",
     "type": "tokens",
     "channel_type": 20,
@@ -9429,6 +9450,20 @@
     "output": 3.75
   },
   {
+    "model": "google/gemini-nano-banana-2.1:batch",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.375,
+    "output": 1.875
+  },
+  {
+    "model": "google/gemini-nano-banana-3",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.75,
+    "output": 3.75
+  },
+  {
     "model": "google/gemini-omni-1.1-flash",
     "type": "tokens",
     "channel_type": 20,
@@ -9495,8 +9530,8 @@
     "model": "google/gemma-4-26b-a4b-it:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0225,
-    "output": 0.0825
+    "input": 0.02165,
+    "output": 0.0795
   },
   {
     "model": "google/gemma-4-31b-it",
@@ -9511,6 +9546,13 @@
     "channel_type": 20,
     "input": 0,
     "output": 0
+  },
+  {
+    "model": "google/gemma-4-31b-it:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.048,
+    "output": 0.148
   },
   {
     "model": "google/lyria-3-clip-preview",
@@ -9973,6 +10015,13 @@
     "channel_type": 20,
     "input": 0.05,
     "output": 0.25
+  },
+  {
+    "model": "meta/muse-ember-1.1:free",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0,
+    "output": 0
   },
   {
     "model": "meta/muse-glimmer-30b",
@@ -12061,6 +12110,13 @@
     "output": 1.2
   },
   {
+    "model": "qwen/qwen3.5-27b:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.09,
+    "output": 0.75
+  },
+  {
     "model": "qwen/qwen3.5-35b-a3b",
     "type": "tokens",
     "channel_type": 20,
@@ -12110,6 +12166,13 @@
     "output": 0.25
   },
   {
+    "model": "qwen/qwen3.6-27b:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.1245,
+    "output": 1.215
+  },
+  {
     "model": "qwen/qwen3.6-35b-a3b",
     "type": "tokens",
     "channel_type": 20,
@@ -12155,8 +12218,8 @@
     "model": "qwen/qwen3.7-plus",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.16,
-    "output": 0.64
+    "input": 0.1104,
+    "output": 0.4404
   },
   {
     "model": "qwen/qwen3.7-plus:batch",
@@ -12185,6 +12248,13 @@
     "channel_type": 20,
     "input": 0.08,
     "output": 1.0
+  },
+  {
+    "model": "qwen/qwen3.8-27b:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.017,
+    "output": 0.625
   },
   {
     "model": "qwen/qwen3.8-flash",
@@ -12526,8 +12596,8 @@
     "model": "thinkingmachines/inkling-2-mini:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0125,
-    "output": 0.05
+    "input": 0.01205,
+    "output": 0.04825
   },
   {
     "model": "thinkingmachines/inkling-2-small",
@@ -13065,8 +13135,8 @@
     "model": "z-ai/glm-5.1:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.425,
-    "output": 1.375
+    "input": 0.3825,
+    "output": 1.2375
   },
   {
     "model": "z-ai/glm-5.2",
@@ -13212,7 +13282,7 @@
     "model": "~deepseek/deepseek-pro-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.15,
+    "input": 0.06295,
     "output": 2.2
   },
   {
