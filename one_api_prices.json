@@ -2443,6 +2443,13 @@
     "output": 0.07
   },
   {
+    "model": "amazon-ergo-1.0",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0.55,
+    "output": 1.65
+  },
+  {
     "model": "auto",
     "type": "tokens",
     "channel_type": 1,
@@ -9485,6 +9492,13 @@
     "output": 0
   },
   {
+    "model": "google/gemma-4-26b-a4b-it:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.0225,
+    "output": 0.0825
+  },
+  {
     "model": "google/gemma-4-31b-it",
     "type": "tokens",
     "channel_type": 20,
@@ -9656,8 +9670,8 @@
     "model": "inclusionai/lingsante-3.1-air-vl",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.03,
-    "output": 0.09
+    "input": 0.06,
+    "output": 0.18
   },
   {
     "model": "inference-net/schematron-v2-small",
@@ -12215,6 +12229,13 @@
     "output": 0.18
   },
   {
+    "model": "qwen/qwen4-35b-a3b:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.0195,
+    "output": 0.145
+  },
+  {
     "model": "qwen/qwen4-max",
     "type": "tokens",
     "channel_type": 20,
@@ -12500,6 +12521,13 @@
     "channel_type": 20,
     "input": 0.075,
     "output": 0.25
+  },
+  {
+    "model": "thinkingmachines/inkling-2-mini:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.0125,
+    "output": 0.05
   },
   {
     "model": "thinkingmachines/inkling-2-small",
@@ -12939,8 +12967,8 @@
     "model": "xiaomi/mimo-v2.6-flash-mopd",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.125,
-    "output": 0.25
+    "input": 0.25,
+    "output": 0.5
   },
   {
     "model": "xiaomi/mimo-v2.6-pro",
@@ -13034,6 +13062,13 @@
     "output": 2.2
   },
   {
+    "model": "z-ai/glm-5.1:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.425,
+    "output": 1.375
+  },
+  {
     "model": "z-ai/glm-5.2",
     "type": "tokens",
     "channel_type": 20,
@@ -13046,6 +13081,13 @@
     "channel_type": 20,
     "input": 0.161,
     "output": 0.4945
+  },
+  {
+    "model": "z-ai/glm-5.2:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.275,
+    "output": 0.875
   },
   {
     "model": "z-ai/glm-5.3",
@@ -13289,8 +13331,8 @@
     "model": "~z-ai/glm-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0178,
-    "output": 0.04075
+    "input": 0.01995,
+    "output": 0.0392
   },
   {
     "model": "~z-ai/glm-flash-latest:tee",
@@ -14327,6 +14369,13 @@
     "channel_type": 28,
     "input": 0,
     "output": 0
+  },
+  {
+    "model": "deepseek-v4.1-flash-ultra-fast",
+    "type": "tokens",
+    "channel_type": 28,
+    "input": 0.6,
+    "output": 2.4
   },
   {
     "model": "Kimi-K2-Instruct",
