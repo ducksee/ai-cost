@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-08T18:28:38.413063+00:00",
+  "generatedAt": "2026-12-09T11:24:09.523075+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -126,7 +126,9 @@
         "amazon/ergo-1-0-20261201",
         "amazon-ergo",
         "ergo-1.0",
-        "ergo-1-0"
+        "ergo-1-0",
+        "perplexity-orchestrator/amazon/ergo-1.0",
+        "perplexity-orchestrator/amazon/ergo-1-0"
       ],
       "providerID": "amazon",
       "family": "ergo-1",
@@ -134,7 +136,7 @@
       "outputCostPerMillionUSD": 3,
       "cacheReadCostPerMillionUSD": 0.03,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights... · context=1048576 · Direct vendor pricing with cached-input tier from llm-prices",
+      "notes": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, max_input=1000000, max_output=131072 · Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "amazon",
       "organizationName": "Amazon"
     },
@@ -2207,9 +2209,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-pro",
-      "inputCostPerMillionUSD": 0.1259,
+      "inputCostPerMillionUSD": 0.2768,
       "outputCostPerMillionUSD": 4.4,
-      "cacheReadCostPerMillionUSD": 0.13,
+      "cacheReadCostPerMillionUSD": 0.28,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Pro family. · context=1048576"
     },
@@ -2473,15 +2475,15 @@
         "deepseek/deepseek-v4-pro-0813",
         "deepseek/deepseek-v4-pro-20260813",
         "deepseek-v4-pro-0813",
-        "sail/deepseek-ai/deepseek-v4-pro-0813"
+        "dashscope/deepseek-v4-pro-0813"
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.92,
-      "outputCostPerMillionUSD": 2.77,
-      "cacheReadCostPerMillionUSD": 0.04,
+      "inputCostPerMillionUSD": 1.32,
+      "outputCostPerMillionUSD": 3.96,
+      "cacheReadCostPerMillionUSD": 0.132,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=1048576, max_output=1048576",
+      "notes": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=1000000, max_output=393216",
       "brandAssetName": "deepseek",
       "organizationName": "DeepSeek"
     },
@@ -2498,7 +2500,7 @@
       "family": "deepseek-v4",
       "inputCostPerMillionUSD": 0.01,
       "outputCostPerMillionUSD": 1.2,
-      "cacheReadCostPerMillionUSD": 0.018,
+      "cacheReadCostPerMillionUSD": 0.0024,
       "cacheWriteCostPerMillionUSD": 0.09,
       "notes": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "deepseek",
@@ -2530,7 +2532,7 @@
         "deepseek/deepseek-v4.1-flash-1017",
         "deepseek/deepseek-v4.1-flash-20261017",
         "deepseek-v4.1-flash-1017",
-        "streamlake/deepseek-v4.1-flash-1017"
+        "dashscope/deepseek-v4.1-flash-1017"
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
@@ -2538,7 +2540,7 @@
       "outputCostPerMillionUSD": 1.2,
       "cacheReadCostPerMillionUSD": 0.006,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=384000",
+      "notes": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1000000, max_output=393216",
       "brandAssetName": "deepseek",
       "organizationName": "DeepSeek"
     },
@@ -4231,7 +4233,7 @@
       "family": "gemma-3",
       "inputCostPerMillionUSD": 0.05,
       "outputCostPerMillionUSD": 0.1,
-      "cacheReadCostPerMillionUSD": 0.02,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilitie · context=131072 · LiteLLM supports_function_calling, max_input=131072, max_output=131072",
       "brandAssetName": "gemini",
@@ -4289,7 +4291,7 @@
       "family": "gemma-4",
       "inputCostPerMillionUSD": 0.0433,
       "outputCostPerMillionUSD": 0.159,
-      "cacheReadCostPerMillionUSD": 0.00433,
+      "cacheReadCostPerMillionUSD": 0.011691,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at... · context=262144",
       "brandAssetName": "gemini",
@@ -4347,7 +4349,7 @@
       "family": "gemma-4",
       "inputCostPerMillionUSD": 0.096,
       "outputCostPerMillionUSD": 0.296,
-      "cacheReadCostPerMillionUSD": 0.0096,
+      "cacheReadCostPerMillionUSD": 0.05664,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function... · context=131072",
       "brandAssetName": "gemini",
@@ -4585,9 +4587,9 @@
       ],
       "providerID": "z-ai",
       "family": "glm-5",
-      "inputCostPerMillionUSD": 0.765,
-      "outputCostPerMillionUSD": 2.475,
-      "cacheReadCostPerMillionUSD": 0.0765,
+      "inputCostPerMillionUSD": 0.94,
+      "outputCostPerMillionUSD": 2.95,
+      "cacheReadCostPerMillionUSD": 0.141,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and co · context=202752"
     },
@@ -9105,16 +9107,15 @@
       "aliases": [
         "tencent/hy3",
         "tencent/hy3-20260706",
-        "hy3",
-        "novita/tencent/hy3"
+        "hy3"
       ],
       "providerID": "tencent",
       "family": "hy3",
-      "inputCostPerMillionUSD": 0.14,
-      "outputCostPerMillionUSD": 0.58,
-      "cacheReadCostPerMillionUSD": 0.035,
+      "inputCostPerMillionUSD": 0.132,
+      "outputCostPerMillionUSD": 0.528,
+      "cacheReadCostPerMillionUSD": 0.033,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effor · context=262144 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=262144, max_output=262144",
+      "notes": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effor · context=262144 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=192000, max_output=128000",
       "brandAssetName": "tencent",
       "organizationName": "Tencent"
     },
@@ -9142,8 +9143,7 @@
       "aliases": [
         "tencent/hy4-flash",
         "tencent/hy4-flash-20261116",
-        "hy4-flash",
-        "gmi/tencent/hy4-flash"
+        "hy4-flash"
       ],
       "providerID": "tencent",
       "family": "hy4-flash",
@@ -9151,25 +9151,7 @@
       "outputCostPerMillionUSD": 0.281,
       "cacheReadCostPerMillionUSD": 0.003,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agen · context=1048576 · LiteLLM max_input=1000000",
-      "brandAssetName": "tencent",
-      "organizationName": "Tencent"
-    },
-    {
-      "id": "tencent/hy4-preview",
-      "displayName": "Hy4 preview",
-      "aliases": [
-        "tencent/hy4-preview",
-        "tencent/hy4-preview-20260827",
-        "hy4-preview"
-      ],
-      "providerID": "tencent",
-      "family": "hy4-preview",
-      "inputCostPerMillionUSD": 0.417,
-      "outputCostPerMillionUSD": 1.2505,
-      "cacheReadCostPerMillionUSD": 0.021,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=960000, max_output=64000",
+      "notes": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agen · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=960000, max_output=64000",
       "brandAssetName": "tencent",
       "organizationName": "Tencent"
     },
@@ -9220,7 +9202,7 @@
       "family": "inkling-2",
       "inputCostPerMillionUSD": 0.0241,
       "outputCostPerMillionUSD": 0.0965,
-      "cacheReadCostPerMillionUSD": 0.00241,
+      "cacheReadCostPerMillionUSD": 0.006989,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared... · context=262144"
     },
@@ -9520,7 +9502,7 @@
         "moonshotai/kimi-k3",
         "moonshotai/kimi-k3-20260715",
         "kimi-k3",
-        "sail/moonshotai/kimi-k3"
+        "dashscope/kimi-k3"
       ],
       "providerID": "kimi",
       "family": "kimi-k3",
@@ -9528,7 +9510,7 @@
       "outputCostPerMillionUSD": 15,
       "cacheReadCostPerMillionUSD": 0.3,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=1048576, max_output=1048576 · Direct vendor pricing with cached-input tier from llm-prices",
+      "notes": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576 · Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "kimi",
       "organizationName": "Kimi / MoonshotAI"
     },
@@ -9539,7 +9521,7 @@
         "kimi-k3",
         "moonshot-ai/kimi-k3",
         "kimi/kimi-k3",
-        "sail/moonshotai/kimi-k3"
+        "dashscope/kimi-k3"
       ],
       "providerID": "kimi",
       "family": "kimi-k3",
@@ -9547,7 +9529,7 @@
       "outputCostPerMillionUSD": 15,
       "cacheReadCostPerMillionUSD": 0.3,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=1048576, max_output=1048576",
+      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "kimi",
       "organizationName": "Kimi / MoonshotAI"
     },
@@ -9577,7 +9559,7 @@
         "moonshotai/kimi-k3.1-pro",
         "moonshotai/kimi-k3.1-pro-20261023",
         "kimi-k3.1-pro",
-        "inferenceapis/moonshotai/kimi-k3.1-pro"
+        "dashscope/kimi-k3.1-pro"
       ],
       "providerID": "kimi",
       "family": "kimi-k3",
@@ -9585,7 +9567,7 @@
       "outputCostPerMillionUSD": 10,
       "cacheReadCostPerMillionUSD": 0.2,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=1048576, max_output=1048576 · Direct vendor pricing with cached-input tier from llm-prices",
+      "notes": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576 · Direct vendor pricing with cached-input tier from llm-prices",
       "brandAssetName": "kimi",
       "organizationName": "Kimi / MoonshotAI"
     },
@@ -9596,7 +9578,7 @@
         "kimi-k3.1-pro",
         "moonshot-ai/kimi-k3.1-pro",
         "kimi/kimi-k3.1-pro",
-        "inferenceapis/moonshotai/kimi-k3.1-pro"
+        "dashscope/kimi-k3.1-pro"
       ],
       "providerID": "kimi",
       "family": "kimi-k3",
@@ -9604,7 +9586,7 @@
       "outputCostPerMillionUSD": 10,
       "cacheReadCostPerMillionUSD": 0.2,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=1048576, max_output=1048576",
+      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "kimi",
       "organizationName": "Kimi / MoonshotAI"
     },
@@ -10083,7 +10065,7 @@
         "xiaomi/mimo-v2.6-flash",
         "xiaomi/mimo-v2.6-flash-20260921",
         "mimo-v2.6-flash",
-        "streamlake/mimo-v2.6-flash"
+        "hyperbolic/mimo-v2.6-flash"
       ],
       "providerID": "xiaomi",
       "family": "mimo-v2",
@@ -10091,7 +10073,7 @@
       "outputCostPerMillionUSD": 0.28,
       "cacheReadCostPerMillionUSD": 0.0028,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "MiMo-V2.6-Flash is an open-source foundation model developed by Xiaomi. Built on a Mixture-of-Experts architecture with 309B total parameters and 15B activated per token, it employs a hybrid attention mechanism for... · context=1048576 · LiteLLM supports_prompt_caching, supports_vision",
+      "notes": "MiMo-V2.6-Flash is an open-source foundation model developed by Xiaomi. Built on a Mixture-of-Experts architecture with 309B total parameters and 15B activated per token, it employs a hybrid attention mechanism for... · context=1048576 · LiteLLM supports_prompt_caching, supports_vision, supports_function_calling, max_input=1048576, max_output=131072",
       "brandAssetName": "xiaomi",
       "organizationName": "Xiaomi"
     },
@@ -10265,7 +10247,8 @@
       "aliases": [
         "minimax/minimax-m4",
         "minimax/minimax-m4-20261203",
-        "minimax-m4"
+        "minimax-m4",
+        "tencent/minimax-m4"
       ],
       "providerID": "minimax",
       "family": "minimax-m4",
@@ -10273,7 +10256,7 @@
       "outputCostPerMillionUSD": 3.1,
       "cacheReadCostPerMillionUSD": 0.05,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon.. · context=1000000",
+      "notes": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon.. · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1000000, max_output=256000",
       "brandAssetName": "minimax",
       "organizationName": "MiniMax"
     },
@@ -11539,15 +11522,15 @@
         "nvidia/nemotron-3-ultra-550b-a55b-20260604",
         "nemotron-3-ultra",
         "nemotron-3-ultra-550b-a55b",
-        "nebius/nvidia/nemotron-3-ultra-550b-a55b"
+        "hyperbolic/nemotron-3-ultra-550b-a55b"
       ],
       "providerID": "nvidia",
       "family": "nemotron-3",
-      "inputCostPerMillionUSD": 1.0,
-      "outputCostPerMillionUSD": 3.0,
-      "cacheReadCostPerMillionUSD": 0.12,
+      "inputCostPerMillionUSD": 0.5,
+      "outputCostPerMillionUSD": 2.2,
+      "cacheReadCostPerMillionUSD": 0.1,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it... · context=262144 · LiteLLM supports_reasoning, supports_function_calling, max_input=1048576, max_output=1048576",
+      "notes": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it... · context=262144 · LiteLLM supports_prompt_caching, supports_function_calling, max_input=202800, max_output=182520",
       "brandAssetName": "nvidia",
       "organizationName": "Nvidia"
     },
@@ -12180,11 +12163,11 @@
       ],
       "providerID": "qwen",
       "family": "qwen-plus",
-      "inputCostPerMillionUSD": 0.4,
-      "outputCostPerMillionUSD": 1.2,
+      "inputCostPerMillionUSD": 0.26,
+      "outputCostPerMillionUSD": 0.78,
       "cacheReadCostPerMillionUSD": 0.052,
       "cacheWriteCostPerMillionUSD": 0.325,
-      "notes": "Qwen-Plus, based on the Qwen2.5 foundation model, is a 131K context model with a balanced performance, speed, and cost combination. · context=1000000 · LiteLLM supports_reasoning, supports_function_calling, max_input=129024, max_output=16384",
+      "notes": "Qwen-Plus, based on the Qwen2.5 foundation model, is a 131K context model with a balanced performance, speed, and cost combination. · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=997952, max_output=32768",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
@@ -12284,7 +12267,7 @@
       "family": "qwen3-235b",
       "inputCostPerMillionUSD": 0.09,
       "outputCostPerMillionUSD": 0.55,
-      "cacheReadCostPerMillionUSD": 0.05,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose  · context=262144 · LiteLLM supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
@@ -12401,7 +12384,7 @@
       "outputCostPerMillionUSD": 0.975,
       "cacheReadCostPerMillionUSD": 0.039,
       "cacheWriteCostPerMillionUSD": 0.24375,
-      "notes": "Qwen3 Coder Flash is Alibaba's fast and cost efficient version of their proprietary Qwen3 Coder Plus. It is a powerful coding agent model specializing in autonomous programming via tool calling... · context=1000000 · LiteLLM supports_reasoning, supports_function_calling, max_input=997952, max_output=65536",
+      "notes": "Qwen3 Coder Flash is Alibaba's fast and cost efficient version of their proprietary Qwen3 Coder Plus. It is a powerful coding agent model specializing in autonomous programming via tool calling... · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=997952, max_output=65536",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
@@ -12527,7 +12510,9 @@
         "qwen3.5-plus-2026-02-15",
         "qwen3.5-plus-2026.02-15",
         "qwen3.5-plus-02-15",
-        "qwen3.5-plus-02.15"
+        "qwen3.5-plus-02.15",
+        "dashscope/qwen3.5-plus-2026-02-15",
+        "dashscope/qwen3.5-plus-2026.02-15"
       ],
       "providerID": "qwen",
       "family": "qwen3-5",
@@ -12535,7 +12520,7 @@
       "outputCostPerMillionUSD": 1.56,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "The Qwen3.5 native vision-language series Plus models are built on a hybrid architecture that integrates linear attention mechanisms with sparse mixture-of-experts models, achieving higher inference efficiency. In a vari · context=1000000",
+      "notes": "The Qwen3.5 native vision-language series Plus models are built on a hybrid architecture that integrates linear attention mechanisms with sparse mixture-of-experts models, achieving higher inference efficiency. In a vari · context=1000000 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=991808, max_output=65536",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
@@ -12546,7 +12531,9 @@
         "qwen/qwen3.5-plus-20260420",
         "qwen3.5-plus-2026-04-20",
         "qwen3.5-plus-2026.04-20",
-        "qwen3.5-plus-20260420"
+        "qwen3.5-plus-20260420",
+        "dashscope/qwen3.5-plus-2026-04-20",
+        "dashscope/qwen3.5-plus-2026.04-20"
       ],
       "providerID": "qwen",
       "family": "qwen3-5",
@@ -12554,7 +12541,7 @@
       "outputCostPerMillionUSD": 1.8,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": 0.375,
-      "notes": "Qwen3.5 Plus (April 2026) is a large-scale multimodal language model from Alibaba. It accepts text, image, and video input and produces text output, with a 1M token context window. This... · context=1000000",
+      "notes": "Qwen3.5 Plus (April 2026) is a large-scale multimodal language model from Alibaba. It accepts text, image, and video input and produces text output, with a 1M token context window. This... · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=991808, max_output=65536",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
@@ -12647,7 +12634,7 @@
       "family": "qwen3-5",
       "inputCostPerMillionUSD": 0.17,
       "outputCostPerMillionUSD": 0.25,
-      "cacheReadCostPerMillionUSD": 0.075,
+      "cacheReadCostPerMillionUSD": 0.0765,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language des · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
@@ -12662,15 +12649,16 @@
         "qwen/qwen3.5-flash-20260224",
         "qwen3.5-flash",
         "qwen3.5-flash-02-23",
-        "qwen3.5-flash-02.23"
+        "qwen3.5-flash-02.23",
+        "dashscope/qwen3.5-flash"
       ],
       "providerID": "qwen",
       "family": "qwen3-5",
-      "inputCostPerMillionUSD": 0.065,
-      "outputCostPerMillionUSD": 0.26,
+      "inputCostPerMillionUSD": 0.1,
+      "outputCostPerMillionUSD": 0.4,
       "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "The Qwen3.5 native vision-language Flash models are built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. Compared to t · context=1000000",
+      "cacheWriteCostPerMillionUSD": 0.125,
+      "notes": "The Qwen3.5 native vision-language Flash models are built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. Compared to t · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=991808, max_output=65536",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
@@ -12687,7 +12675,7 @@
       "family": "qwen3-6",
       "inputCostPerMillionUSD": 0.15,
       "outputCostPerMillionUSD": 0.5,
-      "cacheReadCostPerMillionUSD": 0.0249,
+      "cacheReadCostPerMillionUSD": 0.09462,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs... · context=262144 · LiteLLM supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
@@ -12706,7 +12694,7 @@
       "family": "qwen3-6",
       "inputCostPerMillionUSD": 0.249,
       "outputCostPerMillionUSD": 2.43,
-      "cacheReadCostPerMillionUSD": 0.0249,
+      "cacheReadCostPerMillionUSD": 0.09462,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs... · context=262144",
       "brandAssetName": "qwen",
@@ -12736,7 +12724,8 @@
       "displayName": "Qwen3.6 Flash",
       "aliases": [
         "qwen/qwen3.6-flash",
-        "qwen3.6-flash"
+        "qwen3.6-flash",
+        "dashscope/qwen3.6-flash"
       ],
       "providerID": "qwen",
       "family": "qwen3-6",
@@ -12744,7 +12733,7 @@
       "outputCostPerMillionUSD": 1.125,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": 0.234375,
-      "notes": "Qwen3.6 Flash is a fast, efficient language model from Alibaba's Qwen 3.6 series. It supports text, image, and video input with a 1M token context window. Tiered pricing kicks in... · context=1000000",
+      "notes": "Qwen3.6 Flash is a fast, efficient language model from Alibaba's Qwen 3.6 series. It supports text, image, and video input with a 1M token context window. Tiered pricing kicks in... · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=991808, max_output=65536",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
@@ -12756,7 +12745,7 @@
         "qwen/qwen3.6-plus-04-02",
         "qwen/qwen3.6-plus-04.02",
         "qwen3.6-plus",
-        "together-ai/qwen/qwen3.6-plus"
+        "dashscope/qwen3.6-plus"
       ],
       "providerID": "qwen",
       "family": "qwen3-6",
@@ -12764,7 +12753,7 @@
       "outputCostPerMillionUSD": 3,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": 0.40625,
-      "notes": "Qwen 3.6 Plus builds on a hybrid architecture that combines efficient linear attention with sparse mixture-of-experts routing, enabling strong scalability and high-performance inference. Compared to the 3.5 series, it de · context=1000000 · LiteLLM supports_reasoning, supports_function_calling, max_input=1000000, max_output=1000000",
+      "notes": "Qwen 3.6 Plus builds on a hybrid architecture that combines efficient linear attention with sparse mixture-of-experts routing, enabling strong scalability and high-performance inference. Compared to the 3.5 series, it de · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=991808, max_output=65536",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
@@ -12792,15 +12781,15 @@
         "qwen/qwen3.7-flash",
         "qwen/qwen3.7-flash-20260727",
         "qwen3.7-flash",
-        "kyma/qwen3.7-flash"
+        "dashscope/qwen3.7-flash"
       ],
       "providerID": "qwen",
       "family": "qwen3-7",
-      "inputCostPerMillionUSD": 0.0435,
-      "outputCostPerMillionUSD": 0.1886,
-      "cacheReadCostPerMillionUSD": 0.0081,
+      "inputCostPerMillionUSD": 0.03,
+      "outputCostPerMillionUSD": 0.13,
+      "cacheReadCostPerMillionUSD": 0.006,
       "cacheWriteCostPerMillionUSD": 0.038,
-      "notes": "Qwen3.7 Flash is a vision-language reasoning model from Alibaba. It is suited for multimodal agents, visual coding, search, and computer interaction, with strengths in object recognition, spatial understanding, and real- · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1000000, max_output=8192",
+      "notes": "Qwen3.7 Flash is a vision-language reasoning model from Alibaba. It is suited for multimodal agents, visual coding, search, and computer interaction, with strengths in object recognition, spatial understanding, and real- · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=991808, max_output=131072",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
@@ -12838,7 +12827,7 @@
       "outputCostPerMillionUSD": 0.8808,
       "cacheReadCostPerMillionUSD": 0.0448,
       "cacheWriteCostPerMillionUSD": 0.2752,
-      "notes": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its... · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=991808, max_output=65536",
+      "notes": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its... · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=991808, max_output=131072",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
@@ -12931,7 +12920,7 @@
       "family": "qwen3-8",
       "inputCostPerMillionUSD": 0.034,
       "outputCostPerMillionUSD": 1.25,
-      "cacheReadCostPerMillionUSD": 0.0034,
+      "cacheReadCostPerMillionUSD": 0.01632,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be... · context=262144",
       "brandAssetName": "qwen",
@@ -13042,9 +13031,9 @@
       ],
       "providerID": "qwen",
       "family": "qwen4-35b",
-      "inputCostPerMillionUSD": 0.06,
-      "outputCostPerMillionUSD": 0.36,
-      "cacheReadCostPerMillionUSD": 0.003,
+      "inputCostPerMillionUSD": 0.024,
+      "outputCostPerMillionUSD": 0.144,
+      "cacheReadCostPerMillionUSD": 0.0012,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and... · context=1048576",
       "brandAssetName": "qwen",
