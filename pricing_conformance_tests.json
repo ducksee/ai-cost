@@ -1,0 +1,753 @@
+{
+  "version": 1,
+  "pricingSchemaVersion": 1,
+  "catalogGeneratedAt": "2026-12-10T05:18:05.448771+00:00",
+  "toleranceUSD": 1e-07,
+  "cases": [
+    {
+      "id": "flat_model_fallback_no_pricing_ir",
+      "description": "Flat 4-scalar model without `pricing` IR falls back cleanly to top-level scalars",
+      "modelId": "aion-labs/aion-3.5",
+      "request": {
+        "granularity": "request",
+        "inputTokens": 500000,
+        "outputTokens": 100000,
+        "cacheReadTokens": 200000
+      },
+      "expected": {
+        "totalUSD": 2.25,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 1.5,
+          "outputUSD": 0.6,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.15,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt62_astra_standard_below_272k",
+      "description": "GPT-6.2 Astra standard request below 272K threshold",
+      "modelId": "openai/gpt-6.2-astra",
+      "request": {
+        "granularity": "request",
+        "inputTokens": 100000,
+        "outputTokens": 20000,
+        "cacheReadTokens": 50000,
+        "cacheWriteTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 1.72,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 0.8,
+          "outputUSD": 0.8,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.02,
+          "cacheWriteUSD": 0.1,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt62_astra_boundary_exact_272000_stays_base",
+      "description": "Exact 272,000 total input tokens MUST stay on base tier (strict > threshold)",
+      "modelId": "openai/gpt-6.2-astra",
+      "request": {
+        "granularity": "request",
+        "inputTokens": 172000,
+        "cacheReadTokens": 100000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 1.816,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 1.376,
+          "outputUSD": 0.4,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.04,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt62_astra_boundary_272001_triggers_cliff",
+      "description": "272,001 total input tokens triggers whole-request 272K cliff (2x in/cache, 1.5x out)",
+      "modelId": "openai/gpt-6.2-astra",
+      "request": {
+        "granularity": "request",
+        "inputTokens": 172001,
+        "cacheReadTokens": 100000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 3.432016,
+        "appliedContextThreshold": 272000,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 2.752016,
+          "outputUSD": 0.6,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.08,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt62_astra_priority_2x",
+      "description": "GPT-6.2 Astra priority serviceTier applies 2.0x multiplier",
+      "modelId": "openai/gpt-6.2-astra",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "priority",
+        "inputTokens": 100000,
+        "outputTokens": 10000,
+        "cacheReadTokens": 50000
+      },
+      "expected": {
+        "totalUSD": 2.44,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [
+          "service-tier-priority"
+        ],
+        "breakdown": {
+          "inputUSD": 1.6,
+          "outputUSD": 0.8,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.04,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt62_astra_fast_alias_matches_priority",
+      "description": "Codex /fast alias (`serviceTier: fast`) matches `priority` (2.0x)",
+      "modelId": "openai/gpt-6.2-astra",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "fast",
+        "inputTokens": 100000,
+        "outputTokens": 10000,
+        "cacheReadTokens": 50000
+      },
+      "expected": {
+        "totalUSD": 2.44,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [
+          "service-tier-priority"
+        ],
+        "breakdown": {
+          "inputUSD": 1.6,
+          "outputUSD": 0.8,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.04,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt62_astra_priority_plus_above_272k_stacks",
+      "description": "Priority (2x) stacks multiplicatively with >272K cliff (4x input, 3x output)",
+      "modelId": "openai/gpt-6.2-astra",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "priority",
+        "inputTokens": 200000,
+        "cacheReadTokens": 100000,
+        "outputTokens": 20000
+      },
+      "expected": {
+        "totalUSD": 8.96,
+        "appliedContextThreshold": 272000,
+        "appliedModifiers": [
+          "service-tier-priority"
+        ],
+        "breakdown": {
+          "inputUSD": 6.4,
+          "outputUSD": 2.4,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.16,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt62_astra_ultrafast_3x_plus_above_272k",
+      "description": "GPT-6.2 Astra ultrafast (3x) stacks with >272K cliff (6x input=$48/M, 4.5x output=$180/M)",
+      "modelId": "openai/gpt-6.2-astra",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "ultrafast",
+        "inputTokens": 300000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 16.2,
+        "appliedContextThreshold": 272000,
+        "appliedModifiers": [
+          "service-tier-ultrafast"
+        ],
+        "breakdown": {
+          "inputUSD": 14.4,
+          "outputUSD": 1.8,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt62_astra_cache_write_12h",
+      "description": "GPT-6.2 Astra 12h cache write uses cacheWrite.12h ($20/M base)",
+      "modelId": "openai/gpt-6.2-astra",
+      "request": {
+        "granularity": "request",
+        "inputTokens": 50000,
+        "cacheWrite12hTokens": 100000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 2.8,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 0.4,
+          "outputUSD": 0.4,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 2.0
+        }
+      }
+    },
+    {
+      "id": "gpt62_astra_aggregate_never_triggers_272k_cliff",
+      "description": "Aggregate granularity with 500K total tokens MUST NOT trigger 272K cliff",
+      "modelId": "openai/gpt-6.2-astra",
+      "request": {
+        "granularity": "aggregate",
+        "inputTokens": 500000,
+        "outputTokens": 50000
+      },
+      "expected": {
+        "totalUSD": 6.0,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 4.0,
+          "outputUSD": 2.0,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt62_astra_monoid_context_band_272000",
+      "description": "Monoid bucket with contextBand=272000 triggers >272K even with small token slice",
+      "modelId": "openai/gpt-6.2-astra",
+      "request": {
+        "granularity": "request",
+        "contextBand": 272000,
+        "serviceTier": "priority",
+        "inputTokens": 50000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 2.8,
+        "appliedContextThreshold": 272000,
+        "appliedModifiers": [
+          "service-tier-priority"
+        ],
+        "breakdown": {
+          "inputUSD": 1.6,
+          "outputUSD": 1.2,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt61_sol_ultrafast_6x_plus_above_272k",
+      "description": "GPT-6.1 Sol ultrafast (6x) + >272K ($24/M in, $90/M out, $1.2/M cacheRead, $30/M cacheWrite)",
+      "modelId": "openai/gpt-6.1-sol",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "ultrafast",
+        "inputTokens": 200000,
+        "cacheReadTokens": 100000,
+        "cacheWriteTokens": 50000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 7.32,
+        "appliedContextThreshold": 272000,
+        "appliedModifiers": [
+          "service-tier-ultrafast"
+        ],
+        "breakdown": {
+          "inputUSD": 4.8,
+          "outputUSD": 0.9,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.12,
+          "cacheWriteUSD": 1.5,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt55_priority_2_5x",
+      "description": "GPT-5.5 priority uses model-specific 2.5x multiplier (not hardcoded 2.0x)",
+      "modelId": "openai/gpt-5.5",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "priority",
+        "inputTokens": 100000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 2.0,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [
+          "service-tier-priority"
+        ],
+        "breakdown": {
+          "inputUSD": 1.25,
+          "outputUSD": 0.75,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt56_sol_direct_base_and_priority",
+      "description": "GPT-5.6 Sol uses direct $5/$30/$0.5/$6.25 rates with 2x priority",
+      "modelId": "openai/gpt-5.6-sol",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "priority",
+        "inputTokens": 100000,
+        "cacheReadTokens": 100000,
+        "cacheWriteTokens": 100000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 5.6,
+        "appliedContextThreshold": 272000,
+        "appliedModifiers": [
+          "service-tier-priority"
+        ],
+        "breakdown": {
+          "inputUSD": 2.0,
+          "outputUSD": 0.9,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.2,
+          "cacheWriteUSD": 2.5,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gpt54_flex_non_uniform_component_multiplier",
+      "description": "GPT-5.4 flex applies 0.5x input/output and non-uniform 0.52x cacheRead ($0.13/M)",
+      "modelId": "openai/gpt-5.4",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "flex",
+        "inputTokens": 100000,
+        "cacheReadTokens": 1000000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 0.6125,
+        "appliedContextThreshold": 272000,
+        "appliedModifiers": [
+          "service-tier-flex-above-272k"
+        ],
+        "breakdown": {
+          "inputUSD": 0.25,
+          "outputUSD": 0.1125,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.25,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "claude_opus_55_1m_flat_at_350k_with_1h_cache_write",
+      "description": "Claude Opus 5.5 at 350K total input stays 1M flat (no 200K cliff) and bills cacheWrite1h at $8/M",
+      "modelId": "anthropic/claude-opus-5.5",
+      "request": {
+        "granularity": "request",
+        "inputTokens": 50000,
+        "cacheReadTokens": 250000,
+        "cacheWrite1hTokens": 50000,
+        "outputTokens": 20000
+      },
+      "expected": {
+        "totalUSD": 1.05,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 0.2,
+          "outputUSD": 0.4,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.05,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.4,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "claude_opus_55_fast_plus_us_region_stacks",
+      "description": "Claude Opus 5.5 fast (2.0x) and region=us (1.1x) stack orthogonally (2.2x)",
+      "modelId": "anthropic/claude-opus-5.5",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "fast",
+        "region": "us",
+        "inputTokens": 100000,
+        "cacheWrite1hTokens": 100000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 3.08,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [
+          "service-tier-priority",
+          "region-us"
+        ],
+        "breakdown": {
+          "inputUSD": 0.88,
+          "outputUSD": 0.44,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 1.76,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "claude_opus_55_region_global_and_not_available_noop",
+      "description": "region=global and serviceTier=standard normalize to no-op base rate",
+      "modelId": "anthropic/claude-opus-5.5",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "standard",
+        "region": "global",
+        "inputTokens": 100000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 0.6,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 0.4,
+          "outputUSD": 0.2,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "claude_opus_55_batch_0_5x",
+      "description": "Claude Opus 5.5 batch applies 0.5x",
+      "modelId": "anthropic/claude-opus-5.5",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "batch",
+        "inputTokens": 100000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 0.3,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [
+          "service-tier-batch"
+        ],
+        "breakdown": {
+          "inputUSD": 0.2,
+          "outputUSD": 0.1,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "claude_haiku_55_boundary_100000_base",
+      "description": "Claude Haiku 5.5 at exact 100,000 total input stays on base ($0.1/$0.5, cw1h=$0.2)",
+      "modelId": "anthropic/claude-haiku-5.5",
+      "request": {
+        "granularity": "request",
+        "inputTokens": 50000,
+        "cacheWrite1hTokens": 50000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 0.02,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 0.005,
+          "outputUSD": 0.005,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.01,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "claude_haiku_55_boundary_100001_cliff_5x",
+      "description": "Claude Haiku 5.5 at 100,001 total input triggers >100K 5x cliff ($0.5/$2.5, cw1h=$1.0)",
+      "modelId": "anthropic/claude-haiku-5.5",
+      "request": {
+        "granularity": "request",
+        "inputTokens": 50001,
+        "cacheWrite1hTokens": 50000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 0.1000005,
+        "appliedContextThreshold": 100000,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 0.0250005,
+          "outputUSD": 0.025,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.05,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "claude_haiku_55_monoid_context_band_100000",
+      "description": "Claude Haiku 5.5 Monoid bucket contextBand=100000 triggers >100K cliff",
+      "modelId": "anthropic/claude-haiku-5.5",
+      "request": {
+        "granularity": "request",
+        "contextBand": 100000,
+        "inputTokens": 10000,
+        "cacheWrite1hTokens": 20000,
+        "outputTokens": 5000
+      },
+      "expected": {
+        "totalUSD": 0.0375,
+        "appliedContextThreshold": 100000,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 0.005,
+          "outputUSD": 0.0125,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.02,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gemini4_neon_1m_flat_with_thinking_included_no_double_count",
+      "description": "Gemini 4 Neon at 400K stays 1M flat; outputIncludesReasoning=true avoids double-counting thinking",
+      "modelId": "google/gemini-4-neon",
+      "request": {
+        "granularity": "request",
+        "reasoningEffort": "xhigh",
+        "inputTokens": 300000,
+        "cacheReadTokens": 100000,
+        "outputTokens": 40000,
+        "reasoningTokens": 30000,
+        "outputIncludesReasoning": true
+      },
+      "expected": {
+        "totalUSD": 1.515,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 0.9,
+          "outputUSD": 0.6,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.015,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gemini4_neon_priority_1_8x",
+      "description": "Gemini 4 Neon priority tier applies 1.8x ($5.4/M in, $27/M out, $0.27/M cacheRead)",
+      "modelId": "google/gemini-4-neon",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "priority",
+        "inputTokens": 100000,
+        "cacheReadTokens": 100000,
+        "outputTokens": 10000
+      },
+      "expected": {
+        "totalUSD": 0.837,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [
+          "service-tier-priority"
+        ],
+        "breakdown": {
+          "inputUSD": 0.54,
+          "outputUSD": 0.27,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.027,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "gemini31_pro_batch_non_uniform_cache_read_plus_above_200k",
+      "description": "Gemini 3.1 Pro batch applies 0.5x in/out and 1.0x cacheRead, stacking with >200K cliff",
+      "modelId": "google/gemini-3.1-pro-preview",
+      "request": {
+        "granularity": "request",
+        "serviceTier": "batch",
+        "inputTokens": 150000,
+        "cacheReadTokens": 100000,
+        "outputTokens": 20000
+      },
+      "expected": {
+        "totalUSD": 0.52,
+        "appliedContextThreshold": 200000,
+        "appliedModifiers": [
+          "service-tier-batch-flex"
+        ],
+        "breakdown": {
+          "inputUSD": 0.3,
+          "outputUSD": 0.18,
+          "reasoningUSD": 0.0,
+          "cacheReadUSD": 0.04,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "distinct_reasoning_output_included",
+      "description": "Model with distinct reasoningOutput splits reasoning tokens out when outputIncludesReasoning=true",
+      "modelId": "qwen/qwen-plus",
+      "request": {
+        "granularity": "request",
+        "inputTokens": 100000,
+        "outputTokens": 50000,
+        "reasoningTokens": 30000,
+        "outputIncludesReasoning": true
+      },
+      "expected": {
+        "totalUSD": 0.184,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 0.04,
+          "outputUSD": 0.024,
+          "reasoningUSD": 0.12,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    },
+    {
+      "id": "distinct_reasoning_output_disjoint",
+      "description": "Model with distinct reasoningOutput bills reasoning separately when outputIncludesReasoning=false",
+      "modelId": "qwen/qwen-plus",
+      "request": {
+        "granularity": "request",
+        "inputTokens": 100000,
+        "outputTokens": 20000,
+        "reasoningTokens": 30000,
+        "outputIncludesReasoning": false
+      },
+      "expected": {
+        "totalUSD": 0.184,
+        "appliedContextThreshold": null,
+        "appliedModifiers": [],
+        "breakdown": {
+          "inputUSD": 0.04,
+          "outputUSD": 0.024,
+          "reasoningUSD": 0.12,
+          "cacheReadUSD": 0.0,
+          "cacheWriteUSD": 0.0,
+          "cacheWrite1hUSD": 0.0,
+          "cacheWrite12hUSD": 0.0
+        }
+      }
+    }
+  ],
+  "aliasChecks": [
+    {
+      "alias": "gpt-6",
+      "expectedModelId": "openai/gpt-6-astra"
+    },
+    {
+      "alias": "gpt-5.6",
+      "expectedModelId": "openai/gpt-5.6-sol"
+    },
+    {
+      "alias": "codex/gpt-6.1-sol",
+      "expectedModelId": "openai/gpt-6.1-sol"
+    },
+    {
+      "alias": "claude/claude-opus-5.5",
+      "expectedModelId": "anthropic/claude-opus-5.5"
+    },
+    {
+      "alias": "gemini/gemini-4-neon",
+      "expectedModelId": "google/gemini-4-neon"
+    }
+  ]
+}
