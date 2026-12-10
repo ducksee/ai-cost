@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T05:18:13.382618Z",
+  "updatedAt": "2026-12-10T05:20:18.152079Z",
   "files": {
     "provider": {
       "path": "provider_metadata_catalog.json",
@@ -9,7 +9,7 @@
     },
     "model": {
       "path": "model_metadata_catalog.json",
-      "sha256": "fb47165f43154419353e6d073b9f9bd4edc6e92900fcde07b702418ebcc53008",
+      "sha256": "25d323ce4ff6832bf326a62da64f3d4405e7e38efbb96e7e40533f380f266795",
       "modelCount": 553,
       "pricingSchemaVersion": 1,
       "modelsWithPricingIR": 145
@@ -22,7 +22,7 @@
     },
     "pricingConformanceTests": {
       "path": "pricing_conformance_tests.json",
-      "sha256": "36782b8ed3fccb3dbe8167ecafcb8ef3e12ff433d0458d2db5b4495623d88961",
+      "sha256": "99241ee93303b52be6b69db434483a894bfa682c24a82307dd759733e6700b2f",
       "testCount": 27
     }
   }
