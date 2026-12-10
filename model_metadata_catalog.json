@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-09T11:24:09.523075+00:00",
+  "generatedAt": "2026-12-10T03:03:18.921522+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -171,7 +171,7 @@
       "family": "ergo-1",
       "inputCostPerMillionUSD": 0.765,
       "outputCostPerMillionUSD": 2.385,
-      "cacheReadCostPerMillionUSD": 0.025627,
+      "cacheReadCostPerMillionUSD": 0.029452,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights... · context=1048576",
       "brandAssetName": "amazon",
@@ -2209,9 +2209,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-pro",
-      "inputCostPerMillionUSD": 0.2768,
+      "inputCostPerMillionUSD": 0.1294,
       "outputCostPerMillionUSD": 4.4,
-      "cacheReadCostPerMillionUSD": 0.28,
+      "cacheReadCostPerMillionUSD": 0.13,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Pro family. · context=1048576"
     },
@@ -4289,9 +4289,9 @@
       ],
       "providerID": "gemini",
       "family": "gemma-4",
-      "inputCostPerMillionUSD": 0.0433,
+      "inputCostPerMillionUSD": 0.0498,
       "outputCostPerMillionUSD": 0.159,
-      "cacheReadCostPerMillionUSD": 0.011691,
+      "cacheReadCostPerMillionUSD": 0.013446,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at... · context=262144",
       "brandAssetName": "gemini",
@@ -4311,7 +4311,7 @@
       "family": "gemma-4",
       "inputCostPerMillionUSD": 0.99,
       "outputCostPerMillionUSD": 1.49,
-      "cacheReadCostPerMillionUSD": null,
+      "cacheReadCostPerMillionUSD": 0.1,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function... · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=131072, max_output=40960",
       "brandAssetName": "gemini",
@@ -4347,9 +4347,9 @@
       ],
       "providerID": "gemini",
       "family": "gemma-4",
-      "inputCostPerMillionUSD": 0.096,
+      "inputCostPerMillionUSD": 0.1104,
       "outputCostPerMillionUSD": 0.296,
-      "cacheReadCostPerMillionUSD": 0.05664,
+      "cacheReadCostPerMillionUSD": 0.065136,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function... · context=131072",
       "brandAssetName": "gemini",
@@ -4824,7 +4824,7 @@
       ],
       "providerID": "~z-ai",
       "family": "glm-flash",
-      "inputCostPerMillionUSD": 0.0399,
+      "inputCostPerMillionUSD": 0.0356,
       "outputCostPerMillionUSD": 0.0784,
       "cacheReadCostPerMillionUSD": 0.03,
       "cacheWriteCostPerMillionUSD": null,
@@ -9179,15 +9179,15 @@
         "thinkingmachines/inkling-2-mini",
         "thinkingmachines/inkling-2-mini-20261120",
         "inkling-2-mini",
-        "fireworks-ai/accounts/fireworks/models/inkling-2-mini"
+        "nvidia-nim/thinkingmachines/inkling-2-mini"
       ],
       "providerID": "thinkingmachines",
       "family": "inkling-2",
-      "inputCostPerMillionUSD": 0.15,
-      "outputCostPerMillionUSD": 0.5,
-      "cacheReadCostPerMillionUSD": 0.015,
+      "inputCostPerMillionUSD": 0.06,
+      "outputCostPerMillionUSD": 0.24,
+      "cacheReadCostPerMillionUSD": 0.012,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576"
+      "notes": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared... · context=1048576 · LiteLLM supports_reasoning, supports_function_calling, max_input=1048576"
     },
     {
       "id": "thinkingmachines/inkling-2-mini:tee",
@@ -9808,7 +9808,7 @@
       "outputCostPerMillionUSD": 0.9,
       "cacheReadCostPerMillionUSD": 0.06,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can... · context=262144"
+      "notes": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can... · context=1048576"
     },
     {
       "id": "inclusionai/lingsante-3.1-air-vl",
@@ -11405,7 +11405,7 @@
         "google/gemini-nano-banana-3.20261208",
         "nano-banana-3",
         "gemini-nano-banana-3",
-        "gemini/gemini-nano-banana-3"
+        "fal-ai/google/nano-banana-3"
       ],
       "providerID": "gemini",
       "family": "gemini-nano",
@@ -11413,7 +11413,7 @@
       "outputCostPerMillionUSD": 7.5,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text.... · context=131072 · LiteLLM supports_reasoning, supports_vision, max_input=131072, max_output=65536",
+      "notes": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text.... · context=131072",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
     },
@@ -12595,7 +12595,7 @@
       "providerID": "qwen",
       "family": "qwen3-5",
       "inputCostPerMillionUSD": 0.18,
-      "outputCostPerMillionUSD": 1.5,
+      "outputCostPerMillionUSD": 1.725,
       "cacheReadCostPerMillionUSD": 0.018,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to tho · context=262144",
@@ -12919,7 +12919,7 @@
       "providerID": "qwen",
       "family": "qwen3-8",
       "inputCostPerMillionUSD": 0.034,
-      "outputCostPerMillionUSD": 1.25,
+      "outputCostPerMillionUSD": 1.44,
       "cacheReadCostPerMillionUSD": 0.01632,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be... · context=262144",
