@@ -3269,6 +3269,13 @@
     "output": 5.0
   },
   {
+    "model": "gpt-6.3-astra",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 4.0,
+    "output": 20.0
+  },
+  {
     "model": "gpt-audio",
     "type": "tokens",
     "channel_type": 1,
@@ -9005,15 +9012,15 @@
     "model": "deepseek/deepseek-v4.1-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.06,
+    "input": 0.025,
     "output": 0.24
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0225,
-    "output": 0.125
+    "input": 0.075,
+    "output": 0.3
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -9656,8 +9663,8 @@
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.045,
-    "output": 0.135
+    "input": 0.03375,
+    "output": 0.10125
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",
@@ -11007,8 +11014,8 @@
     "model": "nvidia/nemotron-3.5-lightning",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0125,
-    "output": 0.05
+    "input": 0.025,
+    "output": 0.08
   },
   {
     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -11809,6 +11816,20 @@
     "output": 2.5
   },
   {
+    "model": "openai/gpt-6.3-astra",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 4.0,
+    "output": 20.0
+  },
+  {
+    "model": "openai/gpt-6.3-astra:batch",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 2.0,
+    "output": 10.0
+  },
+  {
     "model": "openai/gpt-audio",
     "type": "tokens",
     "channel_type": 20,
@@ -12316,8 +12337,8 @@
     "model": "qwen/qwen3.6-35b-a3b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0565,
-    "output": 0.425
+    "input": 0.06,
+    "output": 0.45
   },
   {
     "model": "qwen/qwen3.6-flash",
@@ -12379,8 +12400,8 @@
     "model": "qwen/qwen3.8-27b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.02,
-    "output": 0.675
+    "input": 0.03,
+    "output": 0.98
   },
   {
     "model": "qwen/qwen3.8-27b:batch",
@@ -12722,8 +12743,8 @@
     "model": "thinkingmachines/inkling",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.625,
-    "output": 2.53125
+    "input": 0.6,
+    "output": 2.5
   },
   {
     "model": "thinkingmachines/inkling-2-mini",
@@ -12743,8 +12764,8 @@
     "model": "thinkingmachines/inkling-2-small",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.075,
-    "output": 0.25
+    "input": 0.15,
+    "output": 0.5
   },
   {
     "model": "thinkingmachines/inkling-2-small:free",
