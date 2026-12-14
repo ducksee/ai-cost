@@ -9012,15 +9012,15 @@
     "model": "deepseek/deepseek-v4.1-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.07,
-    "output": 0.21
+    "input": 0.025,
+    "output": 0.24
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.075,
-    "output": 0.3
+    "input": 0.013,
+    "output": 0.13
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -9035,6 +9035,13 @@
     "channel_type": 20,
     "input": 0.15,
     "output": 0.6
+  },
+  {
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.075,
+    "output": 0.3
   },
   {
     "model": "deepseek/deepseek-v4.1-flash:batch",
@@ -9663,8 +9670,8 @@
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.03375,
-    "output": 0.10125
+    "input": 0.045,
+    "output": 0.135
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",
@@ -12295,8 +12302,8 @@
     "model": "qwen/qwen3.5-9b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0425,
-    "output": 0.0625
+    "input": 0.0395,
+    "output": 0.058
   },
   {
     "model": "qwen/qwen3.5-flash-02-23",
@@ -12323,8 +12330,8 @@
     "model": "qwen/qwen3.6-27b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.1245,
-    "output": 1.215
+    "input": 0.16,
+    "output": 1.6
   },
   {
     "model": "qwen/qwen3.6-27b:tee",
@@ -12400,8 +12407,8 @@
     "model": "qwen/qwen3.8-27b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.02,
-    "output": 0.675
+    "input": 0.225,
+    "output": 1.5
   },
   {
     "model": "qwen/qwen3.8-27b:batch",
@@ -12498,7 +12505,7 @@
     "model": "reflection/beam-1.0-501b-a23b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.15,
+    "input": 0.125,
     "output": 0.5
   },
   {
@@ -12750,8 +12757,8 @@
     "model": "thinkingmachines/inkling-2-mini",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.03,
-    "output": 0.12
+    "input": 0.0375,
+    "output": 0.15
   },
   {
     "model": "thinkingmachines/inkling-2-mini:tee",
@@ -13377,6 +13384,13 @@
     "output": 0.6245
   },
   {
+    "model": "z-ai/glm-5.3:free",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0,
+    "output": 0
+  },
+  {
     "model": "z-ai/glm-5.4",
     "type": "tokens",
     "channel_type": 20,
@@ -13429,8 +13443,8 @@
     "model": "~deepseek/deepseek-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.013,
-    "output": 0.13
+    "input": 0.0375,
+    "output": 0.15
   },
   {
     "model": "~deepseek/deepseek-flash-latest:tee",
@@ -13499,7 +13513,7 @@
     "model": "~moonshotai/kimi-pro-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.1265,
+    "input": 0.105,
     "output": 4.05
   },
   {
@@ -13578,6 +13592,13 @@
     "channel_type": 20,
     "input": 0.6,
     "output": 2.0
+  },
+  {
+    "model": "~z-ai/glm-latest:free",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0,
+    "output": 0
   },
   {
     "model": "gemini-1.5-flash",
