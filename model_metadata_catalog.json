@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-14T14:07:42.522689+00:00",
+  "generatedAt": "2026-12-15T13:56:52.706612+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -292,9 +292,9 @@
       ],
       "providerID": "reflection",
       "family": "beam-1",
-      "inputCostPerMillionUSD": 0.25,
+      "inputCostPerMillionUSD": 0.3,
       "outputCostPerMillionUSD": 1.0,
-      "cacheReadCostPerMillionUSD": 0.05,
+      "cacheReadCostPerMillionUSD": 0.04,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a... · context=1048576 · LiteLLM supports_prompt_caching, supports_function_calling, max_input=1048576, max_output=1048576"
     },
@@ -2431,8 +2431,8 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-flash",
-      "inputCostPerMillionUSD": 0.075,
-      "outputCostPerMillionUSD": 0.3,
+      "inputCostPerMillionUSD": 0.15,
+      "outputCostPerMillionUSD": 0.6,
       "cacheReadCostPerMillionUSD": 0.003,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Flash family. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=393216"
@@ -2463,9 +2463,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-pro",
-      "inputCostPerMillionUSD": 0.54912,
-      "outputCostPerMillionUSD": 1.64736,
-      "cacheReadCostPerMillionUSD": 0.017472,
+      "inputCostPerMillionUSD": 0.55,
+      "outputCostPerMillionUSD": 2.0,
+      "cacheReadCostPerMillionUSD": 0.3,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Pro family. · context=1048576"
     },
@@ -2678,9 +2678,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.0458,
-      "outputCostPerMillionUSD": 0.27,
-      "cacheReadCostPerMillionUSD": 0.035,
+      "inputCostPerMillionUSD": 0.06,
+      "outputCostPerMillionUSD": 0.18,
+      "cacheReadCostPerMillionUSD": 0.015,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek V4 Flash family. · context=1048576"
     },
@@ -2788,9 +2788,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.026,
-      "outputCostPerMillionUSD": 0.26,
-      "cacheReadCostPerMillionUSD": 0.0013,
+      "inputCostPerMillionUSD": 0.036,
+      "outputCostPerMillionUSD": 0.5,
+      "cacheReadCostPerMillionUSD": 0.01,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1000000, max_output=393216",
       "brandAssetName": "deepseek",
@@ -2845,6 +2845,24 @@
       "inputCostPerMillionUSD": 0.15,
       "outputCostPerMillionUSD": 0.6,
       "cacheReadCostPerMillionUSD": 0.003,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576",
+      "brandAssetName": "deepseek",
+      "organizationName": "DeepSeek"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "displayName": "DeepSeek V4.1 Flash 1214 (batch)",
+      "aliases": [
+        "deepseek/deepseek-v4.1-flash-1214:batch",
+        "deepseek-v4.1-flash-1214-(batch)",
+        "deepseek-v4.1-flash-1214:batch"
+      ],
+      "providerID": "deepseek",
+      "family": "deepseek-v4",
+      "inputCostPerMillionUSD": 0.05,
+      "outputCostPerMillionUSD": 0.2,
+      "cacheReadCostPerMillionUSD": 0.002,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576",
       "brandAssetName": "deepseek",
@@ -5556,9 +5574,9 @@
       ],
       "providerID": "~z-ai",
       "family": "glm-flash",
-      "inputCostPerMillionUSD": 0.0356,
-      "outputCostPerMillionUSD": 0.0815,
-      "cacheReadCostPerMillionUSD": 0.03,
+      "inputCostPerMillionUSD": 0.042,
+      "outputCostPerMillionUSD": 0.184,
+      "cacheReadCostPerMillionUSD": 0.041,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the GLM Flash family. · context=1048576 · LiteLLM supports_vision, supports_function_calling, max_input=1048576, max_output=1048576"
     },
@@ -5588,9 +5606,9 @@
       ],
       "providerID": "~z-ai",
       "family": "glm-latest",
-      "inputCostPerMillionUSD": 1.2,
-      "outputCostPerMillionUSD": 4.0,
-      "cacheReadCostPerMillionUSD": 0.22,
+      "inputCostPerMillionUSD": 1.4,
+      "outputCostPerMillionUSD": 4.4,
+      "cacheReadCostPerMillionUSD": 0.26,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest GLM model from Z.ai. · context=1048576 · LiteLLM supports_reasoning, supports_function_calling, max_input=1048576, max_output=128000"
     },
@@ -10602,7 +10620,7 @@
       "inputCostPerMillionUSD": 2.0,
       "outputCostPerMillionUSD": 6.0,
       "cacheReadCostPerMillionUSD": 0.5,
-      "cacheWriteCostPerMillionUSD": 0.0,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest Grok model from xAI. · context=500000",
       "pricing": {
         "schemaVersion": 1,
@@ -10610,10 +10628,7 @@
         "base": {
           "input": 2.0,
           "output": 6.0,
-          "cacheRead": 0.5,
-          "cacheWrite": {
-            "default": 0.0
-          }
+          "cacheRead": 0.5
         },
         "contextTiers": [
           {
@@ -10623,10 +10638,7 @@
             "rates": {
               "input": 4.0,
               "output": 12.0,
-              "cacheRead": 1.0,
-              "cacheWrite": {
-                "default": 0.0
-              }
+              "cacheRead": 1.0
             }
           }
         ]
@@ -11285,25 +11297,6 @@
       "notes": "*Ling-3.0-flash* is a *124B-parameter Mixture-of-Experts (MoE) model*, with approximately *5.1B parameters activated per token*. The model is designed with *token efficiency and production-scale agentic inference* as key · context=262144 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=262144, max_output=32768"
     },
     {
-      "id": "inclusionai/ling-3.0-flash-vl",
-      "displayName": "Ling 3.0 Flash VL",
-      "aliases": [
-        "inclusionai/ling-3.0-flash-vl",
-        "inclusionai/ling-3-0-flash-vl",
-        "inclusionai/ling-3.0-flash-vl-20260910",
-        "inclusionai/ling-3-0-flash-vl-20260910",
-        "ling-3.0-flash-vl",
-        "ling-3-0-flash-vl"
-      ],
-      "providerID": "inclusionai",
-      "family": "ling-3",
-      "inputCostPerMillionUSD": 0.06,
-      "outputCostPerMillionUSD": 0.18,
-      "cacheReadCostPerMillionUSD": 0.012,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Ling 3.0 Flash VL builds on Ling 3.0 Flash (124B total / 5.5B active MoE from InclusionAI), further strengthening its language capabilities while adding native visual perception and advanced visual... · context=131072"
-    },
-    {
       "id": "inclusionai/ling-3.1-flash",
       "displayName": "Ling 3.1 Flash",
       "aliases": [
@@ -11316,9 +11309,9 @@
       ],
       "providerID": "inclusionai",
       "family": "ling-3",
-      "inputCostPerMillionUSD": 0.3,
-      "outputCostPerMillionUSD": 0.9,
-      "cacheReadCostPerMillionUSD": 0.06,
+      "inputCostPerMillionUSD": 0.075,
+      "outputCostPerMillionUSD": 0.225,
+      "cacheReadCostPerMillionUSD": 0.015,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total. · context=1048576"
     },
@@ -13278,9 +13271,9 @@
       ],
       "providerID": "nvidia",
       "family": "nemotron-3",
-      "inputCostPerMillionUSD": 0.3,
-      "outputCostPerMillionUSD": 1.2,
-      "cacheReadCostPerMillionUSD": 0.06,
+      "inputCostPerMillionUSD": 0.5,
+      "outputCostPerMillionUSD": 2.2,
+      "cacheReadCostPerMillionUSD": 0.1,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it... · context=262144 · LiteLLM max_input=512288, max_output=512288",
       "brandAssetName": "nvidia",
@@ -13319,9 +13312,9 @@
       ],
       "providerID": "nvidia",
       "family": "nemotron-3",
-      "inputCostPerMillionUSD": 0.02,
-      "outputCostPerMillionUSD": 0.09,
-      "cacheReadCostPerMillionUSD": 0.005,
+      "inputCostPerMillionUSD": 0.03,
+      "outputCostPerMillionUSD": 0.15,
+      "cacheReadCostPerMillionUSD": 0.006,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that... · context=1048576 · LiteLLM supports_reasoning, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "nvidia",
@@ -14562,9 +14555,9 @@
       ],
       "providerID": "qwen",
       "family": "qwen3-5",
-      "inputCostPerMillionUSD": 0.079,
-      "outputCostPerMillionUSD": 0.116,
-      "cacheReadCostPerMillionUSD": 0.071,
+      "inputCostPerMillionUSD": 0.077,
+      "outputCostPerMillionUSD": 0.114,
+      "cacheReadCostPerMillionUSD": 0.07,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language des · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
@@ -14909,9 +14902,9 @@
       ],
       "providerID": "qwen",
       "family": "qwen3-8",
-      "inputCostPerMillionUSD": 0.45,
-      "outputCostPerMillionUSD": 3.0,
-      "cacheReadCostPerMillionUSD": 0.1,
+      "inputCostPerMillionUSD": 0.035,
+      "outputCostPerMillionUSD": 1.5,
+      "cacheReadCostPerMillionUSD": 0.0175,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be... · context=1024000 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=131072, max_output=16384",
       "brandAssetName": "qwen",

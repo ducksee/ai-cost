@@ -3255,6 +3255,13 @@
     "output": 5.0
   },
   {
+    "model": "gpt-6.1-terra",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0.5,
+    "output": 2.5
+  },
+  {
     "model": "gpt-6.2-astra",
     "type": "tokens",
     "channel_type": 1,
@@ -3636,8 +3643,8 @@
     "model": "nemotron-3-ultra",
     "type": "tokens",
     "channel_type": 1,
-    "input": 0.15,
-    "output": 0.6
+    "input": 0.25,
+    "output": 1.1
   },
   {
     "model": "nemotron-3-ultra-free",
@@ -3965,36 +3972,36 @@
     "model": "Ling-1T",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "Ling-2.5-1T",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.28571,
-    "output": 0.57143
+    "input": 0.28571429,
+    "output": 0.57142857
   },
   {
     "model": "Ling-flash-2.0",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "Ling-mini-2.0",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "LongCat-2.0",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.35714,
-    "output": 1.42857
+    "input": 0.35714286,
+    "output": 1.42857143
   },
   {
     "model": "LongCat-Flash-Chat",
@@ -4028,29 +4035,29 @@
     "model": "Ring-1T",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "Ring-2.5-1T",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.28571,
-    "output": 0.57143
+    "input": 0.28571429,
+    "output": 0.57142857
   },
   {
     "model": "Ring-flash-2.0",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "Ring-mini-2.0",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "SenseVoiceSmall",
@@ -4518,50 +4525,50 @@
     "model": "deepseek/deepseek-prover-v2-671b",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "doubao-1.5-pro",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.05714,
-    "output": 0.14286
+    "input": 0.05714286,
+    "output": 0.14285714
   },
   {
     "model": "doubao-embedding",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "doubao-seed-1-6",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.08571,
-    "output": 1.14286
+    "input": 0.08571429,
+    "output": 1.14285714
   },
   {
     "model": "doubao-seed-1.6",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.08571,
-    "output": 1.14286
+    "input": 0.08571429,
+    "output": 1.14285714
   },
   {
     "model": "doubao-seedance-1-0-pro",
     "type": "tokens",
     "channel_type": 8,
-    "input": 1.07143,
-    "output": 1.07143
+    "input": 1.07142857,
+    "output": 1.07142857
   },
   {
     "model": "doubao-seedance-1.0-pro",
     "type": "tokens",
     "channel_type": 8,
-    "input": 1.07143,
-    "output": 1.07143
+    "input": 1.07142857,
+    "output": 1.07142857
   },
   {
     "model": "intern-latest",
@@ -4756,15 +4763,15 @@
     "model": "kat-coder",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.42857,
-    "output": 1.71429
+    "input": 0.42857143,
+    "output": 1.71428571
   },
   {
     "model": "kat-coder-256k",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.42857,
-    "output": 1.71429
+    "input": 0.42857143,
+    "output": 1.71428571
   },
   {
     "model": "kat-coder-air-v1",
@@ -4777,8 +4784,8 @@
     "model": "kat-coder-air-v2.5",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.07143,
-    "output": 0.28571
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "kat-coder-exp-72b-1010",
@@ -4805,8 +4812,8 @@
     "model": "kat-coder-pro-v2.5",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.35714,
-    "output": 1.42857
+    "input": 0.35714286,
+    "output": 1.42857143
   },
   {
     "model": "longcat-flash-chat",
@@ -4879,10 +4886,38 @@
     "output": 0
   },
   {
+    "model": "mimo-v2.6-flash",
+    "type": "tokens",
+    "channel_type": 8,
+    "input": 0.07142857,
+    "output": 0.14285714
+  },
+  {
+    "model": "mimo-v2.6-flash-mopd",
+    "type": "tokens",
+    "channel_type": 8,
+    "input": 0.25,
+    "output": 0.5
+  },
+  {
+    "model": "mimo-v2.6-pro",
+    "type": "tokens",
+    "channel_type": 8,
+    "input": 0.21428571,
+    "output": 0.42857143
+  },
+  {
+    "model": "mimo-v2.6-pro-ultraspeed",
+    "type": "tokens",
+    "channel_type": 8,
+    "input": 2.14285714,
+    "output": 4.28571429
+  },
+  {
     "model": "nomic-embed-text-v2-moe",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.01429,
+    "input": 0.01428571,
     "output": 0
   },
   {
@@ -4896,85 +4931,85 @@
     "model": "qwen/qwen3-235b-a22b-fp8",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.10357,
-    "output": 0.41429
+    "input": 0.10357143,
+    "output": 0.41428571
   },
   {
     "model": "qwen/qwen3-30b-a3b-fp8",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.05143,
-    "output": 0.23286
+    "input": 0.05142857,
+    "output": 0.23285714
   },
   {
     "model": "qwen/qwen3-32b-fp8",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.05143,
-    "output": 0.23286
+    "input": 0.05142857,
+    "output": 0.23285714
   },
   {
     "model": "step-1-256k",
     "type": "tokens",
     "channel_type": 8,
-    "input": 6.78571,
-    "output": 21.42857
+    "input": 6.78571429,
+    "output": 21.42857143
   },
   {
     "model": "step-1-32k",
     "type": "tokens",
     "channel_type": 8,
-    "input": 1.07143,
+    "input": 1.07142857,
     "output": 5.0
   },
   {
     "model": "step-1-8k",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.35714,
-    "output": 1.42857
+    "input": 0.35714286,
+    "output": 1.42857143
   },
   {
     "model": "step-1.5v-mini",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.57143,
+    "input": 0.57142857,
     "output": 2.5
   },
   {
     "model": "step-1o-audio",
     "type": "tokens",
     "channel_type": 8,
-    "input": 1.78571,
-    "output": 4.28571
+    "input": 1.78571429,
+    "output": 4.28571429
   },
   {
     "model": "step-1o-turbo-vision",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.17857,
-    "output": 0.57143
+    "input": 0.17857143,
+    "output": 0.57142857
   },
   {
     "model": "step-1o-vision-32k",
     "type": "tokens",
     "channel_type": 8,
-    "input": 1.07143,
+    "input": 1.07142857,
     "output": 5.0
   },
   {
     "model": "step-1v-32k",
     "type": "tokens",
     "channel_type": 8,
-    "input": 1.07143,
+    "input": 1.07142857,
     "output": 5.0
   },
   {
     "model": "step-1v-8k",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.35714,
-    "output": 1.42857
+    "input": 0.35714286,
+    "output": 1.42857143
   },
   {
     "model": "step-1x-edit",
@@ -4988,42 +5023,42 @@
     "type": "times",
     "channel_type": 8,
     "input": 0,
-    "output": 7.14286
+    "output": 7.14285714
   },
   {
     "model": "step-2-16k",
     "type": "tokens",
     "channel_type": 8,
-    "input": 2.71429,
-    "output": 8.57143
+    "input": 2.71428571,
+    "output": 8.57142857
   },
   {
     "model": "step-2-16k-exp",
     "type": "tokens",
     "channel_type": 8,
-    "input": 2.71429,
-    "output": 8.57143
+    "input": 2.71428571,
+    "output": 8.57142857
   },
   {
     "model": "step-2-mini",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.07143,
-    "output": 0.14286
+    "input": 0.07142857,
+    "output": 0.14285714
   },
   {
     "model": "step-2x-large",
     "type": "times",
     "channel_type": 8,
     "input": 0,
-    "output": 7.14286
+    "output": 7.14285714
   },
   {
     "model": "step-3",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.28571,
-    "output": 0.71429
+    "input": 0.28571429,
+    "output": 0.71428571
   },
   {
     "model": "step-3.5-flash",
@@ -5043,14 +5078,21 @@
     "model": "step-3.7-flash",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.09643,
-    "output": 0.57857
+    "input": 0.09642857,
+    "output": 0.57857143
+  },
+  {
+    "model": "step-5",
+    "type": "tokens",
+    "channel_type": 8,
+    "input": 0.5,
+    "output": 1.35
   },
   {
     "model": "step-audio-2",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.71429,
+    "input": 0.71428571,
     "output": 5.0
   },
   {
@@ -5072,34 +5114,34 @@
     "type": "times",
     "channel_type": 8,
     "input": 0,
-    "output": 1.42857
+    "output": 1.42857143
   },
   {
     "model": "step-image-edit-2",
     "type": "times",
     "channel_type": 8,
     "input": 0,
-    "output": 1.42857
+    "output": 1.42857143
   },
   {
     "model": "step-r1-v-mini",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.17857,
-    "output": 0.57143
+    "input": 0.17857143,
+    "output": 0.57142857
   },
   {
     "model": "stepaudio-2.5-chat",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.71429,
-    "output": 1.78571
+    "input": 0.71428571,
+    "output": 1.78571429
   },
   {
     "model": "stepaudio-2.5-realtime",
     "type": "tokens",
     "channel_type": 8,
-    "input": 0.71429,
+    "input": 0.71428571,
     "output": 5.0
   },
   {
@@ -5334,6 +5376,20 @@
     "output": 25.0
   },
   {
+    "model": "claude-mythos-5-1",
+    "type": "tokens",
+    "channel_type": 14,
+    "input": 5.0,
+    "output": 25.0
+  },
+  {
+    "model": "claude-mythos-5-2",
+    "type": "tokens",
+    "channel_type": 14,
+    "input": 4.0,
+    "output": 20.0
+  },
+  {
     "model": "claude-opus-4",
     "type": "tokens",
     "channel_type": 14,
@@ -5484,330 +5540,337 @@
     "model": "DeepSeek-OCR",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.02143,
-    "output": 0.08571
+    "input": 0.02142857,
+    "output": 0.08571429
   },
   {
     "model": "ERNIE-5.1",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.42857,
-    "output": 1.57143
+    "input": 0.42857143,
+    "output": 1.57142857
   },
   {
     "model": "FLUX.1-schnell",
     "type": "times",
     "channel_type": 15,
     "input": 0,
-    "output": 0.14286
+    "output": 0.14285714
   },
   {
     "model": "MuseSteamer-Air-I2V",
     "type": "times",
     "channel_type": 15,
     "input": 0,
-    "output": 71.42857
+    "output": 71.42857143
   },
   {
     "model": "Qwen3-Embedding-0.6B",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "Qwen3-Embedding-4B",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "Qwen3-Embedding-8B",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "Qwen3-Reranker-0.6B",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
+    "input": 0.05714286,
     "output": 0
   },
   {
     "model": "Qwen3-Reranker-4B",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
+    "input": 0.05714286,
     "output": 0
   },
   {
     "model": "Qwen3-Reranker-8B",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
+    "input": 0.05714286,
     "output": 0
   },
   {
     "model": "bce-reranker-base",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "bge-large-en",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "bge-large-zh",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "deepseek-ocr",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.02143,
-    "output": 0.08571
+    "input": 0.02142857,
+    "output": 0.08571429
   },
   {
     "model": "embedding-v1",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "ernie-4.0-turbo",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "ernie-4.0-turbo-128k",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "ernie-4.0-turbo-8k",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "ernie-4.0-turbo-8k-0628",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "ernie-4.0-turbo-8k-latest",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "ernie-4.0-turbo-8k-preview",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "ernie-4.5-0.3b",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.00714,
-    "output": 0.02857
+    "input": 0.00714286,
+    "output": 0.02857143
   },
   {
     "model": "ernie-4.5-21b-a3b",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
-    "output": 0.14286
+    "input": 0.03571429,
+    "output": 0.14285714
   },
   {
     "model": "ernie-4.5-21b-a3b-thinking",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
-    "output": 0.14286
+    "input": 0.03571429,
+    "output": 0.14285714
   },
   {
     "model": "ernie-4.5-8k",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "ernie-4.5-turbo",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
-    "output": 0.22857
+    "input": 0.05714286,
+    "output": 0.22857143
   },
   {
     "model": "ernie-4.5-turbo-128k",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
-    "output": 0.22857
+    "input": 0.05714286,
+    "output": 0.22857143
   },
   {
     "model": "ernie-4.5-turbo-128k-preview",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
-    "output": 0.22857
+    "input": 0.05714286,
+    "output": 0.22857143
   },
   {
     "model": "ernie-4.5-turbo-20260402",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
-    "output": 0.22857
+    "input": 0.05714286,
+    "output": 0.22857143
   },
   {
     "model": "ernie-4.5-turbo-32k",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
-    "output": 0.22857
+    "input": 0.05714286,
+    "output": 0.22857143
   },
   {
     "model": "ernie-4.5-turbo-latest",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
-    "output": 0.22857
+    "input": 0.05714286,
+    "output": 0.22857143
   },
   {
     "model": "ernie-4.5-turbo-vl",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "ernie-4.5-turbo-vl-32k",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "ernie-4.5-turbo-vl-32k-preview",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "ernie-4.5-turbo-vl-latest",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "ernie-4.5-turbo-vl-preview",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "ernie-4.5-vl-28b-a3b",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.07143,
-    "output": 0.28571
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "ernie-5.0-thinking",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.71429,
-    "output": 2.85714
+    "input": 0.71428571,
+    "output": 2.85714286
   },
   {
     "model": "ernie-5.0-thinking-exp",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.71429,
-    "output": 2.85714
+    "input": 0.71428571,
+    "output": 2.85714286
   },
   {
     "model": "ernie-5.0-thinking-latest",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.71429,
-    "output": 2.85714
+    "input": 0.71428571,
+    "output": 2.85714286
   },
   {
     "model": "ernie-5.0-thinking-preview",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.71429,
-    "output": 2.85714
+    "input": 0.71428571,
+    "output": 2.85714286
   },
   {
     "model": "ernie-5.1",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.42857,
-    "output": 1.57143
+    "input": 0.42857143,
+    "output": 1.57142857
+  },
+  {
+    "model": "ernie-5.5-flash-preview",
+    "type": "tokens",
+    "channel_type": 15,
+    "input": 0.14,
+    "output": 0.565
   },
   {
     "model": "ernie-char",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.02143,
-    "output": 0.04286
+    "input": 0.02142857,
+    "output": 0.04285714
   },
   {
     "model": "ernie-char-8k",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.02143,
-    "output": 0.04286
+    "input": 0.02142857,
+    "output": 0.04285714
   },
   {
     "model": "ernie-char-fiction-8k",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.02143,
-    "output": 0.04286
+    "input": 0.02142857,
+    "output": 0.04285714
   },
   {
     "model": "ernie-character",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.02143,
-    "output": 0.04286
+    "input": 0.02142857,
+    "output": 0.04285714
   },
   {
     "model": "ernie-image-turbo",
     "type": "times",
     "channel_type": 15,
     "input": 0,
-    "output": 7.85714
+    "output": 7.85714286
   },
   {
     "model": "ernie-irag-edit",
@@ -5815,6 +5878,13 @@
     "channel_type": 15,
     "input": 0,
     "output": 10.0
+  },
+  {
+    "model": "ernie-light-dt-1.0-intl",
+    "type": "tokens",
+    "channel_type": 15,
+    "input": 0.565,
+    "output": 1.97
   },
   {
     "model": "ernie-lite",
@@ -5834,8 +5904,8 @@
     "model": "ernie-lite-pro-128k",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.01429,
-    "output": 0.02857
+    "input": 0.01428571,
+    "output": 0.02857143
   },
   {
     "model": "ernie-speed",
@@ -5862,8 +5932,8 @@
     "model": "ernie-speed-pro-128k",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.02143,
-    "output": 0.04286
+    "input": 0.02142857,
+    "output": 0.04285714
   },
   {
     "model": "ernie-tiny",
@@ -5883,168 +5953,168 @@
     "model": "ernie-x1-turbo-32k",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.07143,
-    "output": 0.28571
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "ernie-x1-turbo-32k-preview",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.07143,
-    "output": 0.28571
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "ernie-x1.1",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.07143,
-    "output": 0.28571
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "ernie-x1.1-preview",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.07143,
-    "output": 0.28571
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "musesteamer-air-i2v",
     "type": "times",
     "channel_type": 15,
     "input": 0,
-    "output": 71.42857
+    "output": 71.42857143
   },
   {
     "model": "musesteamer-air-image",
     "type": "times",
     "channel_type": 15,
     "input": 0,
-    "output": 3.57143
+    "output": 3.57142857
   },
   {
     "model": "qianfan-check-vl",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.08929,
-    "output": 0.26786
+    "input": 0.08928571,
+    "output": 0.26785714
   },
   {
     "model": "qianfan-composition",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.17857,
-    "output": 0.53571
+    "input": 0.17857143,
+    "output": 0.53571429
   },
   {
     "model": "qianfan-funccaller",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
-    "output": 0.22857
+    "input": 0.05714286,
+    "output": 0.22857143
   },
   {
     "model": "qianfan-ocr",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03214,
-    "output": 0.12857
+    "input": 0.03214286,
+    "output": 0.12857143
   },
   {
     "model": "qianfan-ocr-fast",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.34643,
-    "output": 1.42857
+    "input": 0.34642857,
+    "output": 1.42857143
   },
   {
     "model": "qianfan-toytalk",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.00714,
-    "output": 0.01429
+    "input": 0.00714286,
+    "output": 0.01428571
   },
   {
     "model": "qianfan-vl-1.5-flash",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05357,
-    "output": 0.21429
+    "input": 0.05357143,
+    "output": 0.21428571
   },
   {
     "model": "qianfan-vl-70b",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.57143,
-    "output": 1.71429
+    "input": 0.57142857,
+    "output": 1.71428571
   },
   {
     "model": "qianfan-vl-8b",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.14286,
-    "output": 0.42857
+    "input": 0.14285714,
+    "output": 0.42857143
   },
   {
     "model": "qwen-image",
     "type": "times",
     "channel_type": 15,
     "input": 0,
-    "output": 17.85714
+    "output": 17.85714286
   },
   {
     "model": "qwen-image-edit",
     "type": "times",
     "channel_type": 15,
     "input": 0,
-    "output": 21.42857
+    "output": 21.42857143
   },
   {
     "model": "qwen3-embedding-0.6b",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "qwen3-embedding-4b",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "qwen3-embedding-8b",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "qwen3-reranker-0.6b",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
+    "input": 0.05714286,
     "output": 0
   },
   {
     "model": "qwen3-reranker-4b",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
+    "input": 0.05714286,
     "output": 0
   },
   {
     "model": "qwen3-reranker-8b",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.05714,
+    "input": 0.05714286,
     "output": 0
   },
   {
     "model": "tao-8k",
     "type": "tokens",
     "channel_type": 15,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
@@ -6114,29 +6184,29 @@
     "model": "charglm-4",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.07143,
-    "output": 0.07143
+    "input": 0.07142857,
+    "output": 0.07142857
   },
   {
     "model": "codegeex-4",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.00714,
-    "output": 0.00714
+    "input": 0.00714286,
+    "output": 0.00714286
   },
   {
     "model": "cogvideox-2",
     "type": "times",
     "channel_type": 16,
     "input": 0,
-    "output": 35.71429
+    "output": 35.71428571
   },
   {
     "model": "cogvideox-3",
     "type": "times",
     "channel_type": 16,
     "input": 0,
-    "output": 71.42857
+    "output": 71.42857143
   },
   {
     "model": "cogvideox-flash",
@@ -6157,42 +6227,42 @@
     "type": "times",
     "channel_type": 16,
     "input": 0,
-    "output": 4.28571
+    "output": 4.28571429
   },
   {
     "model": "embedding-2",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "embedding-3",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "emohaa",
     "type": "tokens",
     "channel_type": 16,
-    "input": 1.07143,
-    "output": 1.07143
+    "input": 1.07142857,
+    "output": 1.07142857
   },
   {
     "model": "glm-4",
     "type": "tokens",
     "channel_type": 16,
-    "input": 7.14286,
-    "output": 3.57143
+    "input": 7.14285714,
+    "output": 3.57142857
   },
   {
     "model": "glm-4-0520",
     "type": "tokens",
     "channel_type": 16,
-    "input": 7.14286,
-    "output": 3.57143
+    "input": 7.14285714,
+    "output": 3.57142857
   },
   {
     "model": "glm-4-32b-0414-128k",
@@ -6205,28 +6275,28 @@
     "model": "glm-4-air",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.03571,
-    "output": 0.01786
+    "input": 0.03571429,
+    "output": 0.01785714
   },
   {
     "model": "glm-4-air-250414",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.03571,
-    "output": 0.01786
+    "input": 0.03571429,
+    "output": 0.01785714
   },
   {
     "model": "glm-4-airx",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.71429,
+    "input": 0.71428571,
     "output": 0
   },
   {
     "model": "glm-4-assistant",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.35714,
+    "input": 0.35714286,
     "output": 0
   },
   {
@@ -6247,29 +6317,29 @@
     "model": "glm-4-flashx-250414",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.00714,
-    "output": 0.00357
+    "input": 0.00714286,
+    "output": 0.00357143
   },
   {
     "model": "glm-4-long",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.07143,
-    "output": 0.03571
+    "input": 0.07142857,
+    "output": 0.03571429
   },
   {
     "model": "glm-4-plus",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.35714,
-    "output": 0.17857
+    "input": 0.35714286,
+    "output": 0.17857143
   },
   {
     "model": "glm-4-voice",
     "type": "tokens",
     "channel_type": 16,
-    "input": 5.71429,
-    "output": 5.71429
+    "input": 5.71428571,
+    "output": 5.71428571
   },
   {
     "model": "glm-4.1v-thinking-flash",
@@ -6282,7 +6352,7 @@
     "model": "glm-4.1v-thinking-flashx",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.14286,
+    "input": 0.14285714,
     "output": 0
   },
   {
@@ -6296,8 +6366,8 @@
     "model": "glm-4.5-air",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.08571,
-    "output": 0.57143
+    "input": 0.08571429,
+    "output": 0.57142857
   },
   {
     "model": "glm-4.5-airx",
@@ -6324,8 +6394,8 @@
     "model": "glm-4.5v",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.28571,
-    "output": 0.85714
+    "input": 0.28571429,
+    "output": 0.85714286
   },
   {
     "model": "glm-4.6",
@@ -6338,8 +6408,8 @@
     "model": "glm-4.6v",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.14286,
-    "output": 0.42857
+    "input": 0.14285714,
+    "output": 0.42857143
   },
   {
     "model": "glm-4.6v-flash",
@@ -6352,8 +6422,8 @@
     "model": "glm-4.6v-flashx",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.02143,
-    "output": 0.21429
+    "input": 0.02142857,
+    "output": 0.21428571
   },
   {
     "model": "glm-4.7",
@@ -6373,8 +6443,8 @@
     "model": "glm-4.7-flashx",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.03571,
-    "output": 0.21429
+    "input": 0.03571429,
+    "output": 0.21428571
   },
   {
     "model": "glm-4.7-free",
@@ -6394,8 +6464,8 @@
     "model": "glm-4v-plus-0111",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.28571,
-    "output": 0.14286
+    "input": 0.28571429,
+    "output": 0.14285714
   },
   {
     "model": "glm-5",
@@ -6416,7 +6486,7 @@
     "type": "tokens",
     "channel_type": 16,
     "input": 0.5,
-    "output": 1.85714
+    "output": 1.85714286
   },
   {
     "model": "glm-5.1",
@@ -6454,6 +6524,27 @@
     "output": 0
   },
   {
+    "model": "glm-5.3-flashx",
+    "type": "tokens",
+    "channel_type": 16,
+    "input": 0.14285714,
+    "output": 0.5
+  },
+  {
+    "model": "glm-5.3-flashx-legal",
+    "type": "tokens",
+    "channel_type": 16,
+    "input": 0.185,
+    "output": 0.625
+  },
+  {
+    "model": "glm-5.4",
+    "type": "tokens",
+    "channel_type": 16,
+    "input": 0.57142857,
+    "output": 2.0
+  },
+  {
     "model": "glm-5v-turbo",
     "type": "tokens",
     "channel_type": 16,
@@ -6464,7 +6555,7 @@
     "model": "glm-asr-2512",
     "type": "tokens",
     "channel_type": 16,
-    "input": 1.14286,
+    "input": 1.14285714,
     "output": 0
   },
   {
@@ -6472,7 +6563,7 @@
     "type": "times",
     "channel_type": 16,
     "input": 0,
-    "output": 7.14286
+    "output": 7.14285714
   },
   {
     "model": "glm-ocr",
@@ -6485,28 +6576,28 @@
     "model": "glm-realtime-air",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.02143,
+    "input": 0.02142857,
     "output": 0
   },
   {
     "model": "glm-realtime-flash",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.01286,
+    "input": 0.01285714,
     "output": 0
   },
   {
     "model": "glm-z1-air",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "glm-z1-airx",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.35714,
+    "input": 0.35714286,
     "output": 0
   },
   {
@@ -6520,14 +6611,14 @@
     "model": "glm-z1-flashx",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.00714,
+    "input": 0.00714286,
     "output": 0
   },
   {
     "model": "rerank",
     "type": "tokens",
     "channel_type": 16,
-    "input": 0.05714,
+    "input": 0.05714286,
     "output": 0
   },
   {
@@ -6535,42 +6626,42 @@
     "type": "times",
     "channel_type": 16,
     "input": 0,
-    "output": 89.28571
+    "output": 89.28571429
   },
   {
     "model": "vidu2-reference",
     "type": "times",
     "channel_type": 16,
     "input": 0,
-    "output": 178.57143
+    "output": 178.57142857
   },
   {
     "model": "vidu2-start-end",
     "type": "times",
     "channel_type": 16,
     "input": 0,
-    "output": 89.28571
+    "output": 89.28571429
   },
   {
     "model": "viduq1-image",
     "type": "times",
     "channel_type": 16,
     "input": 0,
-    "output": 178.57143
+    "output": 178.57142857
   },
   {
     "model": "viduq1-start-end",
     "type": "times",
     "channel_type": 16,
     "input": 0,
-    "output": 178.57143
+    "output": 178.57142857
   },
   {
     "model": "viduq1-text",
     "type": "times",
     "channel_type": 16,
     "input": 0,
-    "output": 178.57143
+    "output": 178.57142857
   },
   {
     "model": "Qwen2.5-72B-Instruct",
@@ -6583,15 +6674,15 @@
     "model": "gte-rerank-v2",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.05714,
+    "input": 0.05714286,
     "output": 0
   },
   {
     "model": "gui-plus",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.10714,
-    "output": 0.32143
+    "input": 0.10714286,
+    "output": 0.32142857
   },
   {
     "model": "multimodal-embedding-v1",
@@ -6604,43 +6695,43 @@
     "model": "qvq-72b-preview",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.85714,
-    "output": 2.57143
+    "input": 0.85714286,
+    "output": 2.57142857
   },
   {
     "model": "qvq-max",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.57143,
-    "output": 2.28571
+    "input": 0.57142857,
+    "output": 2.28571429
   },
   {
     "model": "qvq-plus",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.35714
+    "input": 0.14285714,
+    "output": 0.35714286
   },
   {
     "model": "qwen-audio-3.0-realtime-flash",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.21429,
-    "output": 2.14286
+    "input": 0.21428571,
+    "output": 2.14285714
   },
   {
     "model": "qwen-audio-3.0-realtime-plus",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.35714,
-    "output": 2.85714
+    "input": 0.35714286,
+    "output": 2.85714286
   },
   {
     "model": "qwen-audio-3.0-tts-flash",
     "type": "times",
     "channel_type": 17,
     "input": 0,
-    "output": 71.42857
+    "output": 71.42857143
   },
   {
     "model": "qwen-audio-3.0-tts-plus",
@@ -6695,232 +6786,232 @@
     "model": "qwen-coder-turbo",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.42857
+    "input": 0.14285714,
+    "output": 0.42857143
   },
   {
     "model": "qwen-coder-turbo-latest",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.42857
+    "input": 0.14285714,
+    "output": 0.42857143
   },
   {
     "model": "qwen-deep-research",
     "type": "tokens",
     "channel_type": 17,
-    "input": 3.85714,
-    "output": 11.64286
+    "input": 3.85714286,
+    "output": 11.64285714
   },
   {
     "model": "qwen-deep-research-2025-12-15",
     "type": "tokens",
     "channel_type": 17,
-    "input": 5.64286,
-    "output": 16.85714
+    "input": 5.64285714,
+    "output": 16.85714286
   },
   {
     "model": "qwen-doc-turbo",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.04286,
-    "output": 0.07143
+    "input": 0.04285714,
+    "output": 0.07142857
   },
   {
     "model": "qwen-flash",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.01071,
-    "output": 0.10714
+    "input": 0.01071429,
+    "output": 0.10714286
   },
   {
     "model": "qwen-flash-character",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.01786,
-    "output": 0.10714
+    "input": 0.01785714,
+    "output": 0.10714286
   },
   {
     "model": "qwen-flash-character-2026-02-26",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.01286,
-    "output": 0.10714
+    "input": 0.01285714,
+    "output": 0.10714286
   },
   {
     "model": "qwen-long",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.03571,
-    "output": 0.14286
+    "input": 0.03571429,
+    "output": 0.14285714
   },
   {
     "model": "qwen-math-plus",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.28571,
-    "output": 0.85714
+    "input": 0.28571429,
+    "output": 0.85714286
   },
   {
     "model": "qwen-math-plus-latest",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.28571,
-    "output": 0.85714
+    "input": 0.28571429,
+    "output": 0.85714286
   },
   {
     "model": "qwen-math-turbo",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.42857
+    "input": 0.14285714,
+    "output": 0.42857143
   },
   {
     "model": "qwen-math-turbo-latest",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.42857
+    "input": 0.14285714,
+    "output": 0.42857143
   },
   {
     "model": "qwen-max",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.17143,
-    "output": 0.68571
+    "input": 0.17142857,
+    "output": 0.68571429
   },
   {
     "model": "qwen-max-latest",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.17143,
-    "output": 0.68571
+    "input": 0.17142857,
+    "output": 0.68571429
   },
   {
     "model": "qwen-mt-flash",
     "type": "tokens",
     "channel_type": 17,
     "input": 0.05,
-    "output": 0.13929
+    "output": 0.13928571
   },
   {
     "model": "qwen-mt-image",
     "type": "times",
     "channel_type": 17,
     "input": 0,
-    "output": 0.21429
+    "output": 0.21428571
   },
   {
     "model": "qwen-mt-lite",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.04286,
-    "output": 0.11429
+    "input": 0.04285714,
+    "output": 0.11428571
   },
   {
     "model": "qwen-mt-plus",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.12857,
-    "output": 0.38571
+    "input": 0.12857143,
+    "output": 0.38571429
   },
   {
     "model": "qwen-mt-turbo",
     "type": "tokens",
     "channel_type": 17,
     "input": 0.05,
-    "output": 0.13929
+    "output": 0.13928571
   },
   {
     "model": "qwen-omni-turbo",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.02857,
-    "output": 0.11429
+    "input": 0.02857143,
+    "output": 0.11428571
   },
   {
     "model": "qwen-omni-turbo-latest",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.02857,
-    "output": 0.11429
+    "input": 0.02857143,
+    "output": 0.11428571
   },
   {
     "model": "qwen-omni-turbo-realtime",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.11429,
-    "output": 0.45714
+    "input": 0.11428571,
+    "output": 0.45714286
   },
   {
     "model": "qwen-omni-turbo-realtime-latest",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.11429,
-    "output": 0.45714
+    "input": 0.11428571,
+    "output": 0.45714286
   },
   {
     "model": "qwen-plus",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.05714,
-    "output": 0.14286
+    "input": 0.05714286,
+    "output": 0.14285714
   },
   {
     "model": "qwen-plus-character",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.05714,
-    "output": 0.14286
+    "input": 0.05714286,
+    "output": 0.14285714
   },
   {
     "model": "qwen-plus-latest",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.05714,
-    "output": 0.14286
+    "input": 0.05714286,
+    "output": 0.14285714
   },
   {
     "model": "qwen-turbo",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.02143,
-    "output": 0.04286
+    "input": 0.02142857,
+    "output": 0.04285714
   },
   {
     "model": "qwen-vl-max",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.11429,
-    "output": 0.28571
+    "input": 0.11428571,
+    "output": 0.28571429
   },
   {
     "model": "qwen-vl-max-latest",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.11429,
-    "output": 0.28571
+    "input": 0.11428571,
+    "output": 0.28571429
   },
   {
     "model": "qwen-vl-ocr",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.02143,
-    "output": 0.03571
+    "input": 0.35714286,
+    "output": 0.35714286
   },
   {
     "model": "qwen-vl-plus",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.05714,
-    "output": 0.14286
+    "input": 0.05714286,
+    "output": 0.14285714
   },
   {
     "model": "qwen-vl-plus-latest",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.05714,
-    "output": 0.14286
+    "input": 0.05714286,
+    "output": 0.14285714
   },
   {
     "model": "qwen2.5-0.5b-instruct",
@@ -6940,50 +7031,50 @@
     "model": "qwen2.5-14b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.07143,
-    "output": 0.21429
+    "input": 0.07142857,
+    "output": 0.21428571
   },
   {
     "model": "qwen2.5-14b-instruct-1m",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.07143,
-    "output": 0.21429
+    "input": 0.07142857,
+    "output": 0.21428571
   },
   {
     "model": "qwen2.5-32b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.42857
+    "input": 0.14285714,
+    "output": 0.42857143
   },
   {
     "model": "qwen2.5-3b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.02143,
-    "output": 0.06429
+    "input": 0.02142857,
+    "output": 0.06428571
   },
   {
     "model": "qwen2.5-72b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.28571,
-    "output": 0.85714
+    "input": 0.28571429,
+    "output": 0.85714286
   },
   {
     "model": "qwen2.5-7b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.03571,
-    "output": 0.07143
+    "input": 0.03571429,
+    "output": 0.07142857
   },
   {
     "model": "qwen2.5-7b-instruct-1m",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.03571,
-    "output": 0.07143
+    "input": 0.03571429,
+    "output": 0.07142857
   },
   {
     "model": "qwen2.5-coder-0.5b-instruct",
@@ -7003,15 +7094,15 @@
     "model": "qwen2.5-coder-14b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.42857
+    "input": 0.14285714,
+    "output": 0.42857143
   },
   {
     "model": "qwen2.5-coder-32b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.42857
+    "input": 0.14285714,
+    "output": 0.42857143
   },
   {
     "model": "qwen2.5-coder-3b-instruct",
@@ -7024,57 +7115,57 @@
     "model": "qwen2.5-coder-7b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.07143,
-    "output": 0.14286
+    "input": 0.07142857,
+    "output": 0.14285714
   },
   {
     "model": "qwen2.5-math-72b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.28571,
-    "output": 0.85714
+    "input": 0.28571429,
+    "output": 0.85714286
   },
   {
     "model": "qwen2.5-math-7b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.07143,
-    "output": 0.14286
+    "input": 0.07142857,
+    "output": 0.14285714
   },
   {
     "model": "qwen2.5-omni-7b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.04286,
-    "output": 0.17143
+    "input": 0.04285714,
+    "output": 0.17142857
   },
   {
     "model": "qwen2.5-vl-32b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.57143,
-    "output": 1.71429
+    "input": 0.57142857,
+    "output": 1.71428571
   },
   {
     "model": "qwen2.5-vl-3b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.08571,
-    "output": 0.25714
+    "input": 0.08571429,
+    "output": 0.25714286
   },
   {
     "model": "qwen2.5-vl-72b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 1.14286,
-    "output": 3.42857
+    "input": 1.14285714,
+    "output": 3.42857143
   },
   {
     "model": "qwen2.5-vl-7b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.35714
+    "input": 0.14285714,
+    "output": 0.35714286
   },
   {
     "model": "qwen2.5-vl-embedding",
@@ -7087,64 +7178,64 @@
     "model": "qwen3",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.57143
+    "input": 0.14285714,
+    "output": 0.57142857
   },
   {
     "model": "qwen3-0.6b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.02143,
-    "output": 0.08571
+    "input": 0.02142857,
+    "output": 0.08571429
   },
   {
     "model": "qwen3-1.7b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.02143,
-    "output": 0.08571
+    "input": 0.02142857,
+    "output": 0.08571429
   },
   {
     "model": "qwen3-14b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.07143,
-    "output": 0.28571
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "qwen3-235b-a22b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.57143
+    "input": 0.14285714,
+    "output": 0.57142857
   },
   {
     "model": "qwen3-30b-a3b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.05357,
-    "output": 0.21429
+    "input": 0.05357143,
+    "output": 0.21428571
   },
   {
     "model": "qwen3-32b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.57143
+    "input": 0.14285714,
+    "output": 0.57142857
   },
   {
     "model": "qwen3-4b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.02143,
-    "output": 0.08571
+    "input": 0.02142857,
+    "output": 0.08571429
   },
   {
     "model": "qwen3-8b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.03571,
-    "output": 0.14286
+    "input": 0.03571429,
+    "output": 0.14285714
   },
   {
     "model": "qwen3-coder",
@@ -7157,211 +7248,211 @@
     "model": "qwen3-coder-30b-a3b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.16071,
-    "output": 0.64286
+    "input": 0.16071429,
+    "output": 0.64285714
   },
   {
     "model": "qwen3-coder-480b-a35b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.64286,
-    "output": 2.57143
+    "input": 0.64285714,
+    "output": 2.57142857
   },
   {
     "model": "qwen3-coder-flash",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.10714,
-    "output": 0.42857
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "qwen3-coder-next",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.10714,
-    "output": 0.42857
+    "input": 0.10714286,
+    "output": 0.42857143
   },
   {
     "model": "qwen3-coder-plus",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.42857,
-    "output": 1.71429
+    "input": 0.42857143,
+    "output": 1.71428571
   },
   {
     "model": "qwen3-livetranslate-flash",
     "type": "tokens",
     "channel_type": 17,
     "input": 0,
-    "output": 0.71429
+    "output": 0.71428571
   },
   {
     "model": "qwen3-livetranslate-flash-realtime",
     "type": "tokens",
     "channel_type": 17,
     "input": 0,
-    "output": 4.57143
+    "output": 4.57142857
   },
   {
     "model": "qwen3-max",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "qwen3-max-preview",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.71429,
-    "output": 2.85714
+    "input": 0.71428571,
+    "output": 2.85714286
   },
   {
     "model": "qwen3-mini",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.05357,
-    "output": 0.21429
+    "input": 0.05357143,
+    "output": 0.21428571
   },
   {
     "model": "qwen3-mini-thinking",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.05357,
-    "output": 0.21429
+    "input": 0.05357143,
+    "output": 0.21428571
   },
   {
     "model": "qwen3-nano",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.03571,
-    "output": 0.14286
+    "input": 0.03571429,
+    "output": 0.14285714
   },
   {
     "model": "qwen3-next",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.07143,
-    "output": 0.28571
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "qwen3-next-80b-a3b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.07143,
-    "output": 0.28571
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "qwen3-next-80b-a3b-thinking",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.07143,
-    "output": 0.71429
+    "input": 0.07142857,
+    "output": 0.71428571
   },
   {
     "model": "qwen3-next-thinking",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.07143,
-    "output": 0.71429
+    "input": 0.07142857,
+    "output": 0.71428571
   },
   {
     "model": "qwen3-omni-30b-a3b-captioner",
     "type": "tokens",
     "channel_type": 17,
-    "input": 1.12857,
-    "output": 0.90714
+    "input": 1.12857143,
+    "output": 0.90714286
   },
   {
     "model": "qwen3-omni-flash",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.12857,
-    "output": 0.49286
+    "input": 0.12857143,
+    "output": 0.49285714
   },
   {
     "model": "qwen3-omni-flash-realtime",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.15714,
-    "output": 0.59286
+    "input": 0.15714286,
+    "output": 0.59285714
   },
   {
     "model": "qwen3-pico",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.02143,
-    "output": 0.08571
+    "input": 0.02142857,
+    "output": 0.08571429
   },
   {
     "model": "qwen3-rerank",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "qwen3-thinking",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 1.42857
+    "input": 0.14285714,
+    "output": 1.42857143
   },
   {
     "model": "qwen3-vl-235b-a22b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.57143
+    "input": 0.14285714,
+    "output": 0.57142857
   },
   {
     "model": "qwen3-vl-235b-a22b-thinking",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 1.42857
+    "input": 0.14285714,
+    "output": 1.42857143
   },
   {
     "model": "qwen3-vl-30b-a3b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.05357,
-    "output": 0.21429
+    "input": 0.05357143,
+    "output": 0.21428571
   },
   {
     "model": "qwen3-vl-30b-a3b-thinking",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.05357,
-    "output": 0.53571
+    "input": 0.05357143,
+    "output": 0.53571429
   },
   {
     "model": "qwen3-vl-32b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.57143
+    "input": 0.14285714,
+    "output": 0.57142857
   },
   {
     "model": "qwen3-vl-32b-thinking",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 1.42857
+    "input": 0.14285714,
+    "output": 1.42857143
   },
   {
     "model": "qwen3-vl-8b-instruct",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.03571,
-    "output": 0.14286
+    "input": 0.03571429,
+    "output": 0.14285714
   },
   {
     "model": "qwen3-vl-8b-thinking",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.03571,
-    "output": 0.35714
+    "input": 0.03571429,
+    "output": 0.35714286
   },
   {
     "model": "qwen3-vl-embedding",
@@ -7374,15 +7465,15 @@
     "model": "qwen3-vl-flash",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.02143,
-    "output": 0.21429
+    "input": 0.02142857,
+    "output": 0.21428571
   },
   {
     "model": "qwen3-vl-plus",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.10714,
-    "output": 1.07143
+    "input": 0.07142857,
+    "output": 0.71428571
   },
   {
     "model": "qwen3-vl-rerank",
@@ -7395,78 +7486,78 @@
     "model": "qwen3.5-122b-a10b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.05714,
-    "output": 0.45714
+    "input": 0.05714286,
+    "output": 0.45714286
   },
   {
     "model": "qwen3.5-27b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.04286,
-    "output": 0.34286
+    "input": 0.04285714,
+    "output": 0.34285714
   },
   {
     "model": "qwen3.5-35b-a3b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.02857,
-    "output": 0.22857
+    "input": 0.02857143,
+    "output": 0.22857143
   },
   {
     "model": "qwen3.5-397b-a17b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.08571,
-    "output": 0.51429
+    "input": 0.08571429,
+    "output": 0.51428571
   },
   {
     "model": "qwen3.5-flash",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.01429,
-    "output": 0.14286
+    "input": 0.01428571,
+    "output": 0.14285714
   },
   {
     "model": "qwen3.5-livetranslate-flash-realtime",
     "type": "tokens",
     "channel_type": 17,
     "input": 0,
-    "output": 7.14286
+    "output": 7.14285714
   },
   {
     "model": "qwen3.5-ocr",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.03571,
-    "output": 0.14286
+    "input": 0.03571429,
+    "output": 0.14285714
   },
   {
     "model": "qwen3.5-omni-flash",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.15714,
+    "input": 0.15714286,
     "output": 0.95
   },
   {
     "model": "qwen3.5-omni-flash-realtime",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.23571,
-    "output": 1.42857
+    "input": 0.23571429,
+    "output": 1.42857143
   },
   {
     "model": "qwen3.5-omni-plus",
     "type": "tokens",
     "channel_type": 17,
     "input": 0.5,
-    "output": 2.85714
+    "output": 2.85714286
   },
   {
     "model": "qwen3.5-omni-plus-realtime",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.71429,
-    "output": 4.28571
+    "input": 0.71428571,
+    "output": 4.28571429
   },
   {
     "model": "qwen3.5-plus",
@@ -7479,29 +7570,29 @@
     "model": "qwen3.6-27b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.21429,
-    "output": 1.28571
+    "input": 0.21428571,
+    "output": 1.28571429
   },
   {
     "model": "qwen3.6-35b-a3b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.12857,
-    "output": 0.77143
+    "input": 0.12857143,
+    "output": 0.77142857
   },
   {
     "model": "qwen3.6-flash",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.08571,
-    "output": 0.51429
+    "input": 0.08571429,
+    "output": 0.51428571
   },
   {
     "model": "qwen3.6-max-preview",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.64286,
-    "output": 3.85714
+    "input": 0.64285714,
+    "output": 3.85714286
   },
   {
     "model": "qwen3.6-plus",
@@ -7521,29 +7612,29 @@
     "model": "qwen3.7-flash",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.04286,
-    "output": 0.17143
+    "input": 0.04285714,
+    "output": 0.17142857
   },
   {
     "model": "qwen3.7-max",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.85714,
-    "output": 2.57143
+    "input": 0.85714286,
+    "output": 2.57142857
   },
   {
     "model": "qwen3.7-max-preview",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.85714,
-    "output": 2.57143
+    "input": 0.85714286,
+    "output": 2.57142857
   },
   {
     "model": "qwen3.7-plus",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.57143
+    "input": 0.14285714,
+    "output": 0.57142857
   },
   {
     "model": "qwen3.8-flash",
@@ -7563,8 +7654,8 @@
     "model": "qwen3.8-max-prime",
     "type": "tokens",
     "channel_type": 17,
-    "input": 1.71429,
-    "output": 5.14286
+    "input": 1.71428571,
+    "output": 5.14285714
   },
   {
     "model": "qwen3.8-omni-flash",
@@ -7584,71 +7675,71 @@
     "model": "qwq-32b",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.42857
+    "input": 0.14285714,
+    "output": 0.42857143
   },
   {
     "model": "qwq-32b-preview",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.14286,
-    "output": 0.42857
+    "input": 0.14285714,
+    "output": 0.42857143
   },
   {
     "model": "qwq-plus",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.11429,
-    "output": 0.28571
+    "input": 0.11428571,
+    "output": 0.28571429
   },
   {
     "model": "text-embedding-v3",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "text-embedding-v4",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "tongyi-embedding-vision-flash",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.01071,
+    "input": 0.01071429,
     "output": 0
   },
   {
     "model": "tongyi-embedding-vision-plus",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "tongyi-intent-detect-v3",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.02857,
-    "output": 0.07143
+    "input": 0.02857143,
+    "output": 0.07142857
   },
   {
     "model": "tongyi-xiaomi-analysis-flash",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.01429,
-    "output": 0.02857
+    "input": 0.01428571,
+    "output": 0.02857143
   },
   {
     "model": "tongyi-xiaomi-analysis-pro",
     "type": "tokens",
     "channel_type": 17,
-    "input": 0.07143,
-    "output": 0.19286
+    "input": 0.07142857,
+    "output": 0.19285714
   },
   {
     "model": "01-ai/yi-large",
@@ -8900,8 +8991,8 @@
     "model": "deepseek-ai/deepseek-v4.1-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.14286,
-    "output": 0.57143
+    "input": 0.005,
+    "output": 0.6
   },
   {
     "model": "deepseek/deepseek-chat",
@@ -9019,8 +9110,8 @@
     "model": "deepseek/deepseek-v4.1-flash-1017",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.013,
-    "output": 0.13
+    "input": 0.018,
+    "output": 0.25
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -9042,6 +9133,13 @@
     "channel_type": 20,
     "input": 0.075,
     "output": 0.3
+  },
+  {
+    "model": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.025,
+    "output": 0.1
   },
   {
     "model": "deepseek/deepseek-v4.1-flash:batch",
@@ -9838,8 +9936,8 @@
     "model": "inclusionai/ling-3.1-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.15,
-    "output": 0.45
+    "input": 0.0375,
+    "output": 0.1125
   },
   {
     "model": "inclusionai/ling-3.2-air",
@@ -10006,8 +10104,8 @@
     "model": "mancer/weaver",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.15,
-    "output": 0.25
+    "input": 0.2,
+    "output": 0.375
   },
   {
     "model": "meituan/longcat-2.0",
@@ -10524,8 +10622,8 @@
     "model": "mistralai/mistral-large",
     "type": "tokens",
     "channel_type": 20,
-    "input": 1.0,
-    "output": 3.0
+    "input": 2.0,
+    "output": 6.0
   },
   {
     "model": "mistralai/mistral-large-2-instruct",
@@ -10650,8 +10748,8 @@
     "model": "mistralai/mixtral-8x22b-instruct",
     "type": "tokens",
     "channel_type": 20,
-    "input": 1.0,
-    "output": 3.0
+    "input": 0.6,
+    "output": 0.6
   },
   {
     "model": "mistralai/mixtral-8x22b-v0.1",
@@ -10993,8 +11091,8 @@
     "model": "nvidia/nemotron-3-ultra-550b-a55b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.15,
-    "output": 0.6
+    "input": 0.25,
+    "output": 1.1
   },
   {
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -11021,8 +11119,8 @@
     "model": "nvidia/nemotron-3.5-lightning",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.01,
-    "output": 0.045
+    "input": 0.015,
+    "output": 0.075
   },
   {
     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -12253,8 +12351,8 @@
     "model": "qwen/qwen3-vl-30b-a3b-thinking",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.075,
-    "output": 0.3
+    "input": 0.05,
+    "output": 0.2
   },
   {
     "model": "qwen/qwen3-vl-8b-instruct",
@@ -12302,8 +12400,8 @@
     "model": "qwen/qwen3.5-9b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0395,
-    "output": 0.058
+    "input": 0.0385,
+    "output": 0.057
   },
   {
     "model": "qwen/qwen3.5-flash-02-23",
@@ -12407,8 +12505,8 @@
     "model": "qwen/qwen3.8-27b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.225,
-    "output": 1.5
+    "input": 0.0175,
+    "output": 0.75
   },
   {
     "model": "qwen/qwen3.8-27b:batch",
@@ -12505,7 +12603,7 @@
     "model": "reflection/beam-1.0-501b-a23b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.125,
+    "input": 0.15,
     "output": 0.5
   },
   {
@@ -12694,8 +12792,8 @@
     "model": "tencent/hy3",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.066,
-    "output": 0.264
+    "input": 0.07,
+    "output": 0.29
   },
   {
     "model": "tencent/hy3-preview",
@@ -12722,8 +12820,8 @@
     "model": "tencent/hy4-preview",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.417,
-    "output": 1.2505
+    "input": 0.4225,
+    "output": 1.2675
   },
   {
     "model": "thedrummer/cydonia-24b-v4.1",
@@ -12862,8 +12960,8 @@
     "model": "undi95/remm-slerp-l2-13b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.15,
-    "output": 0.25
+    "input": 0.175,
+    "output": 0.325
   },
   {
     "model": "upstage/solar-mini-4-5",
@@ -13443,8 +13541,8 @@
     "model": "~deepseek/deepseek-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0375,
-    "output": 0.15
+    "input": 0.075,
+    "output": 0.3
   },
   {
     "model": "~deepseek/deepseek-flash-latest:tee",
@@ -13457,15 +13555,15 @@
     "model": "~deepseek/deepseek-pro-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.27456,
-    "output": 0.82368
+    "input": 0.275,
+    "output": 1.0
   },
   {
     "model": "~deepseek/deepseek-v4-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0229,
-    "output": 0.135
+    "input": 0.03,
+    "output": 0.09
   },
   {
     "model": "~google/gemini-carbon-latest",
@@ -13576,8 +13674,8 @@
     "model": "~z-ai/glm-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0178,
-    "output": 0.04075
+    "input": 0.021,
+    "output": 0.092
   },
   {
     "model": "~z-ai/glm-flash-latest:tee",
@@ -13590,8 +13688,8 @@
     "model": "~z-ai/glm-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.6,
-    "output": 2.0
+    "input": 0.7,
+    "output": 2.2
   },
   {
     "model": "~z-ai/glm-latest:free",
@@ -14350,6 +14448,27 @@
     "output": 0.6
   },
   {
+    "model": "MiniMax-M3.1-Flash",
+    "type": "tokens",
+    "channel_type": 27,
+    "input": 0.07142857,
+    "output": 0.28571429
+  },
+  {
+    "model": "MiniMax-M4",
+    "type": "tokens",
+    "channel_type": 27,
+    "input": 0.35714286,
+    "output": 1.42857143
+  },
+  {
+    "model": "MiniMax-M4-Highspeed",
+    "type": "tokens",
+    "channel_type": 27,
+    "input": 0.71428571,
+    "output": 2.85714286
+  },
+  {
     "model": "minimax-m2.1",
     "type": "tokens",
     "channel_type": 27,
@@ -14472,8 +14591,8 @@
     "model": "deepseek-chat",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.07143,
-    "output": 0.14286
+    "input": 0.07142857,
+    "output": 0.14285714
   },
   {
     "model": "deepseek-flash",
@@ -14486,22 +14605,22 @@
     "model": "deepseek-prover-v2",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "deepseek-r1",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "deepseek-reasoner",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.07143,
-    "output": 0.14286
+    "input": 0.07142857,
+    "output": 0.14285714
   },
   {
     "model": "deepseek-v2.5",
@@ -14514,50 +14633,50 @@
     "model": "deepseek-v3",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.14286,
-    "output": 0.57143
+    "input": 0.14285714,
+    "output": 0.57142857
   },
   {
     "model": "deepseek-v3.1",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.28571,
-    "output": 0.85714
+    "input": 0.28571429,
+    "output": 0.85714286
   },
   {
     "model": "deepseek-v3.1-terminus",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.28571,
-    "output": 0.85714
+    "input": 0.28571429,
+    "output": 0.85714286
   },
   {
     "model": "deepseek-v3.1-terminus-thinking",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.28571,
-    "output": 0.85714
+    "input": 0.28571429,
+    "output": 0.85714286
   },
   {
     "model": "deepseek-v3.1-thinking",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.28571,
-    "output": 0.85714
+    "input": 0.28571429,
+    "output": 0.85714286
   },
   {
     "model": "deepseek-v3.2",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.07143,
-    "output": 0.14286
+    "input": 0.07142857,
+    "output": 0.14285714
   },
   {
     "model": "deepseek-v3.2-thinking",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.07143,
-    "output": 0.14286
+    "input": 0.07142857,
+    "output": 0.14285714
   },
   {
     "model": "deepseek-v4-flash",
@@ -14616,6 +14735,13 @@
     "output": 0.24
   },
   {
+    "model": "deepseek-v4.1-flash-fast",
+    "type": "tokens",
+    "channel_type": 28,
+    "input": 0.3,
+    "output": 1.2
+  },
+  {
     "model": "deepseek-v4.1-flash-free",
     "type": "tokens",
     "channel_type": 28,
@@ -14647,15 +14773,15 @@
     "model": "kimi-k2-0711-preview",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "kimi-k2-0905-preview",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.28571,
-    "output": 1.14286
+    "input": 0.28571429,
+    "output": 1.14285714
   },
   {
     "model": "kimi-k2-thinking",
@@ -14668,15 +14794,15 @@
     "model": "kimi-k2-thinking-turbo",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.57143,
-    "output": 4.14286
+    "input": 0.57142857,
+    "output": 4.14285714
   },
   {
     "model": "kimi-k2-turbo-preview",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.57143,
-    "output": 4.14286
+    "input": 0.57142857,
+    "output": 4.14285714
   },
   {
     "model": "kimi-k2.5",
@@ -14710,8 +14836,8 @@
     "model": "kimi-k2.7-code-highspeed",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.92857,
-    "output": 3.85714
+    "input": 0.92857143,
+    "output": 3.85714286
   },
   {
     "model": "kimi-k3",
@@ -14728,88 +14854,95 @@
     "output": 5.0
   },
   {
+    "model": "kimi-k3.1-pro-highspeed",
+    "type": "tokens",
+    "channel_type": 29,
+    "input": 1.85714286,
+    "output": 9.71428571
+  },
+  {
     "model": "kimi-latest",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.35714,
-    "output": 1.42857
+    "input": 0.35714286,
+    "output": 1.42857143
   },
   {
     "model": "kimi-latest-128k",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.71429,
-    "output": 2.14286
+    "input": 0.71428571,
+    "output": 2.14285714
   },
   {
     "model": "kimi-latest-32k",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.35714,
-    "output": 1.42857
+    "input": 0.35714286,
+    "output": 1.42857143
   },
   {
     "model": "kimi-latest-8k",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.14286,
-    "output": 0.71429
+    "input": 0.14285714,
+    "output": 0.71428571
   },
   {
     "model": "kimi-thinking-preview",
     "type": "tokens",
     "channel_type": 29,
-    "input": 14.28571,
-    "output": 14.28571
+    "input": 14.28571429,
+    "output": 14.28571429
   },
   {
     "model": "moonshot-v1-128k",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.71429,
-    "output": 2.14286
+    "input": 0.71428571,
+    "output": 2.14285714
   },
   {
     "model": "moonshot-v1-128k-vision-preview",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.71429,
-    "output": 2.14286
+    "input": 0.71428571,
+    "output": 2.14285714
   },
   {
     "model": "moonshot-v1-32k",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.35714,
-    "output": 1.42857
+    "input": 0.35714286,
+    "output": 1.42857143
   },
   {
     "model": "moonshot-v1-32k-vision-preview",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.35714,
-    "output": 1.42857
+    "input": 0.35714286,
+    "output": 1.42857143
   },
   {
     "model": "moonshot-v1-8k",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.14286,
-    "output": 0.71429
+    "input": 0.14285714,
+    "output": 0.71428571
   },
   {
     "model": "moonshot-v1-8k-vision-preview",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.14286,
-    "output": 0.71429
+    "input": 0.14285714,
+    "output": 0.71428571
   },
   {
     "model": "moonshot-v1-auto",
     "type": "tokens",
     "channel_type": 29,
-    "input": 0.35714,
-    "output": 1.42857
+    "input": 0.35714286,
+    "output": 1.42857143
   },
   {
     "model": "codestral-2508",
@@ -14952,6 +15085,13 @@
     "output": 1.045
   },
   {
+    "model": "mistral-large-4-0",
+    "type": "tokens",
+    "channel_type": 30,
+    "input": 0.35,
+    "output": 1.05
+  },
+  {
     "model": "mistral-large-latest",
     "type": "tokens",
     "channel_type": 30,
@@ -15008,6 +15148,20 @@
     "output": 0
   },
   {
+    "model": "mistral-nemo",
+    "type": "tokens",
+    "channel_type": 30,
+    "input": 0.0145,
+    "output": 0.015
+  },
+  {
+    "model": "mistral-small-24b-instruct-2501",
+    "type": "tokens",
+    "channel_type": 30,
+    "input": 0.025,
+    "output": 0.04
+  },
+  {
     "model": "mistral-small-2501",
     "type": "tokens",
     "channel_type": 30,
@@ -15034,6 +15188,20 @@
     "channel_type": 30,
     "input": 0.075,
     "output": 0.3
+  },
+  {
+    "model": "mistral-small-3.1-24b-instruct",
+    "type": "tokens",
+    "channel_type": 30,
+    "input": 0.1755,
+    "output": 0.2775
+  },
+  {
+    "model": "mistral-small-3.2-24b-instruct",
+    "type": "tokens",
+    "channel_type": 30,
+    "input": 0.0375,
+    "output": 0.1
   },
   {
     "model": "mistral-small-latest",
@@ -15064,6 +15232,13 @@
     "output": 0.35
   },
   {
+    "model": "pixtral-large-2502",
+    "type": "tokens",
+    "channel_type": 30,
+    "input": 1.0,
+    "output": 3.0
+  },
+  {
     "model": "voxtral-mini-2507",
     "type": "tokens",
     "channel_type": 30,
@@ -15092,39 +15267,46 @@
     "output": 8.0
   },
   {
+    "model": "voxtral-small-24b-2507",
+    "type": "tokens",
+    "channel_type": 30,
+    "input": 0.05,
+    "output": 0.15
+  },
+  {
     "model": "yi-lightning",
     "type": "tokens",
     "channel_type": 33,
-    "input": 0.07071,
-    "output": 0.07071
+    "input": 0.07071429,
+    "output": 0.07071429
   },
   {
     "model": "yi-vision-v2",
     "type": "tokens",
     "channel_type": 33,
-    "input": 0.42857,
-    "output": 0.42857
+    "input": 0.42857143,
+    "output": 0.42857143
   },
   {
     "model": "hunyuan-2.0-instruct",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.32179,
+    "input": 0.32178571,
     "output": 0.795
   },
   {
     "model": "hunyuan-2.0-thinking",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.37857,
-    "output": 1.51429
+    "input": 0.37857143,
+    "output": 1.51428571
   },
   {
     "model": "hunyuan-a13b",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.03571,
-    "output": 0.14286
+    "input": 0.03571429,
+    "output": 0.14285714
   },
   {
     "model": "hunyuan-embedding",
@@ -15137,15 +15319,15 @@
     "model": "hunyuan-large-role",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.17143,
-    "output": 0.68571
+    "input": 0.17142857,
+    "output": 0.68571429
   },
   {
     "model": "hunyuan-large-role-latest",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.17143,
-    "output": 0.68571
+    "input": 0.17142857,
+    "output": 0.68571429
   },
   {
     "model": "hunyuan-lite",
@@ -15158,203 +15340,259 @@
     "model": "hunyuan-role-latest",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.17143,
-    "output": 0.68571
+    "input": 0.17142857,
+    "output": 0.68571429
   },
   {
     "model": "hunyuan-t1",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.07143,
-    "output": 0.28571
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "hunyuan-t1-latest",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.07143,
-    "output": 0.28571
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "hunyuan-t1-vision",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "hunyuan-t1-vision-20250916",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "hunyuan-translation",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.08571,
-    "output": 0.25714
+    "input": 0.08571429,
+    "output": 0.25714286
   },
   {
     "model": "hunyuan-translation-lite",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.07143,
-    "output": 0.21429
+    "input": 0.07142857,
+    "output": 0.21428571
   },
   {
     "model": "hunyuan-turbos",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.05714,
-    "output": 0.14286
+    "input": 0.05714286,
+    "output": 0.14285714
   },
   {
     "model": "hunyuan-turbos-latest",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.05714,
-    "output": 0.14286
+    "input": 0.05714286,
+    "output": 0.14285714
   },
   {
     "model": "hunyuan-turbos-vision",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "hunyuan-turbos-vision-video",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "hunyuan-turbos-vision-video-20250728",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "hunyuan-vision-1.5-instruct",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "hy-image-lite",
     "type": "times",
     "channel_type": 40,
     "input": 0,
-    "output": 7.07143
+    "output": 7.07142857
   },
   {
     "model": "hy-image-v3.0",
     "type": "times",
     "channel_type": 40,
     "input": 0,
-    "output": 14.28571
+    "output": 14.28571429
+  },
+  {
+    "model": "hy-mt2-1.8b",
+    "type": "tokens",
+    "channel_type": 40,
+    "input": 0.022,
+    "output": 0.0885
+  },
+  {
+    "model": "hy-mt2-30b-a3b",
+    "type": "tokens",
+    "channel_type": 40,
+    "input": 0.037,
+    "output": 0.1475
+  },
+  {
+    "model": "hy-mt2-7b",
+    "type": "tokens",
+    "channel_type": 40,
+    "input": 0.037,
+    "output": 0.1475
   },
   {
     "model": "hy-mt2-lite",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.02143,
-    "output": 0.08571
+    "input": 0.02142857,
+    "output": 0.08571429
   },
   {
     "model": "hy-mt2-plus",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.03571,
-    "output": 0.14286
+    "input": 0.03571429,
+    "output": 0.14285714
   },
   {
     "model": "hy-mt2-pro",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.03571,
-    "output": 0.14286
+    "input": 0.03571429,
+    "output": 0.14285714
+  },
+  {
+    "model": "hy-mt3-lite",
+    "type": "tokens",
+    "channel_type": 40,
+    "input": 0.02142857,
+    "output": 0.08571429
+  },
+  {
+    "model": "hy-mt3-plus",
+    "type": "tokens",
+    "channel_type": 40,
+    "input": 0.03571429,
+    "output": 0.14285714
+  },
+  {
+    "model": "hy-mt3-pro",
+    "type": "tokens",
+    "channel_type": 40,
+    "input": 0.03571429,
+    "output": 0.14285714
   },
   {
     "model": "hy-role",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.17143,
-    "output": 0.68571
+    "input": 0.17142857,
+    "output": 0.68571429
   },
   {
     "model": "hy-vision-1.5-thinking",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.21429,
-    "output": 0.64286
+    "input": 0.21428571,
+    "output": 0.64285714
   },
   {
     "model": "hy-vision-2.0-instruct",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.53571,
+    "input": 0.53571429,
     "output": 1.25
   },
   {
     "model": "hy3",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.07143,
-    "output": 0.28571
+    "input": 0.07142857,
+    "output": 0.28571429
   },
   {
     "model": "hy3-preview",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.14286,
-    "output": 0.57143
+    "input": 0.14285714,
+    "output": 0.57142857
+  },
+  {
+    "model": "hy4",
+    "type": "tokens",
+    "channel_type": 40,
+    "input": 0.42857143,
+    "output": 1.28571429
+  },
+  {
+    "model": "hy4-flash",
+    "type": "tokens",
+    "channel_type": 40,
+    "input": 0.03571429,
+    "output": 0.14285714
   },
   {
     "model": "hy4-preview",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.42857,
-    "output": 1.28571
+    "input": 0.42857143,
+    "output": 1.28571429
   },
   {
     "model": "kinfra-text-embedding-0.6b",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "kinfra-text-embedding-4b",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.04286,
+    "input": 0.04285714,
     "output": 0
   },
   {
     "model": "kinfra-vl-embedding-2b",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.03571,
+    "input": 0.03571429,
     "output": 0
   },
   {
     "model": "kinfra-vl-embedding-8b",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.04286,
+    "input": 0.04285714,
     "output": 0
   },
   {
     "model": "youtu-vita",
     "type": "tokens",
     "channel_type": 40,
-    "input": 0.08571,
+    "input": 0.08571429,
     "output": 0.25
   },
   {
@@ -15428,6 +15666,13 @@
     "output": 0
   },
   {
+    "model": "MiniMaxAI/MiniMax-M2.5",
+    "type": "tokens",
+    "channel_type": 45,
+    "input": 0.15,
+    "output": 0.6
+  },
+  {
     "model": "OpenMOSS-Team/MOSS-Image",
     "type": "times",
     "channel_type": 45,
@@ -15454,6 +15699,13 @@
     "channel_type": 45,
     "input": 0.005,
     "output": 0
+  },
+  {
+    "model": "Pro/MiniMaxAI/MiniMax-M2.5",
+    "type": "tokens",
+    "channel_type": 45,
+    "input": 0.15,
+    "output": 0.6
   },
   {
     "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
@@ -15743,6 +15995,13 @@
     "output": 0.91429
   },
   {
+    "model": "Qwen/Qwen3.5-397B-A17B",
+    "type": "tokens",
+    "channel_type": 45,
+    "input": 0.14286,
+    "output": 0.08571
+  },
+  {
     "model": "Qwen/Qwen3.5-4B",
     "type": "tokens",
     "channel_type": 45,
@@ -15793,6 +16052,13 @@
   },
   {
     "model": "THUDM/GLM-Z1-9B-0414",
+    "type": "tokens",
+    "channel_type": 45,
+    "input": 0,
+    "output": 0
+  },
+  {
+    "model": "TeleAI/TeleSpeechASR",
     "type": "tokens",
     "channel_type": 45,
     "input": 0,
@@ -15874,6 +16140,13 @@
     "channel_type": 45,
     "input": 0,
     "output": 0
+  },
+  {
+    "model": "baidu/ERNIE-Image-Turbo",
+    "type": "times",
+    "channel_type": 45,
+    "input": 0.11,
+    "output": 0.11
   },
   {
     "model": "deepseek-ai/DeepSeek-OCR",
@@ -15972,6 +16245,13 @@
     "channel_type": 45,
     "input": 0.46429,
     "output": 1.92857
+  },
+  {
+    "model": "nex-agi/Nex-N2-Pro",
+    "type": "tokens",
+    "channel_type": 45,
+    "input": 0.125,
+    "output": 0.5
   },
   {
     "model": "stepfun-ai/Step-3.5-Flash",
