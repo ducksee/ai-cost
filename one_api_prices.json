@@ -9131,8 +9131,8 @@
     "model": "deepseek/deepseek-v4-pro-0813",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.66,
-    "output": 1.98
+    "input": 0.33,
+    "output": 0.99
   },
   {
     "model": "deepseek/deepseek-v4.1-flash",
@@ -9166,15 +9166,15 @@
     "model": "deepseek/deepseek-v4.1-flash-1214",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.15,
-    "output": 0.6
+    "input": 0.0175,
+    "output": 0.11
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:batch",
     "type": "tokens",
     "channel_type": 20,
     "input": 0.025,
-    "output": 0.1
+    "output": 0.075
   },
   {
     "model": "deepseek/deepseek-v4.1-flash:batch",
@@ -9803,8 +9803,8 @@
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.045,
-    "output": 0.135
+    "input": 0.03825,
+    "output": 0.11475
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",
@@ -10027,8 +10027,8 @@
     "model": "juice/juice-1",
     "type": "tokens",
     "channel_type": 20,
-    "input": 2.0,
-    "output": 11.0
+    "input": 1.6,
+    "output": 8.8
   },
   {
     "model": "kimi/kimi-k2-0711-preview",
@@ -12442,8 +12442,8 @@
     "model": "qwen/qwen3.5-35b-a3b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.075,
-    "output": 0.5
+    "input": 0.0325,
+    "output": 0.375
   },
   {
     "model": "qwen/qwen3.5-397b-a17b",
@@ -13611,8 +13611,8 @@
     "model": "~deepseek/deepseek-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.15,
-    "output": 0.6
+    "input": 0.0175,
+    "output": 0.11
   },
   {
     "model": "~deepseek/deepseek-flash-latest:tee",
@@ -13625,8 +13625,8 @@
     "model": "~deepseek/deepseek-pro-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.66,
-    "output": 1.98
+    "input": 0.33,
+    "output": 0.99
   },
   {
     "model": "~deepseek/deepseek-v4-flash-latest",
@@ -14654,8 +14654,8 @@
     "model": "DeepSeek-V4-Pro-0813",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.66,
-    "output": 1.98
+    "input": 0.33,
+    "output": 0.99
   },
   {
     "model": "deepseek-chat",
