@@ -420,6 +420,13 @@
     "output": 0.9
   },
   {
+    "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0.075,
+    "output": 0.3
+  },
+  {
     "model": "accounts/fireworks/models/deepseek-v4p1-flash-us",
     "type": "tokens",
     "channel_type": 1,
@@ -2266,6 +2273,34 @@
     "channel_type": 1,
     "input": 0.1125,
     "output": 0.45
+  },
+  {
+    "model": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0.0375,
+    "output": 0.15
+  },
+  {
+    "model": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0.1875,
+    "output": 0.75
+  },
+  {
+    "model": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0.09375,
+    "output": 0.375
+  },
+  {
+    "model": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0.046875,
+    "output": 0.1875
   },
   {
     "model": "accounts/fireworks/routers/deepseek-v4p1-flash-spot",
@@ -9096,8 +9131,8 @@
     "model": "deepseek/deepseek-v4-pro-0813",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.275,
-    "output": 1.0
+    "input": 0.66,
+    "output": 1.98
   },
   {
     "model": "deepseek/deepseek-v4.1-flash",
@@ -9110,8 +9145,8 @@
     "model": "deepseek/deepseek-v4.1-flash-1017",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.018,
-    "output": 0.25
+    "input": 0.0225,
+    "output": 0.125
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -9131,8 +9166,8 @@
     "model": "deepseek/deepseek-v4.1-flash-1214",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.075,
-    "output": 0.3
+    "input": 0.15,
+    "output": 0.6
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -9821,6 +9856,13 @@
     "output": 0
   },
   {
+    "model": "google/lyria-4",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0,
+    "output": 0
+  },
+  {
     "model": "google/recurrentgemma-2b",
     "type": "tokens",
     "channel_type": 20,
@@ -9922,8 +9964,8 @@
     "model": "inclusionai/ling-3.0-flash-vl",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.03,
-    "output": 0.09
+    "input": 0.0105,
+    "output": 0.0308
   },
   {
     "model": "inclusionai/ling-3.0-tiny",
@@ -9980,6 +10022,13 @@
     "channel_type": 20,
     "input": 0.015,
     "output": 0.075
+  },
+  {
+    "model": "juice/juice-1",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 2.0,
+    "output": 11.0
   },
   {
     "model": "kimi/kimi-k2-0711-preview",
@@ -10267,6 +10316,13 @@
     "channel_type": 20,
     "input": 0.05,
     "output": 0.25
+  },
+  {
+    "model": "meta/muse-ember-1.1",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.035,
+    "output": 0.175
   },
   {
     "model": "meta/muse-ember-1.1:free",
@@ -12386,7 +12442,7 @@
     "model": "qwen/qwen3.5-35b-a3b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.07,
+    "input": 0.075,
     "output": 0.5
   },
   {
@@ -12400,8 +12456,8 @@
     "model": "qwen/qwen3.5-9b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0385,
-    "output": 0.057
+    "input": 0.037,
+    "output": 0.054
   },
   {
     "model": "qwen/qwen3.5-flash-02-23",
@@ -12528,6 +12584,13 @@
     "channel_type": 20,
     "input": 0.075,
     "output": 0.235
+  },
+  {
+    "model": "qwen/qwen3.8-flash-next",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.075,
+    "output": 0.25
   },
   {
     "model": "qwen/qwen3.8-max-0902",
@@ -12705,6 +12768,13 @@
     "output": 0
   },
   {
+    "model": "scaledown/toolcall-fast:free",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0,
+    "output": 0
+  },
+  {
     "model": "scaledown/toolcall:free",
     "type": "tokens",
     "channel_type": 20,
@@ -12869,8 +12939,8 @@
     "model": "thinkingmachines/inkling-2-small",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.15,
-    "output": 0.5
+    "input": 0.075,
+    "output": 0.25
   },
   {
     "model": "thinkingmachines/inkling-2-small:free",
@@ -12967,8 +13037,8 @@
     "model": "upstage/solar-mini-4-5",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.005,
-    "output": 0.02
+    "input": 0.015,
+    "output": 0.06
   },
   {
     "model": "upstage/solar-mini4",
@@ -13541,8 +13611,8 @@
     "model": "~deepseek/deepseek-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.075,
-    "output": 0.3
+    "input": 0.15,
+    "output": 0.6
   },
   {
     "model": "~deepseek/deepseek-flash-latest:tee",
@@ -13555,8 +13625,8 @@
     "model": "~deepseek/deepseek-pro-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.275,
-    "output": 1.0
+    "input": 0.66,
+    "output": 1.98
   },
   {
     "model": "~deepseek/deepseek-v4-flash-latest",
@@ -13674,8 +13744,8 @@
     "model": "~z-ai/glm-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.021,
-    "output": 0.092
+    "input": 0.037,
+    "output": 0.12
   },
   {
     "model": "~z-ai/glm-flash-latest:tee",
@@ -14584,8 +14654,8 @@
     "model": "DeepSeek-V4-Pro-0813",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.275,
-    "output": 1.0
+    "input": 0.66,
+    "output": 1.98
   },
   {
     "model": "deepseek-chat",

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-15T13:56:52.706612+00:00",
+  "generatedAt": "2026-12-16T08:34:40.030093+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -2431,9 +2431,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-flash",
-      "inputCostPerMillionUSD": 0.15,
-      "outputCostPerMillionUSD": 0.6,
-      "cacheReadCostPerMillionUSD": 0.003,
+      "inputCostPerMillionUSD": 0.3,
+      "outputCostPerMillionUSD": 1.2,
+      "cacheReadCostPerMillionUSD": 0.006,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Flash family. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=393216"
     },
@@ -2463,9 +2463,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-pro",
-      "inputCostPerMillionUSD": 0.55,
-      "outputCostPerMillionUSD": 2.0,
-      "cacheReadCostPerMillionUSD": 0.3,
+      "inputCostPerMillionUSD": 1.32,
+      "outputCostPerMillionUSD": 3.96,
+      "cacheReadCostPerMillionUSD": 0.044,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Pro family. · context=1048576"
     },
@@ -2732,9 +2732,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.55,
-      "outputCostPerMillionUSD": 2.0,
-      "cacheReadCostPerMillionUSD": 0.3,
+      "inputCostPerMillionUSD": 1.32,
+      "outputCostPerMillionUSD": 3.96,
+      "cacheReadCostPerMillionUSD": 0.044,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro. · context=1048576 · LiteLLM supports_reasoning, supports_function_calling, max_input=1048576, max_output=131072",
       "brandAssetName": "deepseek",
@@ -2788,9 +2788,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.036,
-      "outputCostPerMillionUSD": 0.5,
-      "cacheReadCostPerMillionUSD": 0.01,
+      "inputCostPerMillionUSD": 0.045,
+      "outputCostPerMillionUSD": 0.25,
+      "cacheReadCostPerMillionUSD": 0.0025,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1000000, max_output=393216",
       "brandAssetName": "deepseek",
@@ -2838,15 +2838,16 @@
       "aliases": [
         "deepseek/deepseek-v4.1-flash-1214",
         "deepseek/deepseek-v4.1-flash-20261214",
-        "deepseek-v4.1-flash-1214"
+        "deepseek-v4.1-flash-1214",
+        "lyceum/deepseek/deepseek-v4.1-flash-1214"
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.15,
-      "outputCostPerMillionUSD": 0.6,
-      "cacheReadCostPerMillionUSD": 0.003,
+      "inputCostPerMillionUSD": 0.3,
+      "outputCostPerMillionUSD": 1.2,
+      "cacheReadCostPerMillionUSD": 0.006,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576",
+      "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=131072",
       "brandAssetName": "deepseek",
       "organizationName": "DeepSeek"
     },
@@ -5574,9 +5575,9 @@
       ],
       "providerID": "~z-ai",
       "family": "glm-flash",
-      "inputCostPerMillionUSD": 0.042,
-      "outputCostPerMillionUSD": 0.184,
-      "cacheReadCostPerMillionUSD": 0.041,
+      "inputCostPerMillionUSD": 0.074,
+      "outputCostPerMillionUSD": 0.24,
+      "cacheReadCostPerMillionUSD": 0.02,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the GLM Flash family. · context=1048576 · LiteLLM supports_vision, supports_function_calling, max_input=1048576, max_output=1048576"
     },
@@ -10813,8 +10814,8 @@
       ],
       "providerID": "thinkingmachines",
       "family": "inkling-2",
-      "inputCostPerMillionUSD": 0.3,
-      "outputCostPerMillionUSD": 1.0,
+      "inputCostPerMillionUSD": 0.15,
+      "outputCostPerMillionUSD": 0.5,
       "cacheReadCostPerMillionUSD": 0.03,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576"
@@ -10883,6 +10884,23 @@
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Jev Router picks the best model and reasoning effort for each request, balancing quality, speed, and cost. It runs on [Jev](https://openrouter.ai/~typesafe/jev-latest), TypeSafe's first System One model, and adapts as yo · context=1000000"
+    },
+    {
+      "id": "juice/juice-1",
+      "displayName": "Juice 1",
+      "aliases": [
+        "juice/juice-1",
+        "juice/juice-1-20261215",
+        "juice/juice-1.20261215",
+        "juice-1"
+      ],
+      "providerID": "juice",
+      "family": "juice-1",
+      "inputCostPerMillionUSD": 4.0,
+      "outputCostPerMillionUSD": 22.0,
+      "cacheReadCostPerMillionUSD": null,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete... · context=32000"
     },
     {
       "id": "kimi/kimi-k2-0711-preview",
@@ -11561,6 +11579,26 @@
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Full-length songs are priced at $0.08 per song. Lyria 3 is Google's family of music generation models, available through the Gemini API. With Lyria 3, you can generate high-quality, 48kHz... · context=1048576 · LiteLLM max_input=131072, max_output=8192",
+      "brandAssetName": "gemini",
+      "organizationName": "Gemini CLI"
+    },
+    {
+      "id": "google/lyria-4",
+      "displayName": "Lyria 4",
+      "aliases": [
+        "google/lyria-4",
+        "google/lyria-4-20261215",
+        "google/lyria-4.20261215",
+        "lyria-4",
+        "gemini/lyria-4"
+      ],
+      "providerID": "gemini",
+      "family": "lyria-4",
+      "inputCostPerMillionUSD": 0.0,
+      "outputCostPerMillionUSD": 0.0,
+      "cacheReadCostPerMillionUSD": null,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48... · context=1048576 · LiteLLM max_input=1048576, max_output=65536",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
     },
@@ -12381,7 +12419,7 @@
       "inputCostPerMillionUSD": 0.1,
       "outputCostPerMillionUSD": 0.5,
       "cacheReadCostPerMillionUSD": 0.004,
-      "cacheWriteCostPerMillionUSD": 0.125,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "Muse Ember is the smallest and most efficient model from Meta that’s designed for complex reasoning execution and the work agents repeat all day: tool calls, coding agent subtasks, routing,... · context=1048576",
       "brandAssetName": "meta",
       "organizationName": "Meta"
@@ -12429,21 +12467,23 @@
       }
     },
     {
-      "id": "meta/muse-ember-1.1:free",
-      "displayName": "Muse Ember 1.1 (free)",
+      "id": "meta/muse-ember-1.1",
+      "displayName": "Muse Ember 1.1",
       "aliases": [
-        "meta/muse-ember-1.1:free",
-        "muse-ember-1.1-(free)",
-        "muse-ember-1-1-(free)",
-        "muse-ember-1.1:free"
+        "meta/muse-ember-1.1",
+        "meta/muse-ember-1-1",
+        "meta/muse-ember-1.1-20261208",
+        "meta/muse-ember-1-1-20261208",
+        "muse-ember-1.1",
+        "muse-ember-1-1"
       ],
       "providerID": "meta",
       "family": "muse-ember",
-      "inputCostPerMillionUSD": 0.0,
-      "outputCostPerMillionUSD": 0.0,
-      "cacheReadCostPerMillionUSD": null,
+      "inputCostPerMillionUSD": 0.07,
+      "outputCostPerMillionUSD": 0.35,
+      "cacheReadCostPerMillionUSD": 0.002,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document... · context=1048576",
+      "notes": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=524288",
       "brandAssetName": "meta",
       "organizationName": "Meta"
     },
@@ -14536,7 +14576,7 @@
       ],
       "providerID": "qwen",
       "family": "qwen3-5",
-      "inputCostPerMillionUSD": 0.14,
+      "inputCostPerMillionUSD": 0.15,
       "outputCostPerMillionUSD": 1.0,
       "cacheReadCostPerMillionUSD": 0.05,
       "cacheWriteCostPerMillionUSD": null,
@@ -14555,9 +14595,9 @@
       ],
       "providerID": "qwen",
       "family": "qwen3-5",
-      "inputCostPerMillionUSD": 0.077,
-      "outputCostPerMillionUSD": 0.114,
-      "cacheReadCostPerMillionUSD": 0.07,
+      "inputCostPerMillionUSD": 0.074,
+      "outputCostPerMillionUSD": 0.108,
+      "cacheReadCostPerMillionUSD": 0.066,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language des · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
@@ -14966,6 +15006,24 @@
       "organizationName": "Qwen"
     },
     {
+      "id": "qwen/qwen3.8-flash-next",
+      "displayName": "Qwen3.8 Flash Next",
+      "aliases": [
+        "qwen/qwen3.8-flash-next",
+        "qwen/qwen3.8-flash-next-20260826",
+        "qwen3.8-flash-next"
+      ],
+      "providerID": "qwen",
+      "family": "qwen3-8",
+      "inputCostPerMillionUSD": 0.15,
+      "outputCostPerMillionUSD": 0.5,
+      "cacheReadCostPerMillionUSD": 0.03,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native... · context=262144",
+      "brandAssetName": "qwen",
+      "organizationName": "Qwen"
+    },
+    {
       "id": "qwen/qwen3.8-max-0902",
       "displayName": "Qwen3.8 Max (0902)",
       "aliases": [
@@ -15046,7 +15104,8 @@
       "aliases": [
         "qwen/qwen4-35b-a3b",
         "qwen/qwen4-35b-a3b-20261203",
-        "qwen4-35b-a3b"
+        "qwen4-35b-a3b",
+        "empiriolabs/qwen4-35b-a3b"
       ],
       "providerID": "qwen",
       "family": "qwen4-35b",
@@ -15054,7 +15113,7 @@
       "outputCostPerMillionUSD": 0.144,
       "cacheReadCostPerMillionUSD": 0.0012,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and... · context=1048576",
+      "notes": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=131072, max_output=33792",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
@@ -15273,7 +15332,7 @@
       "outputCostPerMillionUSD": 2.5,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Seed 2.1 Turbo is a multimodal model from ByteDance Seed for coding and long-horizon agent workflows. It is suited for end-to-end software delivery, multi-step task execution, and understanding visual and... · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=229093, max_output=65536",
+      "notes": "Seed 2.1 Turbo is a multimodal model from ByteDance Seed for coding and long-horizon agent workflows. It is suited for end-to-end software delivery, multi-step task execution, and understanding visual and... · context=262144 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=229093, max_output=65536",
       "brandAssetName": "bytedance",
       "organizationName": "Bytedance"
     },
@@ -15296,7 +15355,7 @@
       "outputCostPerMillionUSD": 2.0,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Seed-2.0-Lite is a versatile, cost‑efficient enterprise workhorse that delivers strong multimodal and agent capabilities while offering noticeably lower latency, making it a practical default choice for most production w · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=229096, max_output=128000",
+      "notes": "Seed-2.0-Lite is a versatile, cost‑efficient enterprise workhorse that delivers strong multimodal and agent capabilities while offering noticeably lower latency, making it a practical default choice for most production w · context=262144 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=229096, max_output=128000",
       "brandAssetName": "bytedance",
       "organizationName": "Bytedance",
       "pricing": {
@@ -15338,7 +15397,7 @@
       "outputCostPerMillionUSD": 0.4,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Seed-2.0-mini targets latency-sensitive, high-concurrency, and cost-sensitive scenarios, emphasizing fast response and flexible inference deployment. It delivers performance comparable to ByteDance-Seed-1.6, supports 256 · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=229156, max_output=128000",
+      "notes": "Seed-2.0-mini targets latency-sensitive, high-concurrency, and cost-sensitive scenarios, emphasizing fast response and flexible inference deployment. It delivers performance comparable to ByteDance-Seed-1.6, supports 256 · context=262144 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=229156, max_output=128000",
       "brandAssetName": "bytedance",
       "organizationName": "Bytedance",
       "pricing": {
@@ -15389,9 +15448,9 @@
       ],
       "providerID": "upstage",
       "family": "solar-mini",
-      "inputCostPerMillionUSD": 0.01,
-      "outputCostPerMillionUSD": 0.04,
-      "cacheReadCostPerMillionUSD": 0.001,
+      "inputCostPerMillionUSD": 0.03,
+      "outputCostPerMillionUSD": 0.12,
+      "cacheReadCostPerMillionUSD": 0.003,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step... · context=524288"
     },
@@ -15645,6 +15704,22 @@
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool... · context=1000000"
+    },
+    {
+      "id": "scaledown/toolcall-fast:free",
+      "displayName": "Toolcall Fast (free)",
+      "aliases": [
+        "scaledown/toolcall-fast:free",
+        "toolcall-fast-(free)",
+        "toolcall-fast:free"
+      ],
+      "providerID": "scaledown",
+      "family": "toolcall-fast",
+      "inputCostPerMillionUSD": 0.0,
+      "outputCostPerMillionUSD": 0.0,
+      "cacheReadCostPerMillionUSD": null,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you... · context=100000"
     },
     {
       "id": "bytedance/ui-tars-1.5-7b",
