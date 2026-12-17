@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-17T13:07:14.069041+00:00",
+  "generatedAt": "2026-12-17T22:06:01.960558+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -2415,9 +2415,9 @@
       ],
       "providerID": "radixark",
       "family": "daisyrose-27b",
-      "inputCostPerMillionUSD": 0.15,
-      "outputCostPerMillionUSD": 1.875,
-      "cacheReadCostPerMillionUSD": 0.0375,
+      "inputCostPerMillionUSD": 0.2,
+      "outputCostPerMillionUSD": 2.5,
+      "cacheReadCostPerMillionUSD": 0.05,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DaisyRose 27B is an open-weight multimodal reasoning model from RadixArk, trained from [Qwen3.8 27B](https://openrouter.ai/qwen/qwen3.8-27b) using reinforcement learning only on long-horizon agent tasks, with no supervis · context=262144"
     },
@@ -2788,9 +2788,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.045,
-      "outputCostPerMillionUSD": 0.25,
-      "cacheReadCostPerMillionUSD": 0.0025,
+      "inputCostPerMillionUSD": 0.1,
+      "outputCostPerMillionUSD": 0.4,
+      "cacheReadCostPerMillionUSD": 0.002,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1000000, max_output=393216",
       "brandAssetName": "deepseek",
@@ -4997,9 +4997,9 @@
       ],
       "providerID": "gemini",
       "family": "gemma-4",
-      "inputCostPerMillionUSD": 0.09,
-      "outputCostPerMillionUSD": 0.27,
-      "cacheReadCostPerMillionUSD": 0.045,
+      "inputCostPerMillionUSD": 0.0765,
+      "outputCostPerMillionUSD": 0.2295,
+      "cacheReadCostPerMillionUSD": 0.03825,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at... · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=32768",
       "brandAssetName": "gemini",
@@ -11857,7 +11857,7 @@
       "outputCostPerMillionUSD": 3.1,
       "cacheReadCostPerMillionUSD": 0.05,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon.. · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
+      "notes": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon.. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "minimax",
       "organizationName": "MiniMax"
     },
@@ -11975,6 +11975,44 @@
       "brandAssetName": "mistral",
       "organizationName": "Mistral",
       "notes": "LiteLLM supports_vision, supports_function_calling, max_input=262144, max_output=262144"
+    },
+    {
+      "id": "mistralai/mistral-5-flash",
+      "displayName": "Mistral 5 Flash",
+      "aliases": [
+        "mistralai/mistral-5-flash",
+        "mistralai/mistral-5-flash-20261217",
+        "mistral-5-flash",
+        "mistral/mistral-5-flash"
+      ],
+      "providerID": "mistral",
+      "family": "mistral-5",
+      "inputCostPerMillionUSD": 0.21,
+      "outputCostPerMillionUSD": 0.6,
+      "cacheReadCostPerMillionUSD": 0.025,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=256000",
+      "brandAssetName": "mistral",
+      "organizationName": "Mistral"
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "displayName": "Mistral 5 Nano",
+      "aliases": [
+        "mistralai/mistral-5-nano",
+        "mistralai/mistral-5-nano-20261217",
+        "mistral-5-nano",
+        "mistral/mistral-5-nano"
+      ],
+      "providerID": "mistral",
+      "family": "mistral-5",
+      "inputCostPerMillionUSD": 0.105,
+      "outputCostPerMillionUSD": 0.3,
+      "cacheReadCostPerMillionUSD": 0.0125,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=256000",
+      "brandAssetName": "mistral",
+      "organizationName": "Mistral"
     },
     {
       "id": "mistral/open-mistral-7b",
@@ -12342,22 +12380,6 @@
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Morph's fastest apply model for code edits. ~10,500 tokens/sec with 96% accuracy for rapid code transformations. The model requires the prompt to be in the following format: <instruction>{instruction}</instruction> <code · context=262144 · LiteLLM max_input=16000, max_output=16000"
-    },
-    {
-      "id": "morph/morph-v3-fast:batch",
-      "displayName": "Morph V3 Fast (batch)",
-      "aliases": [
-        "morph/morph-v3-fast:batch",
-        "morph-v3-fast-(batch)",
-        "morph-v3-fast:batch"
-      ],
-      "providerID": "morph",
-      "family": "morph-v3",
-      "inputCostPerMillionUSD": 0.4,
-      "outputCostPerMillionUSD": 0.6,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Morph's fastest apply model for code edits. ~10,500 tokens/sec with 96% accuracy for rapid code transformations. The model requires the prompt to be in the following format: <instruction>{instruction}</instruction> <code · context=81920"
     },
     {
       "id": "morph/morph-v3-large",
@@ -14595,9 +14617,9 @@
       ],
       "providerID": "qwen",
       "family": "qwen3-5",
-      "inputCostPerMillionUSD": 0.085,
-      "outputCostPerMillionUSD": 0.125,
-      "cacheReadCostPerMillionUSD": 0.0765,
+      "inputCostPerMillionUSD": 0.07,
+      "outputCostPerMillionUSD": 0.103,
+      "cacheReadCostPerMillionUSD": 0.063,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language des · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
