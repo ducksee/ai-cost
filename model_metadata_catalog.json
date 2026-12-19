@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-18T12:47:12.357100+00:00",
+  "generatedAt": "2026-12-19T05:14:34.938563+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -138,6 +138,24 @@
       "cacheReadCostPerMillionUSD": 0.02574,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, max_input=1000000, max_output=131072",
+      "brandAssetName": "amazon",
+      "organizationName": "Amazon"
+    },
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "displayName": "Amazon Ergo (batch)",
+      "aliases": [
+        "amazon/ergo-1.0:batch",
+        "amazon-ergo-(batch)",
+        "ergo-1.0:batch"
+      ],
+      "providerID": "amazon",
+      "family": "ergo-1",
+      "inputCostPerMillionUSD": 0.5,
+      "outputCostPerMillionUSD": 1.5,
+      "cacheReadCostPerMillionUSD": 0.015,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights... · context=1048576",
       "brandAssetName": "amazon",
       "organizationName": "Amazon"
     },
@@ -2431,9 +2449,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-flash",
-      "inputCostPerMillionUSD": 0.034,
-      "outputCostPerMillionUSD": 0.55,
-      "cacheReadCostPerMillionUSD": 0.0135,
+      "inputCostPerMillionUSD": 0.15,
+      "outputCostPerMillionUSD": 0.6,
+      "cacheReadCostPerMillionUSD": 0.003,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Flash family. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=393216"
     },
@@ -2447,9 +2465,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-flash",
-      "inputCostPerMillionUSD": 0.6,
-      "outputCostPerMillionUSD": 1.45,
-      "cacheReadCostPerMillionUSD": 0.01,
+      "inputCostPerMillionUSD": 0.55,
+      "outputCostPerMillionUSD": 1.4,
+      "cacheReadCostPerMillionUSD": 0.077,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Flash family. · context=1048576"
     },
@@ -2843,9 +2861,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.034,
-      "outputCostPerMillionUSD": 0.55,
-      "cacheReadCostPerMillionUSD": 0.0135,
+      "inputCostPerMillionUSD": 0.15,
+      "outputCostPerMillionUSD": 0.6,
+      "cacheReadCostPerMillionUSD": 0.003,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "deepseek",
@@ -2879,9 +2897,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.6,
-      "outputCostPerMillionUSD": 1.45,
-      "cacheReadCostPerMillionUSD": 0.01,
+      "inputCostPerMillionUSD": 0.55,
+      "outputCostPerMillionUSD": 1.4,
+      "cacheReadCostPerMillionUSD": 0.077,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576",
       "brandAssetName": "deepseek",
@@ -4502,7 +4520,7 @@
       "inputCostPerMillionUSD": 4.0,
       "outputCostPerMillionUSD": 20.0,
       "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": 0.375,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576, reasoning_output_pricing",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI",
@@ -4512,10 +4530,7 @@
         "base": {
           "input": 4.0,
           "output": 20.0,
-          "cacheRead": 0.2,
-          "cacheWrite": {
-            "default": 0.375
-          }
+          "cacheRead": 0.2
         },
         "modifiers": [
           {
@@ -4558,7 +4573,7 @@
       "inputCostPerMillionUSD": 2.0,
       "outputCostPerMillionUSD": 10.0,
       "cacheReadCostPerMillionUSD": 0.1,
-      "cacheWriteCostPerMillionUSD": 0.375,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across... · context=1048576",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
@@ -4577,7 +4592,7 @@
       "inputCostPerMillionUSD": 4.0,
       "outputCostPerMillionUSD": 20.0,
       "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": 0.375,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576, reasoning_output_pricing",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI",
@@ -4587,10 +4602,7 @@
         "base": {
           "input": 4.0,
           "output": 20.0,
-          "cacheRead": 0.2,
-          "cacheWrite": {
-            "default": 0.375
-          }
+          "cacheRead": 0.2
         },
         "modifiers": [
           {
@@ -4633,7 +4645,7 @@
       "inputCostPerMillionUSD": 2.0,
       "outputCostPerMillionUSD": 10.0,
       "cacheReadCostPerMillionUSD": 0.1,
-      "cacheWriteCostPerMillionUSD": 0.375,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode... · context=1048576",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
@@ -4652,7 +4664,7 @@
       "inputCostPerMillionUSD": 1.5,
       "outputCostPerMillionUSD": 7.5,
       "cacheReadCostPerMillionUSD": 0.075,
-      "cacheWriteCostPerMillionUSD": 0.083333,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemini 4 Hydrogen is the high-efficiency workhorse model of the Gemini 4 family from Google, built for high-throughput agentic workflows, coding and multi-model routing at lower cost and latency than... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576, reasoning_output_pricing",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI",
@@ -4662,10 +4674,7 @@
         "base": {
           "input": 1.5,
           "output": 7.5,
-          "cacheRead": 0.075,
-          "cacheWrite": {
-            "default": 0.083333
-          }
+          "cacheRead": 0.075
         },
         "modifiers": [
           {
@@ -4708,7 +4717,7 @@
       "inputCostPerMillionUSD": 0.75,
       "outputCostPerMillionUSD": 3.75,
       "cacheReadCostPerMillionUSD": 0.0375,
-      "cacheWriteCostPerMillionUSD": 0.083333,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemini 4 Hydrogen is the high-efficiency workhorse model of the Gemini 4 family from Google, built for high-throughput agentic workflows, coding and multi-model routing at lower cost and latency than... · context=1048576",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
@@ -4727,7 +4736,7 @@
       "inputCostPerMillionUSD": 3.0,
       "outputCostPerMillionUSD": 15.0,
       "cacheReadCostPerMillionUSD": 0.15,
-      "cacheWriteCostPerMillionUSD": 0.083333,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic work. It is suited for repository and terminal coding, web... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576, reasoning_output_pricing",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI",
@@ -4737,10 +4746,7 @@
         "base": {
           "input": 3.0,
           "output": 15.0,
-          "cacheRead": 0.15,
-          "cacheWrite": {
-            "default": 0.083333
-          }
+          "cacheRead": 0.15
         },
         "modifiers": [
           {
@@ -4783,7 +4789,7 @@
       "inputCostPerMillionUSD": 1.5,
       "outputCostPerMillionUSD": 7.5,
       "cacheReadCostPerMillionUSD": 0.075,
-      "cacheWriteCostPerMillionUSD": 0.083333,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic work. It is suited for repository and terminal coding, web... · context=1048576",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
@@ -4800,7 +4806,7 @@
       "inputCostPerMillionUSD": 4.0,
       "outputCostPerMillionUSD": 20.0,
       "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": 0.375,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the Gemini Carbon family. · context=1048576"
     },
     {
@@ -4815,23 +4821,95 @@
       "inputCostPerMillionUSD": 1.5,
       "outputCostPerMillionUSD": 7.5,
       "cacheReadCostPerMillionUSD": 0.075,
-      "cacheWriteCostPerMillionUSD": 0.083333,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the Gemini Flash family. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=65536, reasoning_output_pricing"
     },
     {
-      "id": "~google/gemini-hydrogen-latest",
-      "displayName": "Gemini Hydrogen Latest",
+      "id": "google/gemini-helium",
+      "displayName": "Gemini Helium",
       "aliases": [
-        "~google/gemini-hydrogen-latest",
-        "gemini-hydrogen-latest"
+        "google/gemini-helium",
+        "google/gemini-helium-20261218",
+        "gemini-helium",
+        "gemini/gemini-helium"
       ],
-      "providerID": "~google",
-      "family": "gemini-hydrogen",
+      "providerID": "gemini",
+      "family": "gemini-helium",
       "inputCostPerMillionUSD": 1.5,
       "outputCostPerMillionUSD": 7.5,
       "cacheReadCostPerMillionUSD": 0.075,
-      "cacheWriteCostPerMillionUSD": 0.083333,
-      "notes": "This model always redirects to the latest model in the Gemini Hydrogen family. · context=1048576"
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576, reasoning_output_pricing",
+      "brandAssetName": "gemini",
+      "organizationName": "Gemini CLI",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.075
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch-flex",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch",
+                "flex"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          },
+          {
+            "id": "service-tier-priority",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "priority",
+                "fast"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 1.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "google/gemini-helium:batch",
+      "displayName": "Gemini Helium (batch)",
+      "aliases": [
+        "google/gemini-helium:batch",
+        "gemini-helium-(batch)",
+        "gemini-helium:batch"
+      ],
+      "providerID": "gemini",
+      "family": "gemini-helium",
+      "inputCostPerMillionUSD": 0.75,
+      "outputCostPerMillionUSD": 3.75,
+      "cacheReadCostPerMillionUSD": 0.0375,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search. · context=1048576",
+      "brandAssetName": "gemini",
+      "organizationName": "Gemini CLI"
+    },
+    {
+      "id": "~google/gemini-helium-latest",
+      "displayName": "Gemini Helium Latest",
+      "aliases": [
+        "~google/gemini-helium-latest",
+        "gemini-helium-latest"
+      ],
+      "providerID": "~google",
+      "family": "gemini-helium",
+      "inputCostPerMillionUSD": 1.5,
+      "outputCostPerMillionUSD": 7.5,
+      "cacheReadCostPerMillionUSD": 0.075,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "This model always redirects to the latest model in the Gemini Helium family. · context=1048576"
     },
     {
       "id": "~google/gemini-neon-latest",
@@ -4845,7 +4923,7 @@
       "inputCostPerMillionUSD": 3.0,
       "outputCostPerMillionUSD": 15.0,
       "cacheReadCostPerMillionUSD": 0.15,
-      "cacheWriteCostPerMillionUSD": 0.083333,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the Gemini Neon family. · context=1048576"
     },
     {
@@ -4906,7 +4984,7 @@
       "inputCostPerMillionUSD": 4.0,
       "outputCostPerMillionUSD": 20.0,
       "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": 0.375,
+      "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the Gemini Pro family. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=65536"
     },
     {
@@ -4958,8 +5036,8 @@
       "providerID": "gemini",
       "family": "gemma-3",
       "inputCostPerMillionUSD": 0.08,
-      "outputCostPerMillionUSD": 0.16,
-      "cacheReadCostPerMillionUSD": null,
+      "outputCostPerMillionUSD": 0.45,
+      "cacheReadCostPerMillionUSD": 0.04,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilitie · context=131072 · LiteLLM supports_vision, supports_function_calling, max_input=131072, max_output=8192",
       "brandAssetName": "gemini",
@@ -4969,7 +5047,8 @@
         "unit": "usd_per_1m_tokens",
         "base": {
           "input": 0.08,
-          "output": 0.16
+          "output": 0.45,
+          "cacheRead": 0.04
         },
         "contextTiers": [
           {
@@ -5015,9 +5094,9 @@
       ],
       "providerID": "gemini",
       "family": "gemma-4",
-      "inputCostPerMillionUSD": 0.032878,
-      "outputCostPerMillionUSD": 0.120553,
-      "cacheReadCostPerMillionUSD": 0.009225,
+      "inputCostPerMillionUSD": 0.05625,
+      "outputCostPerMillionUSD": 0.16875,
+      "cacheReadCostPerMillionUSD": 0.028125,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at... · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=32768",
       "brandAssetName": "gemini",
@@ -5051,9 +5130,9 @@
       ],
       "providerID": "gemini",
       "family": "gemma-4",
-      "inputCostPerMillionUSD": 0.04,
-      "outputCostPerMillionUSD": 0.146,
-      "cacheReadCostPerMillionUSD": 0.0108,
+      "inputCostPerMillionUSD": 0.032,
+      "outputCostPerMillionUSD": 0.117,
+      "cacheReadCostPerMillionUSD": 0.00864,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at... · context=262144",
       "brandAssetName": "gemini",
@@ -5107,11 +5186,11 @@
       ],
       "providerID": "gemini",
       "family": "gemma-4",
-      "inputCostPerMillionUSD": 0.12,
-      "outputCostPerMillionUSD": 0.37,
-      "cacheReadCostPerMillionUSD": 0.0708,
+      "inputCostPerMillionUSD": 0.096,
+      "outputCostPerMillionUSD": 0.296,
+      "cacheReadCostPerMillionUSD": 0.05664,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function... · context=131072",
+      "notes": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function... · context=262144",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
     },
@@ -5132,27 +5211,6 @@
       "notes": "Glimpse is a multimodal visual reasoning model from Elorian, built for visual understanding and complex visual reasoning in the physical world. It reasons directly over images and video rather than... · context=262144"
     },
     {
-      "id": "z-ai/glm-4.5",
-      "displayName": "GLM 4.5",
-      "aliases": [
-        "z-ai/glm-4.5",
-        "z-ai/glm-4-5",
-        "glm-4.5",
-        "glm-4-5",
-        "zai/glm-4.5",
-        "zai/glm-4-5"
-      ],
-      "providerID": "zai",
-      "family": "glm-4",
-      "inputCostPerMillionUSD": 0.6,
-      "outputCostPerMillionUSD": 2.2,
-      "cacheReadCostPerMillionUSD": 0.11,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "GLM-4.5 is our latest flagship foundation model, purpose-built for agent-based applications. It leverages a Mixture-of-Experts (MoE) architecture and supports a context length of up to 128k tokens. GLM-4.5 delivers signi · context=131072 · LiteLLM supports_function_calling, max_input=128000, max_output=32000",
-      "brandAssetName": "zai",
-      "organizationName": "ZAI"
-    },
-    {
       "id": "z-ai/glm-4.5-air",
       "displayName": "GLM 4.5 Air",
       "aliases": [
@@ -5170,24 +5228,6 @@
       "cacheReadCostPerMillionUSD": 0.03,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "GLM-4.5-Air is the lightweight variant of our latest flagship model family, also purpose-built for agent-centric applications. Like GLM-4.5, it adopts the Mixture-of-Experts (MoE) architecture but with a more compact par · context=131072 · LiteLLM supports_function_calling, max_input=128000, max_output=32000",
-      "brandAssetName": "zai",
-      "organizationName": "ZAI"
-    },
-    {
-      "id": "z-ai/glm-4.5v",
-      "displayName": "GLM 4.5V",
-      "aliases": [
-        "z-ai/glm-4.5v",
-        "glm-4.5v",
-        "zai/glm-4.5v"
-      ],
-      "providerID": "zai",
-      "family": "glm-4",
-      "inputCostPerMillionUSD": 0.6,
-      "outputCostPerMillionUSD": 1.8,
-      "cacheReadCostPerMillionUSD": 0.11,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "GLM-4.5V is a vision-language foundation model for multimodal agent applications. Built on a Mixture-of-Experts (MoE) architecture with 106B parameters and 12B activated parameters, it achieves state-of-the-art results i · context=65536 · LiteLLM supports_vision, supports_function_calling, max_input=128000, max_output=32000",
       "brandAssetName": "zai",
       "organizationName": "ZAI"
     },
@@ -5295,23 +5335,6 @@
       "notes": "GLM-5 is Z.ai’s flagship open-source foundation model engineered for complex systems design and long-horizon agent workflows. Built for expert developers, it delivers production-grade performance on large-scale programmi · context=204800 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=200000, max_output=128000",
       "brandAssetName": "zai",
       "organizationName": "ZAI"
-    },
-    {
-      "id": "z-ai/glm-5-turbo",
-      "displayName": "GLM 5 Turbo",
-      "aliases": [
-        "z-ai/glm-5-turbo",
-        "z-ai/glm-5-turbo-20260315",
-        "glm-5-turbo",
-        "novita/zai-org/glm-5-turbo"
-      ],
-      "providerID": "z-ai",
-      "family": "glm-5",
-      "inputCostPerMillionUSD": 1.2,
-      "outputCostPerMillionUSD": 4.0,
-      "cacheReadCostPerMillionUSD": 0.24,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "GLM-5 Turbo is a new model from Z.ai designed for fast inference and strong performance in agent-driven environments such as OpenClaw scenarios. It is deeply optimized for real-world agent workflows... · context=202752 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=202800, max_output=131072"
     },
     {
       "id": "z-ai/glm-5.1",
@@ -9718,9 +9741,9 @@
       ],
       "providerID": "codex",
       "family": "gpt-oss",
-      "inputCostPerMillionUSD": 0.09,
-      "outputCostPerMillionUSD": 0.36,
-      "cacheReadCostPerMillionUSD": null,
+      "inputCostPerMillionUSD": 0.037,
+      "outputCostPerMillionUSD": 0.17,
+      "cacheReadCostPerMillionUSD": 0.0185,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward  · context=131072 · LiteLLM supports_reasoning, supports_function_calling, max_input=131072, max_output=32768",
       "brandAssetName": "codex",
@@ -10872,6 +10895,39 @@
       "notes": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of... · context=524288"
     },
     {
+      "id": "prime-intellect/intellect-4",
+      "displayName": "INTELLECT-4",
+      "aliases": [
+        "prime-intellect/intellect-4",
+        "prime-intellect/intellect-4-20261218",
+        "prime-intellect/intellect-4.20261218",
+        "intellect-4"
+      ],
+      "providerID": "prime-intellect",
+      "family": "intellect-4",
+      "inputCostPerMillionUSD": 0.1,
+      "outputCostPerMillionUSD": 0.4,
+      "cacheReadCostPerMillionUSD": 0.01,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by  · context=1048576"
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "displayName": "INTELLECT-4 (free)",
+      "aliases": [
+        "prime-intellect/intellect-4:free",
+        "intellect-4-(free)",
+        "intellect-4:free"
+      ],
+      "providerID": "prime-intellect",
+      "family": "intellect-4",
+      "inputCostPerMillionUSD": 0.0,
+      "outputCostPerMillionUSD": 0.0,
+      "cacheReadCostPerMillionUSD": null,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by  · context=1048576"
+    },
+    {
       "id": "typesafe/jev-1.13.0",
       "displayName": "Jev 1.13",
       "aliases": [
@@ -11144,6 +11200,24 @@
       "organizationName": "Kimi / MoonshotAI"
     },
     {
+      "id": "moonshotai/kimi-k3:tee",
+      "displayName": "Kimi K3 (TEE)",
+      "aliases": [
+        "moonshotai/kimi-k3:tee",
+        "kimi-k3-(tee)",
+        "kimi-k3:tee"
+      ],
+      "providerID": "kimi",
+      "family": "kimi-k3",
+      "inputCostPerMillionUSD": 1.85,
+      "outputCostPerMillionUSD": 9.5,
+      "cacheReadCostPerMillionUSD": 0.140045,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at... · context=1048576",
+      "brandAssetName": "kimi",
+      "organizationName": "Kimi / MoonshotAI"
+    },
+    {
       "id": "moonshotai/kimi-k3.1-pro",
       "displayName": "Kimi K3.1 Pro",
       "aliases": [
@@ -11242,6 +11316,22 @@
       "cacheReadCostPerMillionUSD": 0.182,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the Kimi family. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=131072"
+    },
+    {
+      "id": "~moonshotai/kimi-latest:tee",
+      "displayName": "Kimi Latest (TEE)",
+      "aliases": [
+        "~moonshotai/kimi-latest:tee",
+        "kimi-latest-(tee)",
+        "kimi-latest:tee"
+      ],
+      "providerID": "~moonshotai",
+      "family": "kimi-latest",
+      "inputCostPerMillionUSD": 1.85,
+      "outputCostPerMillionUSD": 9.5,
+      "cacheReadCostPerMillionUSD": 0.140045,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "This model always redirects to the latest model in the Kimi family. · context=1048576"
     },
     {
       "id": "~moonshotai/kimi-pro-latest",
@@ -12538,9 +12628,9 @@
       ],
       "providerID": "meta",
       "family": "muse-glimmer",
-      "inputCostPerMillionUSD": 0.13,
-      "outputCostPerMillionUSD": 0.9,
-      "cacheReadCostPerMillionUSD": 0.02,
+      "inputCostPerMillionUSD": 0.3,
+      "outputCostPerMillionUSD": 1.2,
+      "cacheReadCostPerMillionUSD": 0.04,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon... · context=131072 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=131072, max_output=16384",
       "brandAssetName": "meta",
@@ -13350,11 +13440,11 @@
       ],
       "providerID": "nvidia",
       "family": "nemotron-3",
-      "inputCostPerMillionUSD": 0.03,
-      "outputCostPerMillionUSD": 0.15,
-      "cacheReadCostPerMillionUSD": 0.006,
+      "inputCostPerMillionUSD": 0.02,
+      "outputCostPerMillionUSD": 0.096,
+      "cacheReadCostPerMillionUSD": 0.01,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that... · context=1048576 · LiteLLM supports_reasoning, supports_function_calling, max_input=1048576, max_output=1048576",
+      "notes": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that... · context=262144 · LiteLLM supports_reasoning, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "nvidia",
       "organizationName": "Nvidia"
     },
@@ -13422,6 +13512,22 @@
       "notes": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video... · context=1000000",
       "brandAssetName": "nvidia",
       "organizationName": "Nvidia"
+    },
+    {
+      "id": "nex-agi/nex-ic",
+      "displayName": "Nex-IC",
+      "aliases": [
+        "nex-agi/nex-ic",
+        "nex-agi/nex-ic-20261217",
+        "nex-ic"
+      ],
+      "providerID": "nex-agi",
+      "family": "nex-ic",
+      "inputCostPerMillionUSD": 0.6,
+      "outputCostPerMillionUSD": 2.4,
+      "cacheReadCostPerMillionUSD": 0.012,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Nex-IC is a multimodal agentic model from Nex-AGI, built on [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) for the semiconductor industry. Engineered to drive circuit simulators a · context=262144"
     },
     {
       "id": "amazon/nova-2-lite-v1",
@@ -14671,9 +14777,9 @@
       ],
       "providerID": "qwen",
       "family": "qwen3-6",
-      "inputCostPerMillionUSD": 0.12,
-      "outputCostPerMillionUSD": 0.9,
-      "cacheReadCostPerMillionUSD": 0.108,
+      "inputCostPerMillionUSD": 0.117,
+      "outputCostPerMillionUSD": 0.878,
+      "cacheReadCostPerMillionUSD": 0.105,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated... · context=262144 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
@@ -14940,9 +15046,9 @@
       ],
       "providerID": "qwen",
       "family": "qwen3-8",
-      "inputCostPerMillionUSD": 0.04,
-      "outputCostPerMillionUSD": 1.35,
-      "cacheReadCostPerMillionUSD": 0.018,
+      "inputCostPerMillionUSD": 0.06,
+      "outputCostPerMillionUSD": 1.96,
+      "cacheReadCostPerMillionUSD": 0.059,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be... · context=1024000 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=131072, max_output=16384",
       "brandAssetName": "qwen",
@@ -15085,15 +15191,15 @@
         "qwen/qwen4-35b-a3b",
         "qwen/qwen4-35b-a3b-20261203",
         "qwen4-35b-a3b",
-        "empiriolabs/qwen4-35b-a3b"
+        "wandb/qwen/qwen4-35b-a3b"
       ],
       "providerID": "qwen",
       "family": "qwen4-35b",
-      "inputCostPerMillionUSD": 0.06,
-      "outputCostPerMillionUSD": 0.36,
-      "cacheReadCostPerMillionUSD": 0.003,
+      "inputCostPerMillionUSD": 0.02,
+      "outputCostPerMillionUSD": 0.15,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=131072, max_output=33792",
+      "notes": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
@@ -15107,9 +15213,9 @@
       ],
       "providerID": "qwen",
       "family": "qwen4-35b",
-      "inputCostPerMillionUSD": 0.036,
-      "outputCostPerMillionUSD": 0.22,
-      "cacheReadCostPerMillionUSD": 0.0018,
+      "inputCostPerMillionUSD": 0.029,
+      "outputCostPerMillionUSD": 0.175,
+      "cacheReadCostPerMillionUSD": 0.00145,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and... · context=1048576",
       "brandAssetName": "qwen",
