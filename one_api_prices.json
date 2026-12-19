@@ -6573,6 +6573,13 @@
     "output": 0.88
   },
   {
+    "model": "glm-5.3-fast",
+    "type": "tokens",
+    "channel_type": 16,
+    "input": 1.4,
+    "output": 4.4
+  },
+  {
     "model": "glm-5.3-flash",
     "type": "tokens",
     "channel_type": 16,
@@ -9846,7 +9853,7 @@
     "type": "tokens",
     "channel_type": 20,
     "input": 0.04,
-    "output": 0.225
+    "output": 0.08
   },
   {
     "model": "google/gemma-3-4b-it",
@@ -10386,6 +10393,13 @@
     "channel_type": 20,
     "input": 0,
     "output": 0
+  },
+  {
+    "model": "meta/muse-glimmer-1.5",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.15,
+    "output": 0.6
   },
   {
     "model": "meta/muse-glimmer-30b",
@@ -12554,8 +12568,8 @@
     "model": "qwen/qwen3.5-9b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0425,
-    "output": 0.0625
+    "input": 0.0245,
+    "output": 0.036
   },
   {
     "model": "qwen/qwen3.5-flash-02-23",
@@ -12596,8 +12610,8 @@
     "model": "qwen/qwen3.6-35b-a3b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0585,
-    "output": 0.439
+    "input": 0.06,
+    "output": 0.45
   },
   {
     "model": "qwen/qwen3.6-flash",
@@ -12724,6 +12738,13 @@
     "channel_type": 20,
     "input": 0.01,
     "output": 0.075
+  },
+  {
+    "model": "qwen/qwen4-35b-a3b:batch",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.015,
+    "output": 0.09
   },
   {
     "model": "qwen/qwen4-35b-a3b:tee",
@@ -15041,6 +15062,13 @@
     "channel_type": 29,
     "input": 1.0,
     "output": 5.0
+  },
+  {
+    "model": "kimi-k3.1-pro-fast",
+    "type": "tokens",
+    "channel_type": 29,
+    "input": 2.0,
+    "output": 10.0
   },
   {
     "model": "kimi-k3.1-pro-highspeed",

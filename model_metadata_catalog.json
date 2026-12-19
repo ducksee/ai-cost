@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-19T05:14:34.938563+00:00",
+  "generatedAt": "2026-12-19T12:10:21.908629+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -5036,8 +5036,8 @@
       "providerID": "gemini",
       "family": "gemma-3",
       "inputCostPerMillionUSD": 0.08,
-      "outputCostPerMillionUSD": 0.45,
-      "cacheReadCostPerMillionUSD": 0.04,
+      "outputCostPerMillionUSD": 0.16,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilitie · context=131072 · LiteLLM supports_vision, supports_function_calling, max_input=131072, max_output=8192",
       "brandAssetName": "gemini",
@@ -5047,8 +5047,7 @@
         "unit": "usd_per_1m_tokens",
         "base": {
           "input": 0.08,
-          "output": 0.45,
-          "cacheRead": 0.04
+          "output": 0.16
         },
         "contextTiers": [
           {
@@ -12618,6 +12617,27 @@
       "organizationName": "Meta"
     },
     {
+      "id": "meta/muse-glimmer-1.5",
+      "displayName": "Muse Glimmer 1.5",
+      "aliases": [
+        "meta/muse-glimmer-1.5",
+        "meta/muse-glimmer-1-5",
+        "meta/muse-glimmer-1.5-20261218",
+        "meta/muse-glimmer-1-5-20261218",
+        "muse-glimmer-1.5",
+        "muse-glimmer-1-5"
+      ],
+      "providerID": "meta",
+      "family": "muse-glimmer",
+      "inputCostPerMillionUSD": 0.3,
+      "outputCostPerMillionUSD": 1.2,
+      "cacheReadCostPerMillionUSD": 0.04,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with... · context=1048576",
+      "brandAssetName": "meta",
+      "organizationName": "Meta"
+    },
+    {
       "id": "meta/muse-glimmer-30b",
       "displayName": "Muse Glimmer 30B",
       "aliases": [
@@ -14699,9 +14719,9 @@
       ],
       "providerID": "qwen",
       "family": "qwen3-5",
-      "inputCostPerMillionUSD": 0.085,
-      "outputCostPerMillionUSD": 0.125,
-      "cacheReadCostPerMillionUSD": 0.0765,
+      "inputCostPerMillionUSD": 0.049,
+      "outputCostPerMillionUSD": 0.072,
+      "cacheReadCostPerMillionUSD": 0.044,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language des · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
@@ -14777,9 +14797,9 @@
       ],
       "providerID": "qwen",
       "family": "qwen3-6",
-      "inputCostPerMillionUSD": 0.117,
-      "outputCostPerMillionUSD": 0.878,
-      "cacheReadCostPerMillionUSD": 0.105,
+      "inputCostPerMillionUSD": 0.12,
+      "outputCostPerMillionUSD": 0.9,
+      "cacheReadCostPerMillionUSD": 0.108,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated... · context=262144 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "qwen",
@@ -15200,6 +15220,24 @@
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
+      "brandAssetName": "qwen",
+      "organizationName": "Qwen"
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:batch",
+      "displayName": "Qwen4 35B A3B (batch)",
+      "aliases": [
+        "qwen/qwen4-35b-a3b:batch",
+        "qwen4-35b-a3b-(batch)",
+        "qwen4-35b-a3b:batch"
+      ],
+      "providerID": "qwen",
+      "family": "qwen4-35b",
+      "inputCostPerMillionUSD": 0.03,
+      "outputCostPerMillionUSD": 0.18,
+      "cacheReadCostPerMillionUSD": 0.002,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and... · context=1048576",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
