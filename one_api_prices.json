@@ -9201,8 +9201,8 @@
     "model": "deepseek/deepseek-v4.1-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.025,
-    "output": 0.24
+    "input": 0.065,
+    "output": 0.295
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017",
@@ -9229,15 +9229,15 @@
     "model": "deepseek/deepseek-v4.1-flash-1214",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.017,
-    "output": 0.3
+    "input": 0.016,
+    "output": 0.175
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:batch",
     "type": "tokens",
     "channel_type": 20,
     "input": 0.0225,
-    "output": 0.0545
+    "output": 0.0955
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -9874,14 +9874,14 @@
     "type": "tokens",
     "channel_type": 20,
     "input": 0.04,
-    "output": 0.225
+    "output": 0.08
   },
   {
     "model": "google/gemma-3-4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.02,
-    "output": 0.025
+    "input": 0.025,
+    "output": 0.05
   },
   {
     "model": "google/gemma-4-26b-a4b-it",
@@ -11294,8 +11294,8 @@
     "model": "nvidia/nemotron-3.5-lightning",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.01,
-    "output": 0.048
+    "input": 0.0125,
+    "output": 0.05
   },
   {
     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -12449,8 +12449,8 @@
     "model": "qwen/qwen3-235b-a22b-2507",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.045,
-    "output": 0.275
+    "input": 0.07,
+    "output": 0.4
   },
   {
     "model": "qwen/qwen3-235b-a22b-thinking-2507",
@@ -12589,8 +12589,8 @@
     "model": "qwen/qwen3.5-9b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0375,
-    "output": 0.055
+    "input": 0.0425,
+    "output": 0.0625
   },
   {
     "model": "qwen/qwen3.5-flash-02-23",
@@ -12631,8 +12631,8 @@
     "model": "qwen/qwen3.6-35b-a3b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0555,
-    "output": 0.4175
+    "input": 0.06,
+    "output": 0.45
   },
   {
     "model": "qwen/qwen3.6-flash",
@@ -12708,8 +12708,8 @@
     "model": "qwen/qwen3.8-27b:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0375,
-    "output": 0.78
+    "input": 0.02,
+    "output": 0.625
   },
   {
     "model": "qwen/qwen3.8-flash",
@@ -13088,6 +13088,13 @@
     "channel_type": 20,
     "input": 0,
     "output": 0
+  },
+  {
+    "model": "thinkingmachines/inkling-2-small:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.15,
+    "output": 0.5
   },
   {
     "model": "thinkingmachines/inkling-small",
@@ -13751,8 +13758,8 @@
     "model": "~deepseek/deepseek-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.017,
-    "output": 0.3
+    "input": 0.016,
+    "output": 0.175
   },
   {
     "model": "~deepseek/deepseek-flash-latest:tee",
