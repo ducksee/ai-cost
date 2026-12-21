@@ -9229,15 +9229,15 @@
     "model": "deepseek/deepseek-v4.1-flash-1214",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.016,
-    "output": 0.175
+    "input": 0.017,
+    "output": 0.3
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:batch",
     "type": "tokens",
     "channel_type": 20,
     "input": 0.0225,
-    "output": 0.0955
+    "output": 0.098
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -9887,8 +9887,8 @@
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.028125,
-    "output": 0.084375
+    "input": 0.0375,
+    "output": 0.1125
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",
@@ -11009,6 +11009,13 @@
     "channel_type": 20,
     "input": 0.186,
     "output": 2.7915
+  },
+  {
+    "model": "moonshotai/kimi-k3.1-pro:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 2.0,
+    "output": 10.0
   },
   {
     "model": "moonshotai/kimi-k3:batch",
@@ -13706,6 +13713,13 @@
     "output": 0
   },
   {
+    "model": "z-ai/glm-5.3:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.9,
+    "output": 2.875
+  },
+  {
     "model": "z-ai/glm-5.4",
     "type": "tokens",
     "channel_type": 20,
@@ -13758,8 +13772,8 @@
     "model": "~deepseek/deepseek-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.016,
-    "output": 0.175
+    "input": 0.017,
+    "output": 0.3
   },
   {
     "model": "~deepseek/deepseek-flash-latest:tee",
@@ -13842,8 +13856,15 @@
     "model": "~moonshotai/kimi-pro-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.1035,
-    "output": 4.05
+    "input": 0.1149,
+    "output": 4.4955
+  },
+  {
+    "model": "~moonshotai/kimi-pro-latest:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 2.0,
+    "output": 10.0
   },
   {
     "model": "~openai/gpt-astra-latest",
@@ -13928,6 +13949,13 @@
     "channel_type": 20,
     "input": 0,
     "output": 0
+  },
+  {
+    "model": "~z-ai/glm-latest:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.9,
+    "output": 2.875
   },
   {
     "model": "gemini-1.5-flash",
