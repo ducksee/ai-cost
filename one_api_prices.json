@@ -2411,8 +2411,8 @@
     "model": "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
     "type": "tokens",
     "channel_type": 1,
-    "input": 0.075,
-    "output": 0.25
+    "input": 0.1875,
+    "output": 0.625
   },
   {
     "model": "accounts/fireworks/routers/glm-5p3-flash-us",
@@ -2588,6 +2588,13 @@
     "channel_type": 1,
     "input": 0.15,
     "output": 0.6
+  },
+  {
+    "model": "accounts/fireworks/routers/minimax-m3p1-flash-spot",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0.0375,
+    "output": 0.15
   },
   {
     "model": "accounts/fireworks/routers/muse-spark-open-spot",
@@ -7976,8 +7983,8 @@
     "model": "amazon/ergo-1.0:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.25,
-    "output": 0.75
+    "input": 0.2195,
+    "output": 0.6635
   },
   {
     "model": "amazon/ergo-1.0:tee",
@@ -9272,7 +9279,7 @@
     "type": "tokens",
     "channel_type": 20,
     "input": 0.0225,
-    "output": 0.098
+    "output": 0.097
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -9915,15 +9922,15 @@
     "model": "google/gemma-3-4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.025,
-    "output": 0.05
+    "input": 0.02,
+    "output": 0.025
   },
   {
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.031875,
-    "output": 0.095625
+    "input": 0.0375,
+    "output": 0.1125
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",

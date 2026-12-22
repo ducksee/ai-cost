@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-22T00:36:51.190213+00:00",
+  "generatedAt": "2026-12-22T14:02:35.991586+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -151,8 +151,8 @@
       ],
       "providerID": "amazon",
       "family": "ergo-1",
-      "inputCostPerMillionUSD": 0.5,
-      "outputCostPerMillionUSD": 1.5,
+      "inputCostPerMillionUSD": 0.439,
+      "outputCostPerMillionUSD": 1.327,
       "cacheReadCostPerMillionUSD": 0.015,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights... · context=1048576",
@@ -368,7 +368,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=272000, max_output=128000",
       "brandAssetName": "codex",
-      "organizationName": "Codex"
+      "organizationName": "Codex",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 5.0,
+          "output": 30.0,
+          "cacheRead": 0.5
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "claude/claude-3-haiku",
@@ -436,8 +458,8 @@
         "claude-3.5-haiku-20241022",
         "claude-haiku-3-5-20241022",
         "claude-haiku-3.5-20241022",
-        "heroku/claude-3-5-haiku",
-        "heroku/claude-3.5-haiku"
+        "vertex-ai/claude-3-5-haiku",
+        "vertex-ai/claude-3.5-haiku"
       ],
       "providerID": "claude",
       "family": "claude-3",
@@ -465,8 +487,8 @@
         "claude-3.5-sonnet-20240620",
         "claude-sonnet-3-5-20240620",
         "claude-sonnet-3.5-20240620",
-        "snowflake/claude-3-5-sonnet",
-        "snowflake/claude-3.5-sonnet"
+        "vertex-ai/claude-3-5-sonnet",
+        "vertex-ai/claude-3.5-sonnet"
       ],
       "providerID": "claude",
       "family": "claude-3",
@@ -474,7 +496,7 @@
       "outputCostPerMillionUSD": 15,
       "cacheReadCostPerMillionUSD": 0.3,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_vision, supports_function_calling, max_input=200000, max_output=16384",
+      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_vision, supports_function_calling, max_input=200000, max_output=8192",
       "brandAssetName": "claude",
       "organizationName": "Anthropic"
     },
@@ -2394,7 +2416,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "brandAssetName": "mistral",
       "organizationName": "Mistral",
-      "notes": "LiteLLM supports_function_calling, max_input=128000, max_output=128000"
+      "notes": "LiteLLM supports_function_calling, max_input=128000, max_output=128000",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.3,
+          "output": 0.9,
+          "cacheRead": 0.03
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/codestral-2508",
@@ -2412,7 +2456,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](h · context=256000 · LiteLLM supports_function_calling, max_input=128000, max_output=128000",
       "brandAssetName": "mistral",
-      "organizationName": "Mistral"
+      "organizationName": "Mistral",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.3,
+          "output": 0.9,
+          "cacheRead": 0.03
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/codestral-2508:batch",
@@ -3004,7 +3070,7 @@
       "providerID": "deepseek",
       "family": "deepseek-v4",
       "inputCostPerMillionUSD": 0.045,
-      "outputCostPerMillionUSD": 0.196,
+      "outputCostPerMillionUSD": 0.194,
       "cacheReadCostPerMillionUSD": 0.002,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576",
@@ -5071,7 +5137,28 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemini Omni 1.1 Flash is Google's native multimodal video generation and editing model, the generally available successor to Gemini Omni Flash Preview. It is suited for text-to-video, image-to-video, first and... · context=131072 · LiteLLM supports_reasoning, supports_vision, max_input=131072, max_output=65536, reasoning_output_pricing",
       "brandAssetName": "gemini",
-      "organizationName": "Gemini CLI"
+      "organizationName": "Gemini CLI",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 1.5,
+          "output": 9.0
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "google/gemini-omni-1.2-flash",
@@ -5094,7 +5181,28 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemini Omni 1.2 Flash is Google's native multimodal video generation and editing model, the successor to Gemini Omni 1.1 Flash. It generates clips up to 15 seconds long with native... · context=131072 · LiteLLM supports_reasoning, supports_vision, max_input=131072, max_output=65536, reasoning_output_pricing",
       "brandAssetName": "gemini",
-      "organizationName": "Gemini CLI"
+      "organizationName": "Gemini CLI",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 1.5,
+          "output": 9.0
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "~google/gemini-pro-latest",
@@ -5197,9 +5305,9 @@
       ],
       "providerID": "gemini",
       "family": "gemma-3",
-      "inputCostPerMillionUSD": 0.05,
-      "outputCostPerMillionUSD": 0.1,
-      "cacheReadCostPerMillionUSD": null,
+      "inputCostPerMillionUSD": 0.04,
+      "outputCostPerMillionUSD": 0.05,
+      "cacheReadCostPerMillionUSD": 0.02,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilitie · context=131072 · LiteLLM supports_vision, supports_function_calling, max_input=128000, max_output=8000",
       "brandAssetName": "gemini",
@@ -5217,9 +5325,9 @@
       ],
       "providerID": "gemini",
       "family": "gemma-4",
-      "inputCostPerMillionUSD": 0.06375,
-      "outputCostPerMillionUSD": 0.19125,
-      "cacheReadCostPerMillionUSD": 0.031875,
+      "inputCostPerMillionUSD": 0.075,
+      "outputCostPerMillionUSD": 0.225,
+      "cacheReadCostPerMillionUSD": 0.0375,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at... · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=32768",
       "brandAssetName": "gemini",
@@ -5883,7 +5991,28 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "The gpt-audio model is OpenAI's first generally available audio model. The new snapshot features an upgraded decoder for more natural sounding voices and maintains better voice consistency. Audio is priced... · context=128000 · LiteLLM supports_function_calling, max_input=128000, max_output=16384",
       "brandAssetName": "codex",
-      "organizationName": "Codex"
+      "organizationName": "Codex",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 2.5,
+          "output": 10.0
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "openai/gpt-audio-mini",
@@ -5900,7 +6029,28 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "A cost-efficient version of GPT Audio. The new snapshot features an upgraded decoder for more natural sounding voices and maintains better voice consistency. Input is priced at $0.60 per million... · context=128000 · LiteLLM supports_function_calling, max_input=128000, max_output=16384",
       "brandAssetName": "codex",
-      "organizationName": "Codex"
+      "organizationName": "Codex",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.6,
+          "output": 2.4
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "openai/gpt-chat-latest",
@@ -6901,7 +7051,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_vision, supports_function_calling, max_input=272000, max_output=128000",
       "brandAssetName": "codex",
-      "organizationName": "Codex"
+      "organizationName": "Codex",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 1.25,
+          "output": 10.0,
+          "cacheRead": 0.125
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "openai/gpt-5.1",
@@ -7004,7 +7176,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "GPT-5.1-Codex is a specialized version of GPT-5.1 optimized for software engineering and coding workflows. It is designed for both interactive development sessions and long, independent execution of complex engineering t · context=400000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=400000, max_output=128000",
       "brandAssetName": "codex",
-      "organizationName": "OpenAI"
+      "organizationName": "OpenAI",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 1.25,
+          "output": 10.0,
+          "cacheRead": 0.125
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "openai/gpt-5.1-codex-max",
@@ -7025,7 +7219,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "GPT-5.1-Codex-Max is OpenAI’s latest agentic coding model, designed for long-running, high-context software development tasks. It is based on an updated version of the 5.1 reasoning stack and trained on agentic... · context=400000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=400000, max_output=128000",
       "brandAssetName": "codex",
-      "organizationName": "Codex"
+      "organizationName": "Codex",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 1.25,
+          "output": 10.0,
+          "cacheRead": 0.125
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "openai/gpt-5.1-codex-mini",
@@ -7048,7 +7264,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "GPT-5.1-Codex-Mini is a smaller and faster version of GPT-5.1-Codex · context=400000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=400000, max_output=128000",
       "brandAssetName": "codex",
-      "organizationName": "OpenAI"
+      "organizationName": "OpenAI",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.25,
+          "output": 2.0,
+          "cacheRead": 0.025
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "openai/gpt-5.2",
@@ -7240,7 +7478,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "GPT-5.2-Codex is an upgraded version of GPT-5.1-Codex optimized for software engineering and coding workflows. It is designed for both interactive development sessions and long, independent execution of complex engineeri · context=400000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=272000, max_output=128000",
       "brandAssetName": "codex",
-      "organizationName": "OpenAI"
+      "organizationName": "OpenAI",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 1.75,
+          "output": 14.0,
+          "cacheRead": 0.175
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "openai/gpt-5.3-codex",
@@ -7273,6 +7533,17 @@
           "cacheRead": 0.175
         },
         "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          },
           {
             "id": "service-tier-priority",
             "group": "service_tier",
@@ -7771,7 +8042,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_reasoning",
       "brandAssetName": "codex",
-      "organizationName": "Codex"
+      "organizationName": "Codex",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 12.5,
+          "output": 75.0,
+          "cacheRead": 1.25
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "openai/gpt-5.5-pro",
@@ -11982,7 +12275,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "brandAssetName": "mistral",
       "organizationName": "Mistral",
-      "notes": "LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144"
+      "notes": "LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.15
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "kt/midm-k-3.0-pro",
@@ -12242,7 +12557,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "The largest model in the Ministral 3 family, Ministral 3 14B offers frontier capabilities and performance comparable to its larger Mistral Small 3.2 24B counterpart. A powerful and efficient language... · context=262144 · LiteLLM supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "mistral",
-      "organizationName": "Mistral"
+      "organizationName": "Mistral",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.2,
+          "output": 0.2,
+          "cacheRead": 0.02
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/ministral-3b-2512",
@@ -12261,7 +12598,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "The smallest model in the Ministral 3 family, Ministral 3 3B is a powerful, efficient tiny language model with vision capabilities. · context=131072 · LiteLLM supports_vision, supports_function_calling, max_input=262144, max_output=131072",
       "brandAssetName": "mistral",
-      "organizationName": "Mistral"
+      "organizationName": "Mistral",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.1,
+          "output": 0.1,
+          "cacheRead": 0.01
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/ministral-8b-2512",
@@ -12280,7 +12639,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "A balanced model in the Ministral 3 family, Ministral 3 8B is a powerful, efficient tiny language model with vision capabilities. · context=262144 · LiteLLM supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "mistral",
-      "organizationName": "Mistral"
+      "organizationName": "Mistral",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.15,
+          "output": 0.15,
+          "cacheRead": 0.015
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/ministral-8b-2512:batch",
@@ -12318,7 +12699,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "brandAssetName": "mistral",
       "organizationName": "Mistral",
-      "notes": "LiteLLM supports_vision, supports_function_calling, max_input=262144, max_output=131072"
+      "notes": "LiteLLM supports_vision, supports_function_calling, max_input=262144, max_output=131072",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.1,
+          "output": 0.1,
+          "cacheRead": 0.01
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistral/ministral-8b-latest",
@@ -12338,7 +12741,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "brandAssetName": "mistral",
       "organizationName": "Mistral",
-      "notes": "LiteLLM supports_vision, supports_function_calling, max_input=262144, max_output=262144"
+      "notes": "LiteLLM supports_vision, supports_function_calling, max_input=262144, max_output=262144",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.15,
+          "output": 0.15,
+          "cacheRead": 0.015
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/mistral-5-flash",
@@ -12357,7 +12782,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=256000",
       "brandAssetName": "mistral",
-      "organizationName": "Mistral"
+      "organizationName": "Mistral",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.21,
+          "output": 0.6,
+          "cacheRead": 0.025
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/mistral-5-nano",
@@ -12376,7 +12823,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=256000",
       "brandAssetName": "mistral",
-      "organizationName": "Mistral"
+      "organizationName": "Mistral",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.105,
+          "output": 0.3,
+          "cacheRead": 0.0125
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistral/open-mistral-7b",
@@ -12415,7 +12884,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "brandAssetName": "mistral",
       "organizationName": "Mistral",
-      "notes": "LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576"
+      "notes": "LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.7,
+          "output": 2.1,
+          "cacheRead": 0.07
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/mistral-large-2512",
@@ -12435,7 +12926,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Mistral Large 3 2512 is Mistral’s most capable model to date, featuring a sparse mixture-of-experts architecture with 41B active parameters (675B total), and released under the Apache 2.0 license. · context=262144 · LiteLLM supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "mistral",
-      "organizationName": "Mistral"
+      "organizationName": "Mistral",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.5,
+          "output": 1.5,
+          "cacheRead": 0.05
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/mistral-large-2512:batch",
@@ -12478,7 +12991,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Mistral Large 4 is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window with up... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "mistral",
-      "organizationName": "Mistral"
+      "organizationName": "Mistral",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.7,
+          "output": 2.1,
+          "cacheRead": 0.07
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistral/mistral-medium-2505",
@@ -12497,7 +13032,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "brandAssetName": "mistral",
       "organizationName": "Mistral",
-      "notes": "LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144"
+      "notes": "LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.15
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/mistral-medium-3-5",
@@ -12520,7 +13077,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Mistral Medium 3.5 is a dense 128B instruction-following model from Mistral AI. It supports text and image inputs with text output, and is designed for agentic workflows, coding, and complex... · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "mistral",
-      "organizationName": "Mistral"
+      "organizationName": "Mistral",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.15
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/mistral-medium-3-5:batch",
@@ -12672,7 +13251,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Mistral Small 4 is the next major release in the Mistral Small family, unifying the capabilities of several flagship Mistral models into a single system. It combines strong reasoning from... · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=262144",
       "brandAssetName": "mistral",
-      "organizationName": "Mistral"
+      "organizationName": "Mistral",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 0.15,
+          "output": 0.6,
+          "cacheRead": 0.015
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/mistral-small-2603:batch",
@@ -13059,8 +13660,8 @@
         "muse-spark-1-3",
         "meta-ai/muse-spark-1.3",
         "meta-ai/muse-spark-1-3",
-        "meta/muse-spark-1.3",
-        "meta/muse-spark-1-3"
+        "vertex-ai/meta/muse-spark-1.3",
+        "vertex-ai/meta/muse-spark-1-3"
       ],
       "providerID": "meta-ai",
       "family": "muse-spark",
@@ -13068,7 +13669,7 @@
       "outputCostPerMillionUSD": 4.25,
       "cacheReadCostPerMillionUSD": 0.15,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=131072"
+      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=1048576"
     },
     {
       "id": "meta-ai/muse-spark-1.3-contributor",
@@ -13135,8 +13736,8 @@
         "muse-wonder-1-0",
         "meta-ai/muse-wonder-1.0",
         "meta-ai/muse-wonder-1-0",
-        "meta/muse-wonder-1.0",
-        "meta/muse-wonder-1-0"
+        "vertex-ai/meta/muse-wonder-1.0",
+        "vertex-ai/meta/muse-wonder-1-0"
       ],
       "providerID": "meta-ai",
       "family": "muse-wonder",
@@ -13144,7 +13745,7 @@
       "outputCostPerMillionUSD": 20,
       "cacheReadCostPerMillionUSD": 0.2,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=131072"
+      "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=1048576"
     },
     {
       "id": "gryphe/mythomax-l2-13b",
@@ -14032,7 +14633,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, max_input=200000, max_output=100000",
       "brandAssetName": "codex",
-      "organizationName": "Codex"
+      "organizationName": "Codex",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 10.0,
+          "output": 40.0,
+          "cacheRead": 2.5
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "codex/o3-pro",
@@ -14197,7 +14820,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Direct vendor pricing with cached-input tier from llm-prices · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, max_input=200000, max_output=100000",
       "brandAssetName": "codex",
-      "organizationName": "Codex"
+      "organizationName": "Codex",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 2.0,
+          "output": 8.0,
+          "cacheRead": 0.5
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "writer/palmyra-x5",
@@ -14262,6 +14907,22 @@
       "inputCostPerMillionUSD": 0.07,
       "outputCostPerMillionUSD": 0.5,
       "cacheReadCostPerMillionUSD": 0.03,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data... · context=1048576"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "displayName": "Particle-1 (free)",
+      "aliases": [
+        "particle-ai/particle-1:free",
+        "particle-1-(free)",
+        "particle-1:free"
+      ],
+      "providerID": "particle-ai",
+      "family": "particle-1",
+      "inputCostPerMillionUSD": 0.0,
+      "outputCostPerMillionUSD": 0.0,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data... · context=1048576"
     },
@@ -14350,7 +15011,29 @@
       "cacheWriteCostPerMillionUSD": null,
       "brandAssetName": "mistral",
       "organizationName": "Mistral",
-      "notes": "LiteLLM supports_vision, supports_function_calling, max_input=128000, max_output=128000"
+      "notes": "LiteLLM supports_vision, supports_function_calling, max_input=128000, max_output=128000",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 2.0,
+          "output": 6.0,
+          "cacheRead": 0.2
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          }
+        ]
+      }
     },
     {
       "id": "mistralai/pixtral-large-2502",
