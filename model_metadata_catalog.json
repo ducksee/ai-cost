@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-22T14:02:35.991586+00:00",
+  "generatedAt": "2026-12-22T23:08:03.456379+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -151,8 +151,8 @@
       ],
       "providerID": "amazon",
       "family": "ergo-1",
-      "inputCostPerMillionUSD": 0.439,
-      "outputCostPerMillionUSD": 1.327,
+      "inputCostPerMillionUSD": 0.485,
+      "outputCostPerMillionUSD": 1.466,
       "cacheReadCostPerMillionUSD": 0.015,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights... · context=1048576",
@@ -1917,6 +1917,29 @@
       }
     },
     {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "displayName": "Claude Opus 5.6 (batch)",
+      "aliases": [
+        "anthropic/claude-opus-5.6:batch",
+        "claude-opus-5.6-(batch)",
+        "claude-opus-5-6-(batch)",
+        "claude-5.6-opus-(batch)",
+        "claude-5-6-opus-(batch)",
+        "claude-opus-5.6:batch",
+        "claude-5.6-opus:batch",
+        "claude-5-6-opus:batch"
+      ],
+      "providerID": "claude",
+      "family": "claude-opus",
+      "inputCostPerMillionUSD": 2.0,
+      "outputCostPerMillionUSD": 10.0,
+      "cacheReadCostPerMillionUSD": 0.1,
+      "cacheWriteCostPerMillionUSD": 2.5,
+      "notes": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,... · context=1000000",
+      "brandAssetName": "claude",
+      "organizationName": "Claude"
+    },
+    {
       "id": "~anthropic/claude-opus-latest",
       "displayName": "Claude Opus Latest",
       "aliases": [
@@ -2373,6 +2396,29 @@
       }
     },
     {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "displayName": "Claude Sonnet 5.6 (batch)",
+      "aliases": [
+        "anthropic/claude-sonnet-5.6:batch",
+        "claude-sonnet-5.6-(batch)",
+        "claude-sonnet-5-6-(batch)",
+        "claude-5.6-sonnet-(batch)",
+        "claude-5-6-sonnet-(batch)",
+        "claude-sonnet-5.6:batch",
+        "claude-5.6-sonnet:batch",
+        "claude-5-6-sonnet:batch"
+      ],
+      "providerID": "claude",
+      "family": "claude-sonnet",
+      "inputCostPerMillionUSD": 1.0,
+      "outputCostPerMillionUSD": 5.0,
+      "cacheReadCostPerMillionUSD": 0.05,
+      "cacheWriteCostPerMillionUSD": 1.25,
+      "notes": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent... · context=1000000",
+      "brandAssetName": "claude",
+      "organizationName": "Claude"
+    },
+    {
       "id": "~anthropic/claude-sonnet-latest",
       "displayName": "Claude Sonnet Latest",
       "aliases": [
@@ -2639,9 +2685,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-flash",
-      "inputCostPerMillionUSD": 0.034,
-      "outputCostPerMillionUSD": 0.46,
-      "cacheReadCostPerMillionUSD": 0.009,
+      "inputCostPerMillionUSD": 0.15,
+      "outputCostPerMillionUSD": 0.6,
+      "cacheReadCostPerMillionUSD": 0.003,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Flash family. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=393216"
     },
@@ -3051,9 +3097,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.034,
-      "outputCostPerMillionUSD": 0.46,
-      "cacheReadCostPerMillionUSD": 0.009,
+      "inputCostPerMillionUSD": 0.15,
+      "outputCostPerMillionUSD": 0.6,
+      "cacheReadCostPerMillionUSD": 0.003,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "deepseek",
@@ -3070,7 +3116,7 @@
       "providerID": "deepseek",
       "family": "deepseek-v4",
       "inputCostPerMillionUSD": 0.045,
-      "outputCostPerMillionUSD": 0.194,
+      "outputCostPerMillionUSD": 0.174,
       "cacheReadCostPerMillionUSD": 0.002,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576",
@@ -5268,8 +5314,8 @@
       "providerID": "gemini",
       "family": "gemma-3",
       "inputCostPerMillionUSD": 0.08,
-      "outputCostPerMillionUSD": 0.16,
-      "cacheReadCostPerMillionUSD": null,
+      "outputCostPerMillionUSD": 0.45,
+      "cacheReadCostPerMillionUSD": 0.04,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilitie · context=131072 · LiteLLM supports_vision, supports_function_calling, max_input=131072, max_output=8192",
       "brandAssetName": "gemini",
@@ -5279,7 +5325,8 @@
         "unit": "usd_per_1m_tokens",
         "base": {
           "input": 0.08,
-          "output": 0.16
+          "output": 0.45,
+          "cacheRead": 0.04
         },
         "contextTiers": [
           {
@@ -5325,9 +5372,9 @@
       ],
       "providerID": "gemini",
       "family": "gemma-4",
-      "inputCostPerMillionUSD": 0.075,
-      "outputCostPerMillionUSD": 0.225,
-      "cacheReadCostPerMillionUSD": 0.0375,
+      "inputCostPerMillionUSD": 0.06375,
+      "outputCostPerMillionUSD": 0.19125,
+      "cacheReadCostPerMillionUSD": 0.031875,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at... · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=32768",
       "brandAssetName": "gemini",
@@ -11186,24 +11233,6 @@
       }
     },
     {
-      "id": "nousresearch/hermes-4-405b",
-      "displayName": "Hermes 4 405B",
-      "aliases": [
-        "nousresearch/hermes-4-405b",
-        "hermes-4-405b",
-        "nebius/nousresearch/hermes-4-405b"
-      ],
-      "providerID": "nous-research",
-      "family": "hermes-4",
-      "inputCostPerMillionUSD": 1.0,
-      "outputCostPerMillionUSD": 3.0,
-      "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to deliberate internally with... · context=131072 · LiteLLM supports_reasoning, supports_function_calling, max_input=131072, max_output=131072",
-      "brandAssetName": "nous-research",
-      "organizationName": "Nous Research"
-    },
-    {
       "id": "tencent/hy-mt2-1.8b",
       "displayName": "Hy-MT2-1.8B",
       "aliases": [
@@ -11949,27 +11978,6 @@
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used... · context=262144"
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash",
-      "displayName": "Ling 3.0 Flash",
-      "aliases": [
-        "inclusionai/ling-3.0-flash",
-        "inclusionai/ling-3-0-flash",
-        "inclusionai/ling-3.0-flash-20260723",
-        "inclusionai/ling-3-0-flash-20260723",
-        "ling-3.0-flash",
-        "ling-3-0-flash",
-        "novita/inclusionai/ling-3.0-flash",
-        "novita/inclusionai/ling-3-0-flash"
-      ],
-      "providerID": "inclusionai",
-      "family": "ling-3",
-      "inputCostPerMillionUSD": 0.021,
-      "outputCostPerMillionUSD": 0.063,
-      "cacheReadCostPerMillionUSD": 0.0042,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "*Ling-3.0-flash* is a *124B-parameter Mixture-of-Experts (MoE) model*, with approximately *5.1B parameters activated per token*. The model is designed with *token efficiency and production-scale agentic inference* as key · context=262144 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=262144, max_output=32768"
     },
     {
       "id": "inclusionai/ling-3.1-flash",
@@ -14206,25 +14214,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "displayName": "Nemotron 3 Nano 30B A3B",
-      "aliases": [
-        "nvidia/nemotron-3-nano-30b-a3b",
-        "nemotron-3-nano-30b-a3b",
-        "nemotron-3-nano-(30b-a3b)",
-        "novita/nvidia/nemotron-3-nano-30b-a3b"
-      ],
-      "providerID": "nvidia",
-      "family": "nemotron-3",
-      "inputCostPerMillionUSD": 0.06,
-      "outputCostPerMillionUSD": 0.24,
-      "cacheReadCostPerMillionUSD": 0.012,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "NVIDIA Nemotron 3 Nano 30B A3B is a small language MoE model with highest compute efficiency and accuracy for developers to build specialized agentic AI systems. The model is fully... · context=262144 · LiteLLM supports_reasoning, supports_function_calling, max_input=262144, max_output=32768",
-      "brandAssetName": "nvidia",
-      "organizationName": "Nvidia"
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -16789,16 +16778,16 @@
       "notes": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool... · context=1000000"
     },
     {
-      "id": "scaledown/toolcall-fast:free",
-      "displayName": "Toolcall Fast (free)",
+      "id": "scaledown/toolcall-fast",
+      "displayName": "Toolcall Fast",
       "aliases": [
-        "scaledown/toolcall-fast:free",
-        "toolcall-fast-(free)",
-        "toolcall-fast:free"
+        "scaledown/toolcall-fast",
+        "scaledown/toolcall-fast-20261215",
+        "toolcall-fast"
       ],
       "providerID": "scaledown",
       "family": "toolcall-fast",
-      "inputCostPerMillionUSD": 0.0,
+      "inputCostPerMillionUSD": 0.04,
       "outputCostPerMillionUSD": 0.0,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,

@@ -7983,8 +7983,8 @@
     "model": "amazon/ergo-1.0:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.2195,
-    "output": 0.6635
+    "input": 0.2425,
+    "output": 0.733
   },
   {
     "model": "amazon/ergo-1.0:tee",
@@ -8225,6 +8225,13 @@
     "output": 10.0
   },
   {
+    "model": "anthropic/claude-opus-5.6:batch",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 1.0,
+    "output": 5.0
+  },
+  {
     "model": "anthropic/claude-opus-5:batch",
     "type": "tokens",
     "channel_type": 20,
@@ -8293,6 +8300,13 @@
     "channel_type": 20,
     "input": 1.0,
     "output": 5.0
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.6:batch",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.5,
+    "output": 2.5
   },
   {
     "model": "anthropic/claude-sonnet-5:batch",
@@ -9271,15 +9285,15 @@
     "model": "deepseek/deepseek-v4.1-flash-1214",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.017,
-    "output": 0.23
+    "input": 0.075,
+    "output": 0.3
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:batch",
     "type": "tokens",
     "channel_type": 20,
     "input": 0.0225,
-    "output": 0.097
+    "output": 0.087
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -9916,7 +9930,7 @@
     "type": "tokens",
     "channel_type": 20,
     "input": 0.04,
-    "output": 0.08
+    "output": 0.225
   },
   {
     "model": "google/gemma-3-4b-it",
@@ -9929,8 +9943,8 @@
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0375,
-    "output": 0.1125
+    "input": 0.031875,
+    "output": 0.095625
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",
@@ -10069,8 +10083,8 @@
     "model": "inclusionai/ling-3.0-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0105,
-    "output": 0.0315
+    "input": 0.03,
+    "output": 0.09
   },
   {
     "model": "inclusionai/ling-3.0-flash-fin",
@@ -11280,8 +11294,8 @@
     "model": "nvidia/nemotron-3-nano-30b-a3b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.03,
-    "output": 0.12
+    "input": 0.025,
+    "output": 0.1
   },
   {
     "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
@@ -12964,6 +12978,13 @@
     "output": 0
   },
   {
+    "model": "scaledown/toolcall-fast",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.02,
+    "output": 0
+  },
+  {
     "model": "scaledown/toolcall-fast:free",
     "type": "tokens",
     "channel_type": 20,
@@ -13828,8 +13849,8 @@
     "model": "~deepseek/deepseek-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.017,
-    "output": 0.23
+    "input": 0.075,
+    "output": 0.3
   },
   {
     "model": "~deepseek/deepseek-flash-latest:tee",
