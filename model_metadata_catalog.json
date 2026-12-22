@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-21T15:24:55.529007+00:00",
+  "generatedAt": "2026-12-22T00:36:51.190213+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -1833,6 +1833,68 @@
       "organizationName": "Claude"
     },
     {
+      "id": "anthropic/claude-opus-5.6",
+      "displayName": "Claude Opus 5.6",
+      "aliases": [
+        "anthropic/claude-opus-5.6",
+        "anthropic/claude-opus-5-6",
+        "anthropic/claude-opus-5.6-20261221",
+        "anthropic/claude-opus-5-6-20261221",
+        "claude-opus-5.6",
+        "claude-opus-5-6",
+        "claude-5.6-opus",
+        "claude-5-6-opus",
+        "claude/claude-opus-5-6",
+        "claude/claude-opus-5.6"
+      ],
+      "providerID": "claude",
+      "family": "claude-opus",
+      "inputCostPerMillionUSD": 4.0,
+      "outputCostPerMillionUSD": 20.0,
+      "cacheReadCostPerMillionUSD": 0.2,
+      "cacheWriteCostPerMillionUSD": 5.0,
+      "notes": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,... · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1000000, max_output=128000",
+      "brandAssetName": "claude",
+      "organizationName": "Claude",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 4.0,
+          "output": 20.0,
+          "cacheRead": 0.2,
+          "cacheWrite": {
+            "default": 5.0,
+            "1h": 8.0
+          }
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          },
+          {
+            "id": "region-us",
+            "group": "region",
+            "when": {
+              "region": [
+                "us"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 1.1
+          }
+        ]
+      }
+    },
+    {
       "id": "~anthropic/claude-opus-latest",
       "displayName": "Claude Opus Latest",
       "aliases": [
@@ -2227,6 +2289,68 @@
       "organizationName": "Claude"
     },
     {
+      "id": "anthropic/claude-sonnet-5.6",
+      "displayName": "Claude Sonnet 5.6",
+      "aliases": [
+        "anthropic/claude-sonnet-5.6",
+        "anthropic/claude-sonnet-5-6",
+        "anthropic/claude-sonnet-5.6-20261221",
+        "anthropic/claude-sonnet-5-6-20261221",
+        "claude-sonnet-5.6",
+        "claude-sonnet-5-6",
+        "claude-5.6-sonnet",
+        "claude-5-6-sonnet",
+        "claude/claude-sonnet-5-6",
+        "claude/claude-sonnet-5.6"
+      ],
+      "providerID": "claude",
+      "family": "claude-sonnet",
+      "inputCostPerMillionUSD": 2.0,
+      "outputCostPerMillionUSD": 10.0,
+      "cacheReadCostPerMillionUSD": 0.1,
+      "cacheWriteCostPerMillionUSD": 2.5,
+      "notes": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent... · context=1000000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1000000, max_output=128000",
+      "brandAssetName": "claude",
+      "organizationName": "Claude",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 2.0,
+          "output": 10.0,
+          "cacheRead": 0.1,
+          "cacheWrite": {
+            "default": 2.5,
+            "1h": 4.0
+          }
+        },
+        "modifiers": [
+          {
+            "id": "service-tier-batch",
+            "group": "service_tier",
+            "when": {
+              "serviceTier": [
+                "batch"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 0.5
+          },
+          {
+            "id": "region-us",
+            "group": "region",
+            "when": {
+              "region": [
+                "us"
+              ]
+            },
+            "compose": "multiply",
+            "multiplier": 1.1
+          }
+        ]
+      }
+    },
+    {
       "id": "~anthropic/claude-sonnet-latest",
       "displayName": "Claude Sonnet Latest",
       "aliases": [
@@ -2450,8 +2574,8 @@
       "providerID": "~deepseek",
       "family": "deepseek-flash",
       "inputCostPerMillionUSD": 0.034,
-      "outputCostPerMillionUSD": 0.6,
-      "cacheReadCostPerMillionUSD": 0.0165,
+      "outputCostPerMillionUSD": 0.46,
+      "cacheReadCostPerMillionUSD": 0.009,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Flash family. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=393216"
     },
@@ -2862,8 +2986,8 @@
       "providerID": "deepseek",
       "family": "deepseek-v4",
       "inputCostPerMillionUSD": 0.034,
-      "outputCostPerMillionUSD": 0.6,
-      "cacheReadCostPerMillionUSD": 0.0165,
+      "outputCostPerMillionUSD": 0.46,
+      "cacheReadCostPerMillionUSD": 0.009,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "deepseek",
@@ -5093,9 +5217,9 @@
       ],
       "providerID": "gemini",
       "family": "gemma-4",
-      "inputCostPerMillionUSD": 0.075,
-      "outputCostPerMillionUSD": 0.225,
-      "cacheReadCostPerMillionUSD": 0.0375,
+      "inputCostPerMillionUSD": 0.06375,
+      "outputCostPerMillionUSD": 0.19125,
+      "cacheReadCostPerMillionUSD": 0.031875,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at... · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=32768",
       "brandAssetName": "gemini",
@@ -5632,9 +5756,9 @@
       ],
       "providerID": "~z-ai",
       "family": "glm-flash",
-      "inputCostPerMillionUSD": 0.042,
-      "outputCostPerMillionUSD": 0.184,
-      "cacheReadCostPerMillionUSD": 0.041,
+      "inputCostPerMillionUSD": 0.11,
+      "outputCostPerMillionUSD": 0.6,
+      "cacheReadCostPerMillionUSD": 0.02,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the GLM Flash family. · context=1048576 · LiteLLM supports_vision, supports_function_calling, max_input=1048576, max_output=1048576"
     },
@@ -9315,6 +9439,56 @@
       "organizationName": "Codex"
     },
     {
+      "id": "openai/gpt-6.2-cyber",
+      "displayName": "GPT-6.2 Cyber",
+      "aliases": [
+        "openai/gpt-6.2-cyber",
+        "openai/gpt-6-2-cyber",
+        "openai/gpt-6.2-cyber-20261221",
+        "openai/gpt-6-2-cyber-20261221",
+        "gpt-6.2-cyber",
+        "gpt-6-2-cyber"
+      ],
+      "providerID": "codex",
+      "family": "gpt-6",
+      "inputCostPerMillionUSD": 40.0,
+      "outputCostPerMillionUSD": 200.0,
+      "cacheReadCostPerMillionUSD": 2.0,
+      "cacheWriteCostPerMillionUSD": 50.0,
+      "notes": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited... · context=1050000 · LiteLLM supports_prompt_caching, supports_reasoning, max_input=922000, max_output=128000",
+      "brandAssetName": "codex",
+      "organizationName": "Codex",
+      "pricing": {
+        "schemaVersion": 1,
+        "unit": "usd_per_1m_tokens",
+        "base": {
+          "input": 40.0,
+          "output": 200.0,
+          "cacheRead": 2.0,
+          "cacheWrite": {
+            "default": 50.0,
+            "12h": 100.0
+          }
+        },
+        "contextTiers": [
+          {
+            "thresholdTokens": 272000,
+            "basis": "total_input",
+            "mode": "whole_request",
+            "rates": {
+              "input": 80.0,
+              "output": 300.0,
+              "cacheRead": 4.0,
+              "cacheWrite": {
+                "default": 100.0,
+                "12h": 200.0
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "openai/gpt-6.2-sol",
       "displayName": "GPT-6.2 Sol",
       "aliases": [
@@ -9773,9 +9947,9 @@
       ],
       "providerID": "codex",
       "family": "gpt-oss",
-      "inputCostPerMillionUSD": 0.037,
-      "outputCostPerMillionUSD": 0.17,
-      "cacheReadCostPerMillionUSD": 0.0185,
+      "inputCostPerMillionUSD": 0.09,
+      "outputCostPerMillionUSD": 0.36,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward  · context=131072 · LiteLLM supports_reasoning, supports_function_calling, max_input=131072, max_output=32768",
       "brandAssetName": "codex",
@@ -15832,6 +16006,25 @@
       "organizationName": "StepFun"
     },
     {
+      "id": "subquadratic/subq-savant-1.5",
+      "displayName": "SubQ Savant 1.5",
+      "aliases": [
+        "subquadratic/subq-savant-1.5",
+        "subquadratic/subq-savant-1-5",
+        "subquadratic/subq-savant-1.5-20261221",
+        "subquadratic/subq-savant-1-5-20261221",
+        "subq-savant-1.5",
+        "subq-savant-1-5"
+      ],
+      "providerID": "subquadratic",
+      "family": "subq-savant",
+      "inputCostPerMillionUSD": 0.05,
+      "outputCostPerMillionUSD": 0.25,
+      "cacheReadCostPerMillionUSD": 0.005,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to... · context=4194304"
+    },
+    {
       "id": "scaledown/summarize",
       "displayName": "Summarize",
       "aliases": [
@@ -15959,8 +16152,8 @@
       ],
       "providerID": "cognitivecomputations",
       "family": "dolphin-mistral",
-      "inputCostPerMillionUSD": 0.2,
-      "outputCostPerMillionUSD": 0.9,
+      "inputCostPerMillionUSD": 0.1,
+      "outputCostPerMillionUSD": 0.45,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tu · context=128000"

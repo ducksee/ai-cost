@@ -2184,6 +2184,13 @@
     "output": 0.1
   },
   {
+    "model": "accounts/fireworks/models/ultramarine-1-flash",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0.075,
+    "output": 0.25
+  },
+  {
     "model": "accounts/fireworks/models/ultramarine-1-flash-us",
     "type": "tokens",
     "channel_type": 1,
@@ -5565,6 +5572,13 @@
     "output": 10.0
   },
   {
+    "model": "claude-opus-5-6",
+    "type": "tokens",
+    "channel_type": 14,
+    "input": 2.0,
+    "output": 10.0
+  },
+  {
     "model": "claude-sonnet-4",
     "type": "tokens",
     "channel_type": 14,
@@ -5615,6 +5629,13 @@
   },
   {
     "model": "claude-sonnet-5-5",
+    "type": "tokens",
+    "channel_type": 14,
+    "input": 1.0,
+    "output": 5.0
+  },
+  {
+    "model": "claude-sonnet-5-6",
     "type": "tokens",
     "channel_type": 14,
     "input": 1.0,
@@ -8190,6 +8211,13 @@
     "output": 5.0
   },
   {
+    "model": "anthropic/claude-opus-5.6",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 2.0,
+    "output": 10.0
+  },
+  {
     "model": "anthropic/claude-opus-5:batch",
     "type": "tokens",
     "channel_type": 20,
@@ -8251,6 +8279,13 @@
     "channel_type": 20,
     "input": 0.5,
     "output": 2.5
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.6",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 1.0,
+    "output": 5.0
   },
   {
     "model": "anthropic/claude-sonnet-5:batch",
@@ -9026,8 +9061,8 @@
     "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.1,
-    "output": 0.45
+    "input": 0.05,
+    "output": 0.225
   },
   {
     "model": "cohere/command-a",
@@ -9230,7 +9265,7 @@
     "type": "tokens",
     "channel_type": 20,
     "input": 0.017,
-    "output": 0.3
+    "output": 0.23
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -9887,8 +9922,8 @@
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0375,
-    "output": 0.1125
+    "input": 0.031875,
+    "output": 0.095625
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",
@@ -12075,6 +12110,13 @@
     "output": 10.0
   },
   {
+    "model": "openai/gpt-6.2-cyber",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 20.0,
+    "output": 100.0
+  },
+  {
     "model": "openai/gpt-6.2-sol",
     "type": "tokens",
     "channel_type": 20,
@@ -12141,8 +12183,8 @@
     "model": "openai/gpt-oss-120b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0185,
-    "output": 0.085
+    "input": 0.045,
+    "output": 0.18
   },
   {
     "model": "openai/gpt-oss-120b:batch",
@@ -12978,6 +13020,13 @@
     "output": 1.35
   },
   {
+    "model": "subquadratic/subq-savant-1.5",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.025,
+    "output": 0.125
+  },
+  {
     "model": "tencent/hunyuan-a13b-instruct",
     "type": "tokens",
     "channel_type": 20,
@@ -13773,7 +13822,7 @@
     "type": "tokens",
     "channel_type": 20,
     "input": 0.017,
-    "output": 0.3
+    "output": 0.23
   },
   {
     "model": "~deepseek/deepseek-flash-latest:tee",
@@ -13926,8 +13975,8 @@
     "model": "~z-ai/glm-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.021,
-    "output": 0.092
+    "input": 0.055,
+    "output": 0.3
   },
   {
     "model": "~z-ai/glm-flash-latest:tee",
