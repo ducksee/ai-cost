@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-22T23:08:03.456379+00:00",
+  "generatedAt": "2026-12-23T06:01:16.518603+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -151,8 +151,8 @@
       ],
       "providerID": "amazon",
       "family": "ergo-1",
-      "inputCostPerMillionUSD": 0.485,
-      "outputCostPerMillionUSD": 1.466,
+      "inputCostPerMillionUSD": 0.448,
+      "outputCostPerMillionUSD": 1.357,
       "cacheReadCostPerMillionUSD": 0.015,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights... · context=1048576",
@@ -2685,9 +2685,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-flash",
-      "inputCostPerMillionUSD": 0.15,
-      "outputCostPerMillionUSD": 0.6,
-      "cacheReadCostPerMillionUSD": 0.003,
+      "inputCostPerMillionUSD": 0.019,
+      "outputCostPerMillionUSD": 0.13,
+      "cacheReadCostPerMillionUSD": 0.0006,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Flash family. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=393216"
     },
@@ -3097,9 +3097,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.15,
-      "outputCostPerMillionUSD": 0.6,
-      "cacheReadCostPerMillionUSD": 0.003,
+      "inputCostPerMillionUSD": 0.019,
+      "outputCostPerMillionUSD": 0.13,
+      "cacheReadCostPerMillionUSD": 0.0006,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "deepseek",
@@ -3115,9 +3115,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.045,
-      "outputCostPerMillionUSD": 0.174,
-      "cacheReadCostPerMillionUSD": 0.002,
+      "inputCostPerMillionUSD": 0.034,
+      "outputCostPerMillionUSD": 0.131,
+      "cacheReadCostPerMillionUSD": 0.001,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576",
       "brandAssetName": "deepseek",
@@ -5314,8 +5314,8 @@
       "providerID": "gemini",
       "family": "gemma-3",
       "inputCostPerMillionUSD": 0.08,
-      "outputCostPerMillionUSD": 0.45,
-      "cacheReadCostPerMillionUSD": 0.04,
+      "outputCostPerMillionUSD": 0.16,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilitie · context=131072 · LiteLLM supports_vision, supports_function_calling, max_input=131072, max_output=8192",
       "brandAssetName": "gemini",
@@ -5325,8 +5325,7 @@
         "unit": "usd_per_1m_tokens",
         "base": {
           "input": 0.08,
-          "output": 0.45,
-          "cacheRead": 0.04
+          "output": 0.16
         },
         "contextTiers": [
           {
@@ -5911,9 +5910,9 @@
       ],
       "providerID": "~z-ai",
       "family": "glm-flash",
-      "inputCostPerMillionUSD": 0.11,
-      "outputCostPerMillionUSD": 0.6,
-      "cacheReadCostPerMillionUSD": 0.02,
+      "inputCostPerMillionUSD": 0.075,
+      "outputCostPerMillionUSD": 0.25,
+      "cacheReadCostPerMillionUSD": 0.015,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the GLM Flash family. · context=1048576 · LiteLLM supports_vision, supports_function_calling, max_input=1048576, max_output=1048576"
     },
@@ -11350,9 +11349,9 @@
       ],
       "providerID": "thinkingmachines",
       "family": "inkling-2",
-      "inputCostPerMillionUSD": 0.02475,
-      "outputCostPerMillionUSD": 0.099,
-      "cacheReadCostPerMillionUSD": 0.01176,
+      "inputCostPerMillionUSD": 0.06,
+      "outputCostPerMillionUSD": 0.24,
+      "cacheReadCostPerMillionUSD": 0.012,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576"
     },
@@ -11904,9 +11903,9 @@
       ],
       "providerID": "~moonshotai",
       "family": "kimi-pro",
-      "inputCostPerMillionUSD": 0.2298,
-      "outputCostPerMillionUSD": 8.991,
-      "cacheReadCostPerMillionUSD": 0.17205,
+      "inputCostPerMillionUSD": 1.41,
+      "outputCostPerMillionUSD": 7.087,
+      "cacheReadCostPerMillionUSD": 0.141,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the Kimi Pro family. · context=1048576"
     },
@@ -13414,7 +13413,7 @@
       "inputCostPerMillionUSD": 0.1,
       "outputCostPerMillionUSD": 0.5,
       "cacheReadCostPerMillionUSD": 0.004,
-      "cacheWriteCostPerMillionUSD": null,
+      "cacheWriteCostPerMillionUSD": 0.125,
       "notes": "Muse Ember is the smallest and most efficient model from Meta that’s designed for complex reasoning execution and the work agents repeat all day: tool calls, coding agent subtasks, routing,... · context=1048576",
       "brandAssetName": "meta",
       "organizationName": "Meta"
@@ -14098,6 +14097,24 @@
           }
         ]
       }
+    },
+    {
+      "id": "google/gemini-nano-banana-3:batch",
+      "displayName": "Nano Banana 3 (batch)",
+      "aliases": [
+        "google/gemini-nano-banana-3:batch",
+        "nano-banana-3-(batch)",
+        "gemini-nano-banana-3:batch"
+      ],
+      "providerID": "gemini",
+      "family": "gemini-nano",
+      "inputCostPerMillionUSD": 0.75,
+      "outputCostPerMillionUSD": 3.75,
+      "cacheReadCostPerMillionUSD": 0.075,
+      "cacheWriteCostPerMillionUSD": 0.0,
+      "notes": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text.... · context=131072",
+      "brandAssetName": "gemini",
+      "organizationName": "Gemini CLI"
     },
     {
       "id": "google/gemini-3-pro-image-preview",
@@ -15394,7 +15411,7 @@
       "family": "qwen3-next",
       "inputCostPerMillionUSD": 0.15,
       "outputCostPerMillionUSD": 1.2,
-      "cacheReadCostPerMillionUSD": 0.07,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledg · context=262144 · LiteLLM supports_function_calling, max_input=262144, max_output=65536",
       "brandAssetName": "qwen",
@@ -15629,9 +15646,9 @@
       ],
       "providerID": "qwen",
       "family": "qwen3-5",
-      "inputCostPerMillionUSD": 0.065,
-      "outputCostPerMillionUSD": 0.75,
-      "cacheReadCostPerMillionUSD": 0.0325,
+      "inputCostPerMillionUSD": 0.15,
+      "outputCostPerMillionUSD": 1.0,
+      "cacheReadCostPerMillionUSD": 0.05,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. I · context=262144 · LiteLLM max_input=262144",
       "brandAssetName": "qwen",
@@ -16776,22 +16793,6 @@
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool... · context=1000000"
-    },
-    {
-      "id": "scaledown/toolcall-fast",
-      "displayName": "Toolcall Fast",
-      "aliases": [
-        "scaledown/toolcall-fast",
-        "scaledown/toolcall-fast-20261215",
-        "toolcall-fast"
-      ],
-      "providerID": "scaledown",
-      "family": "toolcall-fast",
-      "inputCostPerMillionUSD": 0.04,
-      "outputCostPerMillionUSD": 0.0,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you... · context=100000"
     },
     {
       "id": "bytedance/ui-tars-1.5-7b",
