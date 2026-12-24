@@ -7983,8 +7983,8 @@
     "model": "amazon/ergo-1.0:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.2425,
-    "output": 0.733
+    "input": 0.25,
+    "output": 0.665
   },
   {
     "model": "amazon/ergo-1.0:tee",
@@ -9250,8 +9250,8 @@
     "model": "deepseek/deepseek-v4-pro-0813",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.33,
-    "output": 0.99
+    "input": 0.66,
+    "output": 1.98
   },
   {
     "model": "deepseek/deepseek-v4.1-flash",
@@ -9292,8 +9292,8 @@
     "model": "deepseek/deepseek-v4.1-flash-1214:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.012,
-    "output": 0.044
+    "input": 0.0175,
+    "output": 0.0665
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -9950,8 +9950,8 @@
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.031875,
-    "output": 0.095625
+    "input": 0.0375,
+    "output": 0.1125
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",
@@ -12652,7 +12652,7 @@
     "model": "qwen/qwen3.5-35b-a3b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.075,
+    "input": 0.07,
     "output": 0.5
   },
   {
@@ -13114,8 +13114,8 @@
     "model": "tencent/hy4-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.035,
-    "output": 0.1405
+    "input": 0.0175,
+    "output": 0.07025
   },
   {
     "model": "tencent/hy4-preview",
@@ -13123,6 +13123,13 @@
     "channel_type": 20,
     "input": 0.4225,
     "output": 1.2675
+  },
+  {
+    "model": "tencent/hy4.1-flash",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.0175,
+    "output": 0.07025
   },
   {
     "model": "thedrummer/cydonia-24b-v4.1",
@@ -13870,8 +13877,8 @@
     "model": "~deepseek/deepseek-pro-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.33,
-    "output": 0.99
+    "input": 0.66,
+    "output": 1.98
   },
   {
     "model": "~deepseek/deepseek-v4-flash-latest",
@@ -14941,8 +14948,8 @@
     "model": "DeepSeek-V4-Pro-0813",
     "type": "tokens",
     "channel_type": 28,
-    "input": 0.33,
-    "output": 0.99
+    "input": 0.66,
+    "output": 1.98
   },
   {
     "model": "deepseek-chat",
