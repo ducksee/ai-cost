@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-24T06:06:19.383554+00:00",
+  "generatedAt": "2026-12-24T13:54:28.650082+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -151,8 +151,8 @@
       ],
       "providerID": "amazon",
       "family": "ergo-1",
-      "inputCostPerMillionUSD": 0.5,
-      "outputCostPerMillionUSD": 1.33,
+      "inputCostPerMillionUSD": 0.485,
+      "outputCostPerMillionUSD": 1.466,
       "cacheReadCostPerMillionUSD": 0.015,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights... · context=1048576",
@@ -2717,9 +2717,9 @@
       ],
       "providerID": "~deepseek",
       "family": "deepseek-pro",
-      "inputCostPerMillionUSD": 1.32,
-      "outputCostPerMillionUSD": 3.96,
-      "cacheReadCostPerMillionUSD": 0.044,
+      "inputCostPerMillionUSD": 0.66,
+      "outputCostPerMillionUSD": 1.98,
+      "cacheReadCostPerMillionUSD": 0.022,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the DeepSeek Pro family. · context=1048576"
     },
@@ -2986,9 +2986,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 1.32,
-      "outputCostPerMillionUSD": 3.96,
-      "cacheReadCostPerMillionUSD": 0.044,
+      "inputCostPerMillionUSD": 0.66,
+      "outputCostPerMillionUSD": 1.98,
+      "cacheReadCostPerMillionUSD": 0.022,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro. · context=1048576 · LiteLLM supports_reasoning, supports_function_calling, max_input=1048576, max_output=131072",
       "brandAssetName": "deepseek",
@@ -3115,8 +3115,8 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.035,
-      "outputCostPerMillionUSD": 0.133,
+      "inputCostPerMillionUSD": 0.028,
+      "outputCostPerMillionUSD": 0.108,
       "cacheReadCostPerMillionUSD": 0.001,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · context=1048576",
@@ -3168,7 +3168,9 @@
         "baidu/ernie-5.5-flash-preview-20261110",
         "baidu/ernie-5-5-flash-preview-20261110",
         "ernie-5.5-flash-preview",
-        "ernie-5-5-flash-preview"
+        "ernie-5-5-flash-preview",
+        "cysuo/ernie-5.5-flash-preview",
+        "cysuo/ernie-5-5-flash-preview"
       ],
       "providerID": "baidu",
       "family": "ernie-5",
@@ -3176,7 +3178,7 @@
       "outputCostPerMillionUSD": 1.13,
       "cacheReadCostPerMillionUSD": 0.028,
       "cacheWriteCostPerMillionUSD": null,
-      "notes": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total... · context=1024000",
+      "notes": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total... · context=1024000 · LiteLLM supports_prompt_caching, supports_reasoning, supports_function_calling, max_input=1000000, max_output=1000000",
       "brandAssetName": "baidu",
       "organizationName": "Baidu"
     },
@@ -11423,23 +11425,6 @@
       "notes": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second... · context=524288"
     },
     {
-      "id": "thinkingmachines/inkling-small",
-      "displayName": "Inkling Small",
-      "aliases": [
-        "thinkingmachines/inkling-small",
-        "thinkingmachines/inkling-small-20260730",
-        "inkling-small",
-        "baseten/thinkingmachines/inkling-small"
-      ],
-      "providerID": "thinkingmachines",
-      "family": "inkling-small",
-      "inputCostPerMillionUSD": 0.45,
-      "outputCostPerMillionUSD": 1.2,
-      "cacheReadCostPerMillionUSD": 0.1,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of... · context=524288 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=32768"
-    },
-    {
       "id": "thinkingmachines/inkling-small:batch",
       "displayName": "Inkling Small (batch)",
       "aliases": [
@@ -12122,9 +12107,9 @@
       ],
       "providerID": "meta",
       "family": "llama-3",
-      "inputCostPerMillionUSD": 0.05,
-      "outputCostPerMillionUSD": 0.08,
-      "cacheReadCostPerMillionUSD": 0.025,
+      "inputCostPerMillionUSD": 0.02,
+      "outputCostPerMillionUSD": 0.04,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to... · context=131072 · LiteLLM max_input=131072, max_output=131072",
       "brandAssetName": "meta",
