@@ -8004,8 +8004,8 @@
     "model": "amazon/ergo-1.0:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.25,
-    "output": 0.683
+    "input": 0.2425,
+    "output": 0.733
   },
   {
     "model": "amazon/ergo-1.0:tee",
@@ -9971,8 +9971,8 @@
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.031875,
-    "output": 0.095625
+    "input": 0.0375,
+    "output": 0.1125
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",
