@@ -840,6 +840,13 @@
     "output": 0.1405
   },
   {
+    "model": "accounts/fireworks/models/hy4p1-flash",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0.035,
+    "output": 0.1405
+  },
+  {
     "model": "accounts/fireworks/models/inkling",
     "type": "tokens",
     "channel_type": 1,
@@ -9278,15 +9285,15 @@
     "model": "deepseek/deepseek-v4.1-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.065,
-    "output": 0.295
+    "input": 0.025,
+    "output": 0.12
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.049,
-    "output": 0.147
+    "input": 0.02,
+    "output": 0.15
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -9306,15 +9313,15 @@
     "model": "deepseek/deepseek-v4.1-flash-1214",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0065,
-    "output": 0.105
+    "input": 0.01,
+    "output": 0.05
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0135,
-    "output": 0.0795
+    "input": 0.015,
+    "output": 0.088
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -9971,8 +9978,8 @@
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0375,
-    "output": 0.1125
+    "input": 0.028125,
+    "output": 0.084375
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",
@@ -9992,8 +9999,8 @@
     "model": "google/gemma-4-31b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0345,
-    "output": 0.0575
+    "input": 0.0445,
+    "output": 0.074
   },
   {
     "model": "google/gemma-4-31b-it:free",
@@ -11100,6 +11107,13 @@
     "channel_type": 20,
     "input": 2.0,
     "output": 10.0
+  },
+  {
+    "model": "moonshotai/kimi-k3.2-flash",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.15,
+    "output": 0.6
   },
   {
     "model": "moonshotai/kimi-k3:batch",
@@ -13884,8 +13898,8 @@
     "model": "~deepseek/deepseek-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0065,
-    "output": 0.105
+    "input": 0.01,
+    "output": 0.05
   },
   {
     "model": "~deepseek/deepseek-flash-latest:tee",
