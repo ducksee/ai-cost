@@ -8011,8 +8011,8 @@
     "model": "amazon/ergo-1.0:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.2425,
-    "output": 0.733
+    "input": 0.25,
+    "output": 0.643
   },
   {
     "model": "amazon/ergo-1.0:tee",
@@ -9292,8 +9292,8 @@
     "model": "deepseek/deepseek-v4.1-flash-1017",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0225,
-    "output": 0.125
+    "input": 0.02,
+    "output": 0.15
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -9306,8 +9306,8 @@
     "model": "deepseek/deepseek-v4.1-flash-1017:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.105,
-    "output": 0.55
+    "input": 0.15,
+    "output": 0.6
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214",
@@ -10955,6 +10955,13 @@
     "output": 0.015
   },
   {
+    "model": "mistralai/mistral-nemo:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.015,
+    "output": 0.015
+  },
+  {
     "model": "mistralai/mistral-saba",
     "type": "tokens",
     "channel_type": 20,
@@ -11105,8 +11112,8 @@
     "model": "moonshotai/kimi-k3.1-pro:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 2.0,
-    "output": 10.0
+    "input": 1.0,
+    "output": 5.0
   },
   {
     "model": "moonshotai/kimi-k3.2-flash",
@@ -12586,6 +12593,13 @@
     "output": 0.15
   },
   {
+    "model": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.05,
+    "output": 0.16
+  },
+  {
     "model": "qwen/qwen3-32b",
     "type": "tokens",
     "channel_type": 20,
@@ -12621,6 +12635,13 @@
     "output": 0.4
   },
   {
+    "model": "qwen/qwen3-coder-next:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.055,
+    "output": 0.4
+  },
+  {
     "model": "qwen/qwen3-next-80b-a3b-instruct",
     "type": "tokens",
     "channel_type": 20,
@@ -12647,6 +12668,13 @@
     "channel_type": 20,
     "input": 0.075,
     "output": 0.3
+  },
+  {
+    "model": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.085,
+    "output": 0.325
   },
   {
     "model": "qwen/qwen3-vl-30b-a3b-thinking",
@@ -13996,8 +14024,8 @@
     "model": "~moonshotai/kimi-pro-latest:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 2.0,
-    "output": 10.0
+    "input": 1.0,
+    "output": 5.0
   },
   {
     "model": "~openai/gpt-astra-latest",

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-26T13:05:22.412594+00:00",
+  "generatedAt": "2026-12-26T21:50:52.130981+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -151,8 +151,8 @@
       ],
       "providerID": "amazon",
       "family": "ergo-1",
-      "inputCostPerMillionUSD": 0.485,
-      "outputCostPerMillionUSD": 1.466,
+      "inputCostPerMillionUSD": 0.5,
+      "outputCostPerMillionUSD": 1.286,
       "cacheReadCostPerMillionUSD": 0.015,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights... · context=1048576",
@@ -3042,9 +3042,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.045,
-      "outputCostPerMillionUSD": 0.25,
-      "cacheReadCostPerMillionUSD": 0.0025,
+      "inputCostPerMillionUSD": 0.04,
+      "outputCostPerMillionUSD": 0.3,
+      "cacheReadCostPerMillionUSD": 0.0111,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1000000, max_output=393216",
       "brandAssetName": "deepseek",
@@ -3078,9 +3078,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.21,
-      "outputCostPerMillionUSD": 1.1,
-      "cacheReadCostPerMillionUSD": 0.0021,
+      "inputCostPerMillionUSD": 0.3,
+      "outputCostPerMillionUSD": 1.2,
+      "cacheReadCostPerMillionUSD": 0.006,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model... · context=1048576",
       "brandAssetName": "deepseek",
@@ -11766,24 +11766,6 @@
       "organizationName": "Kimi / MoonshotAI"
     },
     {
-      "id": "moonshotai/kimi-k3:tee",
-      "displayName": "Kimi K3 (TEE)",
-      "aliases": [
-        "moonshotai/kimi-k3:tee",
-        "kimi-k3-(tee)",
-        "kimi-k3:tee"
-      ],
-      "providerID": "kimi",
-      "family": "kimi-k3",
-      "inputCostPerMillionUSD": 2.3,
-      "outputCostPerMillionUSD": 12.0,
-      "cacheReadCostPerMillionUSD": 0.17411,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at... · context=1048576",
-      "brandAssetName": "kimi",
-      "organizationName": "Kimi / MoonshotAI"
-    },
-    {
       "id": "moonshotai/kimi-k3.1-pro",
       "displayName": "Kimi K3.1 Pro",
       "aliases": [
@@ -11845,9 +11827,9 @@
       ],
       "providerID": "kimi",
       "family": "kimi-k3",
-      "inputCostPerMillionUSD": 4.0,
-      "outputCostPerMillionUSD": 20.0,
-      "cacheReadCostPerMillionUSD": 0.4,
+      "inputCostPerMillionUSD": 2.0,
+      "outputCostPerMillionUSD": 10.0,
+      "cacheReadCostPerMillionUSD": 0.2,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D... · context=1048576",
       "brandAssetName": "kimi",
@@ -11921,22 +11903,6 @@
       "notes": "This model always redirects to the latest model in the Kimi family. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=131072"
     },
     {
-      "id": "~moonshotai/kimi-latest:tee",
-      "displayName": "Kimi Latest (TEE)",
-      "aliases": [
-        "~moonshotai/kimi-latest:tee",
-        "kimi-latest-(tee)",
-        "kimi-latest:tee"
-      ],
-      "providerID": "~moonshotai",
-      "family": "kimi-latest",
-      "inputCostPerMillionUSD": 2.3,
-      "outputCostPerMillionUSD": 12.0,
-      "cacheReadCostPerMillionUSD": 0.17411,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "This model always redirects to the latest model in the Kimi family. · context=1048576"
-    },
-    {
       "id": "~moonshotai/kimi-pro-latest",
       "displayName": "Kimi Pro Latest",
       "aliases": [
@@ -11961,9 +11927,9 @@
       ],
       "providerID": "~moonshotai",
       "family": "kimi-pro",
-      "inputCostPerMillionUSD": 4.0,
-      "outputCostPerMillionUSD": 20.0,
-      "cacheReadCostPerMillionUSD": 0.4,
+      "inputCostPerMillionUSD": 2.0,
+      "outputCostPerMillionUSD": 10.0,
+      "cacheReadCostPerMillionUSD": 0.2,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "This model always redirects to the latest model in the Kimi Pro family. · context=1048576"
     },
@@ -13185,6 +13151,24 @@
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,... · context=131072 · LiteLLM supports_function_calling, max_input=131072, max_output=4096",
+      "brandAssetName": "mistral",
+      "organizationName": "Mistral"
+    },
+    {
+      "id": "mistralai/mistral-nemo:tee",
+      "displayName": "Mistral Nemo (TEE)",
+      "aliases": [
+        "mistralai/mistral-nemo:tee",
+        "mistral-nemo-(tee)",
+        "mistral-nemo:tee"
+      ],
+      "providerID": "mistral",
+      "family": "mistral-nemo",
+      "inputCostPerMillionUSD": 0.03,
+      "outputCostPerMillionUSD": 0.03,
+      "cacheReadCostPerMillionUSD": 0.015,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,... · context=131072",
       "brandAssetName": "mistral",
       "organizationName": "Mistral"
     },
@@ -15291,6 +15275,24 @@
       "organizationName": "Qwen"
     },
     {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "displayName": "Qwen3 30B A3B Instruct 2507 (TEE)",
+      "aliases": [
+        "qwen/qwen3-30b-a3b-instruct-2507:tee",
+        "qwen3-30b-a3b-instruct-2507-(tee)",
+        "qwen3-30b-a3b-instruct-2507:tee"
+      ],
+      "providerID": "qwen",
+      "family": "qwen3-30b",
+      "inputCostPerMillionUSD": 0.1,
+      "outputCostPerMillionUSD": 0.32,
+      "cacheReadCostPerMillionUSD": 0.05,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction follo · context=262144",
+      "brandAssetName": "qwen",
+      "organizationName": "Qwen"
+    },
+    {
       "id": "qwen/qwen3-32b",
       "displayName": "Qwen3 32B",
       "aliases": [
@@ -15441,6 +15443,24 @@
       "organizationName": "Qwen"
     },
     {
+      "id": "qwen/qwen3-coder-next:tee",
+      "displayName": "Qwen3 Coder Next (TEE)",
+      "aliases": [
+        "qwen/qwen3-coder-next:tee",
+        "qwen3-coder-next-(tee)",
+        "qwen3-coder-next:tee"
+      ],
+      "providerID": "qwen",
+      "family": "qwen3-coder",
+      "inputCostPerMillionUSD": 0.11,
+      "outputCostPerMillionUSD": 0.8,
+      "cacheReadCostPerMillionUSD": 0.0495,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per... · context=262144",
+      "brandAssetName": "qwen",
+      "organizationName": "Qwen"
+    },
+    {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "displayName": "Qwen3 Next 80B A3B Instruct",
       "aliases": [
@@ -15492,6 +15512,24 @@
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It e · context=262144 · LiteLLM max_input=262144, max_output=262144",
+      "brandAssetName": "qwen",
+      "organizationName": "Qwen"
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "displayName": "Qwen3 VL 30B A3B Instruct (TEE)",
+      "aliases": [
+        "qwen/qwen3-vl-30b-a3b-instruct:tee",
+        "qwen3-vl-30b-a3b-instruct-(tee)",
+        "qwen3-vl-30b-a3b-instruct:tee"
+      ],
+      "providerID": "qwen",
+      "family": "qwen3-vl",
+      "inputCostPerMillionUSD": 0.17,
+      "outputCostPerMillionUSD": 0.65,
+      "cacheReadCostPerMillionUSD": 0.085,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It e · context=262144",
       "brandAssetName": "qwen",
       "organizationName": "Qwen"
     },
