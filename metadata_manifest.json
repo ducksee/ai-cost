@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T05:54:41.127653Z",
+  "updatedAt": "2026-12-26T13:05:23.148351Z",
   "files": {
     "provider": {
       "path": "provider_metadata_catalog.json",
@@ -9,7 +9,7 @@
     },
     "model": {
       "path": "model_metadata_catalog.json",
-      "sha256": "fc5c04f7274a908c310790f4cc5b0fe015d4a401ade56f28c0c67f6c1ef43edb",
+      "sha256": "cce3c432e3fbd020ddfdb34c04b20e62648aca6136c806f9e7df28ae4831b3ce",
       "modelCount": 573,
       "pricingSchemaVersion": 1,
       "modelsWithPricingIR": 180
@@ -17,12 +17,12 @@
     "oneApiPrices": {
       "path": "one_api_prices.json",
       "format": "MartialBE one-api prices.json; ratio = USD per 1M tokens / 2",
-      "sha256": "ff9edadd2fdab24a5236cd7719a2b8f0285773e34960ccbc1428316d71b81d30",
+      "sha256": "d4d9bcf113a2c3818d0183e7bb4b2e04fd3228744f50ca5863f0ff9fe7b2cbde",
       "priceCount": 2465
     },
     "pricingConformanceTests": {
       "path": "pricing_conformance_tests.json",
-      "sha256": "46656e2ebcce3c399fa132cee8723228df35a217c504d65c76390253787602d9",
+      "sha256": "c583a0a3e8ee0c2f3edb42239a2461494bf0d495ffae8528ce77609b4840ee86",
       "testCount": 27
     }
   }

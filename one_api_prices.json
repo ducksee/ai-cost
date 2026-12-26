@@ -9285,8 +9285,8 @@
     "model": "deepseek/deepseek-v4.1-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.065,
-    "output": 0.295
+    "input": 0.025,
+    "output": 0.12
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017",
@@ -12582,7 +12582,7 @@
     "model": "qwen/qwen3-30b-a3b-instruct-2507",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.05,
+    "input": 0.045,
     "output": 0.15
   },
   {
