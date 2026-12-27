@@ -8011,8 +8011,8 @@
     "model": "amazon/ergo-1.0:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.2425,
-    "output": 0.733
+    "input": 0.25,
+    "output": 0.6685
   },
   {
     "model": "amazon/ergo-1.0:tee",
@@ -9299,8 +9299,8 @@
     "model": "deepseek/deepseek-v4.1-flash-1017",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.02,
-    "output": 0.15
+    "input": 0.049,
+    "output": 0.147
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -9327,8 +9327,8 @@
     "model": "deepseek/deepseek-v4.1-flash-1214:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.01,
-    "output": 0.0575
+    "input": 0.0115,
+    "output": 0.0675
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:tee",
