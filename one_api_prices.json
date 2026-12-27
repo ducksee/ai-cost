@@ -9327,8 +9327,8 @@
     "model": "deepseek/deepseek-v4.1-flash-1214:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0115,
-    "output": 0.0675
+    "input": 0.01,
+    "output": 0.0575
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -10006,8 +10006,8 @@
     "model": "google/gemma-4-31b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.1,
-    "output": 0.2
+    "input": 0.0345,
+    "output": 0.058
   },
   {
     "model": "google/gemma-4-31b-it:free",
