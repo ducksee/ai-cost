@@ -8011,15 +8011,15 @@
     "model": "amazon/ergo-1.0:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.25,
-    "output": 0.643
+    "input": 0.2425,
+    "output": 0.733
   },
   {
     "model": "amazon/ergo-1.0:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.425,
-    "output": 1.325
+    "input": 0.8,
+    "output": 2.525
   },
   {
     "model": "amazon/nova-2-lite-v1",
@@ -9240,6 +9240,13 @@
     "output": 0.205
   },
   {
+    "model": "deepseek/deepseek-v3.2:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.71,
+    "output": 2.35
+  },
+  {
     "model": "deepseek/deepseek-v4-flash",
     "type": "tokens",
     "channel_type": 20,
@@ -9320,8 +9327,8 @@
     "model": "deepseek/deepseek-v4.1-flash-1214:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.013,
-    "output": 0.0755
+    "input": 0.0115,
+    "output": 0.0675
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -9965,7 +9972,7 @@
     "type": "tokens",
     "channel_type": 20,
     "input": 0.04,
-    "output": 0.08
+    "output": 0.225
   },
   {
     "model": "google/gemma-3-4b-it",
@@ -9999,8 +10006,8 @@
     "model": "google/gemma-4-31b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0345,
-    "output": 0.058
+    "input": 0.1,
+    "output": 0.2
   },
   {
     "model": "google/gemma-4-31b-it:free",
@@ -10013,8 +10020,8 @@
     "model": "google/gemma-4-31b-it:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.048,
-    "output": 0.148
+    "input": 0.0475,
+    "output": 0.145
   },
   {
     "model": "google/lyria-3-clip-preview",
@@ -10508,6 +10515,13 @@
   },
   {
     "model": "meta/muse-glimmer-1.5",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.145,
+    "output": 0.6
+  },
+  {
+    "model": "meta/muse-glimmer-1.5:tee",
     "type": "tokens",
     "channel_type": 20,
     "input": 0.15,
@@ -11112,8 +11126,8 @@
     "model": "moonshotai/kimi-k3.1-pro:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 1.0,
-    "output": 5.0
+    "input": 1.35,
+    "output": 6.75
   },
   {
     "model": "moonshotai/kimi-k3.2-flash",
@@ -12264,6 +12278,13 @@
     "output": 0.068
   },
   {
+    "model": "openai/gpt-oss-120b:tee",
+    "type": "tokens",
+    "channel_type": 20,
+    "input": 0.06,
+    "output": 0.25
+  },
+  {
     "model": "openai/gpt-oss-20b",
     "type": "tokens",
     "channel_type": 20,
@@ -12834,8 +12855,8 @@
     "model": "qwen/qwen3.8-27b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.03,
-    "output": 0.98
+    "input": 0.02,
+    "output": 1.15
   },
   {
     "model": "qwen/qwen3.8-27b:batch",
@@ -13198,8 +13219,8 @@
     "model": "tencent/hy4.1-flash:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.075,
-    "output": 0.3
+    "input": 0.3,
+    "output": 1.2
   },
   {
     "model": "thedrummer/cydonia-24b-v4.1",
@@ -13786,8 +13807,8 @@
     "model": "z-ai/glm-5.1:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.625,
-    "output": 2.0
+    "input": 0.975,
+    "output": 3.1
   },
   {
     "model": "z-ai/glm-5.2",
@@ -14024,8 +14045,8 @@
     "model": "~moonshotai/kimi-pro-latest:tee",
     "type": "tokens",
     "channel_type": 20,
-    "input": 1.0,
-    "output": 5.0
+    "input": 1.35,
+    "output": 6.75
   },
   {
     "model": "~openai/gpt-astra-latest",
