@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-28T06:37:09.159842+00:00",
+  "generatedAt": "2026-12-28T22:29:04.198847+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -1286,29 +1286,6 @@
           }
         }
       }
-    },
-    {
-      "id": "anthropic/claude-opus-4.1:batch",
-      "displayName": "Claude Opus 4.1 (batch)",
-      "aliases": [
-        "anthropic/claude-opus-4.1:batch",
-        "claude-opus-4.1-(batch)",
-        "claude-opus-4-1-(batch)",
-        "claude-4.1-opus-(batch)",
-        "claude-4-1-opus-(batch)",
-        "claude-opus-4.1:batch",
-        "claude-4.1-opus:batch",
-        "claude-4-1-opus:batch"
-      ],
-      "providerID": "claude",
-      "family": "claude-opus",
-      "inputCostPerMillionUSD": 7.5,
-      "outputCostPerMillionUSD": 37.5,
-      "cacheReadCostPerMillionUSD": 0.75,
-      "cacheWriteCostPerMillionUSD": 9.375,
-      "notes": "Claude Opus 4.1 is an updated version of Anthropic’s flagship model, offering improved performance in coding, reasoning, and agentic tasks. It achieves 74.5% on SWE-bench Verified and shows notable gains... · context=200000",
-      "brandAssetName": "claude",
-      "organizationName": "Claude"
     },
     {
       "id": "anthropic/claude-opus-4.5",
@@ -3060,9 +3037,9 @@
       ],
       "providerID": "deepseek",
       "family": "deepseek-v4",
-      "inputCostPerMillionUSD": 0.098,
-      "outputCostPerMillionUSD": 0.294,
-      "cacheReadCostPerMillionUSD": 0.0029,
+      "inputCostPerMillionUSD": 0.04,
+      "outputCostPerMillionUSD": 0.3,
+      "cacheReadCostPerMillionUSD": 0.0111,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1000000, max_output=393216",
       "brandAssetName": "deepseek",
@@ -3715,55 +3692,6 @@
       "organizationName": "Gemini CLI"
     },
     {
-      "id": "google/gemini-2.5-pro-preview",
-      "displayName": "Gemini 2.5 Pro Preview 06-05",
-      "aliases": [
-        "google/gemini-2.5-pro-preview",
-        "google/gemini-2-5-pro-preview",
-        "google/gemini-2.5-pro-preview-06-05",
-        "google/gemini-2.5-pro-preview-06.05",
-        "google/gemini-2-5-pro-preview-06-05",
-        "gemini-2.5-pro-preview-06-05",
-        "gemini-2.5-pro-preview-06.05",
-        "gemini-2-5-pro-preview-06-05",
-        "gemini-2.5-pro-preview",
-        "gemini-2-5-pro-preview"
-      ],
-      "providerID": "gemini",
-      "family": "gemini-2",
-      "inputCostPerMillionUSD": 1.25,
-      "outputCostPerMillionUSD": 10.0,
-      "cacheReadCostPerMillionUSD": 0.125,
-      "cacheWriteCostPerMillionUSD": 0.375,
-      "notes": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced a · context=1048576",
-      "brandAssetName": "gemini",
-      "organizationName": "Google",
-      "pricing": {
-        "schemaVersion": 1,
-        "unit": "usd_per_1m_tokens",
-        "base": {
-          "input": 1.25,
-          "output": 10.0,
-          "cacheRead": 0.125,
-          "cacheWrite": {
-            "default": 0.375
-          }
-        },
-        "contextTiers": [
-          {
-            "thresholdTokens": 200000,
-            "basis": "total_input",
-            "mode": "whole_request",
-            "rates": {
-              "input": 2.5,
-              "output": 15.0,
-              "cacheRead": 0.25
-            }
-          }
-        ]
-      }
-    },
-    {
       "id": "gemini/gemini-2.5-pro-preview-03-25",
       "displayName": "Gemini 2.5 Pro Preview ≤200k",
       "aliases": [
@@ -4012,7 +3940,11 @@
         "gemini-3.1-flash-lite-preview",
         "gemini-3-1-flash-lite-preview",
         "gemini/gemini-3.1-flash-lite",
-        "gemini/gemini-3-1-flash-lite"
+        "gemini/gemini-3-1-flash-lite",
+        "gemini/gemini-3.1-flash-lite-preview",
+        "gemini/gemini-3-1-flash-lite-preview",
+        "google/gemini-3.1-flash-lite-preview",
+        "google/gemini-3-1-flash-lite-preview"
       ],
       "providerID": "gemini",
       "family": "gemini-3",
@@ -4082,69 +4014,6 @@
       "notes": "Gemini 3.1 Flash Lite is Google’s GA high-efficiency multimodal model optimized for low-latency, high-volume workloads. It supports text, image, video, audio, and PDF inputs, and is designed for lightweight agentic... · context=1048576",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
-    },
-    {
-      "id": "google/gemini-3.1-flash-lite-preview",
-      "displayName": "Gemini 3.1 Flash Lite Preview",
-      "aliases": [
-        "google/gemini-3.1-flash-lite-preview",
-        "google/gemini-3-1-flash-lite-preview",
-        "google/gemini-3.1-flash-lite-preview-20260303",
-        "google/gemini-3-1-flash-lite-preview-20260303",
-        "gemini-3.1-flash-lite-preview",
-        "gemini-3-1-flash-lite-preview",
-        "gemini-3.1-flash-lite",
-        "gemini-3-1-flash-lite",
-        "gemini/gemini-3.1-flash-lite-preview",
-        "gemini/gemini-3-1-flash-lite-preview"
-      ],
-      "providerID": "gemini",
-      "family": "gemini-3",
-      "inputCostPerMillionUSD": 0.25,
-      "outputCostPerMillionUSD": 1.5,
-      "cacheReadCostPerMillionUSD": 0.025,
-      "cacheWriteCostPerMillionUSD": 0.083333,
-      "notes": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=65536, reasoning_output_pricing",
-      "brandAssetName": "gemini",
-      "organizationName": "Google",
-      "pricing": {
-        "schemaVersion": 1,
-        "unit": "usd_per_1m_tokens",
-        "base": {
-          "input": 0.25,
-          "output": 1.5,
-          "cacheRead": 0.025,
-          "cacheWrite": {
-            "default": 0.083333
-          }
-        },
-        "modifiers": [
-          {
-            "id": "service-tier-batch-flex",
-            "group": "service_tier",
-            "when": {
-              "serviceTier": [
-                "batch",
-                "flex"
-              ]
-            },
-            "compose": "multiply",
-            "multiplier": 0.5
-          },
-          {
-            "id": "service-tier-priority",
-            "group": "service_tier",
-            "when": {
-              "serviceTier": [
-                "priority",
-                "fast"
-              ]
-            },
-            "compose": "multiply",
-            "multiplier": 1.8
-          }
-        ]
-      }
     },
     {
       "id": "google/gemini-3.1-pro-preview",
@@ -5394,9 +5263,9 @@
       ],
       "providerID": "gemini",
       "family": "gemma-4",
-      "inputCostPerMillionUSD": 0.075,
-      "outputCostPerMillionUSD": 0.225,
-      "cacheReadCostPerMillionUSD": 0.0375,
+      "inputCostPerMillionUSD": 0.06375,
+      "outputCostPerMillionUSD": 0.19125,
+      "cacheReadCostPerMillionUSD": 0.031875,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at... · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=32768",
       "brandAssetName": "gemini",
@@ -5450,9 +5319,9 @@
       ],
       "providerID": "gemini",
       "family": "gemma-4",
-      "inputCostPerMillionUSD": 0.069,
-      "outputCostPerMillionUSD": 0.116,
-      "cacheReadCostPerMillionUSD": 0.034,
+      "inputCostPerMillionUSD": 0.2,
+      "outputCostPerMillionUSD": 0.4,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function... · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=32768",
       "brandAssetName": "gemini",
@@ -13557,9 +13426,9 @@
       ],
       "providerID": "meta",
       "family": "muse-glimmer",
-      "inputCostPerMillionUSD": 0.29,
+      "inputCostPerMillionUSD": 0.3,
       "outputCostPerMillionUSD": 1.2,
-      "cacheReadCostPerMillionUSD": 0.039,
+      "cacheReadCostPerMillionUSD": 0.04,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with... · context=1048576",
       "brandAssetName": "meta",
@@ -13915,52 +13784,6 @@
       }
     },
     {
-      "id": "google/gemini-3.1-flash-image-preview",
-      "displayName": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "aliases": [
-        "google/gemini-3.1-flash-image-preview",
-        "google/gemini-3-1-flash-image-preview",
-        "google/gemini-3.1-flash-image-preview-20260226",
-        "google/gemini-3-1-flash-image-preview-20260226",
-        "nano-banana-2-(gemini-3.1-flash-image-preview)",
-        "nano-banana-2-(gemini-3-1-flash-image-preview)",
-        "gemini-3.1-flash-image-preview",
-        "gemini-3-1-flash-image-preview",
-        "gemini/gemini-3.1-flash-image-preview",
-        "gemini/gemini-3-1-flash-image-preview"
-      ],
-      "providerID": "gemini",
-      "family": "gemini-3",
-      "inputCostPerMillionUSD": 0.5,
-      "outputCostPerMillionUSD": 3.0,
-      "cacheReadCostPerMillionUSD": null,
-      "cacheWriteCostPerMillionUSD": null,
-      "notes": "Gemini 3.1 Flash Image Preview, a.k.a. \"Nano Banana 2,\" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines... · context=65536 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, max_input=65536, max_output=65536",
-      "brandAssetName": "gemini",
-      "organizationName": "Gemini CLI",
-      "pricing": {
-        "schemaVersion": 1,
-        "unit": "usd_per_1m_tokens",
-        "base": {
-          "input": 0.5,
-          "output": 3.0
-        },
-        "modifiers": [
-          {
-            "id": "service-tier-batch",
-            "group": "service_tier",
-            "when": {
-              "serviceTier": [
-                "batch"
-              ]
-            },
-            "compose": "multiply",
-            "multiplier": 0.5
-          }
-        ]
-      }
-    },
-    {
       "id": "google/gemini-3.1-flash-image",
       "displayName": "Nano Banana 2 (Gemini 3.1 Flash Image)",
       "aliases": [
@@ -14197,64 +14020,6 @@
       "notes": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text.... · context=131072",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
-    },
-    {
-      "id": "google/gemini-3-pro-image-preview",
-      "displayName": "Nano Banana Pro (Gemini 3 Pro Image Preview)",
-      "aliases": [
-        "google/gemini-3-pro-image-preview",
-        "google/gemini-3-pro-image-preview-20251120",
-        "nano-banana-pro-(gemini-3-pro-image-preview)",
-        "gemini-3-pro-image-preview",
-        "gemini/gemini-3-pro-image-preview"
-      ],
-      "providerID": "gemini",
-      "family": "gemini-3",
-      "inputCostPerMillionUSD": 2.0,
-      "outputCostPerMillionUSD": 12.0,
-      "cacheReadCostPerMillionUSD": 0.2,
-      "cacheWriteCostPerMillionUSD": 0.375,
-      "notes": "Nano Banana Pro is Google’s most advanced image-generation and editing model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly improved multimodal reasoning, real-world grounding, and... · context=65536 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, max_input=131072, max_output=32768",
-      "brandAssetName": "gemini",
-      "organizationName": "Gemini CLI",
-      "pricing": {
-        "schemaVersion": 1,
-        "unit": "usd_per_1m_tokens",
-        "base": {
-          "input": 2.0,
-          "output": 12.0,
-          "cacheRead": 0.2,
-          "cacheWrite": {
-            "default": 0.375
-          }
-        },
-        "modifiers": [
-          {
-            "id": "service-tier-batch-flex",
-            "group": "service_tier",
-            "when": {
-              "serviceTier": [
-                "batch",
-                "flex"
-              ]
-            },
-            "compose": "multiply",
-            "multiplier": 0.5
-          },
-          {
-            "id": "service-tier-priority",
-            "group": "service_tier",
-            "when": {
-              "serviceTier": [
-                "priority",
-                "fast"
-              ]
-            },
-            "compose": "multiply",
-            "multiplier": 1.8
-          }
-        ]
-      }
     },
     {
       "id": "google/gemini-3-pro-image",
@@ -15378,8 +15143,8 @@
       ],
       "providerID": "qwen",
       "family": "qwen3-coder",
-      "inputCostPerMillionUSD": 0.15,
-      "outputCostPerMillionUSD": 0.6,
+      "inputCostPerMillionUSD": 0.07,
+      "outputCostPerMillionUSD": 0.28,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use.  · context=262144 · LiteLLM max_input=262144, max_output=262144",
@@ -16303,9 +16068,9 @@
       ],
       "providerID": "qwen",
       "family": "qwen4-35b",
-      "inputCostPerMillionUSD": 0.06,
-      "outputCostPerMillionUSD": 0.36,
-      "cacheReadCostPerMillionUSD": 0.003,
+      "inputCostPerMillionUSD": 0.02,
+      "outputCostPerMillionUSD": 0.15,
+      "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=1048576",
       "brandAssetName": "qwen",
@@ -16983,8 +16748,8 @@
       ],
       "providerID": "cognitivecomputations",
       "family": "dolphin-mistral",
-      "inputCostPerMillionUSD": 0.2,
-      "outputCostPerMillionUSD": 0.9,
+      "inputCostPerMillionUSD": 0.1,
+      "outputCostPerMillionUSD": 0.45,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tu · context=128000"
