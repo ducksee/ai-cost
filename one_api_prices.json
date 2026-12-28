@@ -9110,8 +9110,8 @@
     "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.05,
-    "output": 0.225
+    "input": 0.1,
+    "output": 0.45
   },
   {
     "model": "cohere/command-a",
@@ -9985,8 +9985,8 @@
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.028125,
-    "output": 0.084375
+    "input": 0.0375,
+    "output": 0.1125
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",
@@ -10160,8 +10160,8 @@
     "model": "inclusionai/ling-3.1-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0375,
-    "output": 0.1125
+    "input": 0.2,
+    "output": 0.6
   },
   {
     "model": "inclusionai/ling-3.2-air",
@@ -11420,8 +11420,8 @@
     "model": "nvidia/nemotron-3.5-lightning",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0125,
-    "output": 0.05
+    "input": 0.025,
+    "output": 0.08
   },
   {
     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -12855,8 +12855,8 @@
     "model": "qwen/qwen3.8-27b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.02,
-    "output": 1.15
+    "input": 0.03,
+    "output": 0.98
   },
   {
     "model": "qwen/qwen3.8-27b:batch",
@@ -12918,8 +12918,8 @@
     "model": "qwen/qwen4-35b-a3b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.01,
-    "output": 0.075
+    "input": 0.03,
+    "output": 0.18
   },
   {
     "model": "qwen/qwen4-35b-a3b:batch",
