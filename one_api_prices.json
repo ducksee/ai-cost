@@ -9992,8 +9992,8 @@
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0375,
-    "output": 0.1125
+    "input": 0.031875,
+    "output": 0.095625
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",
@@ -10013,8 +10013,8 @@
     "model": "google/gemma-4-31b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0315,
-    "output": 0.053
+    "input": 0.0415,
+    "output": 0.0695
   },
   {
     "model": "google/gemma-4-31b-it:free",
@@ -12925,8 +12925,8 @@
     "model": "qwen/qwen4-35b-a3b",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.01,
-    "output": 0.075
+    "input": 0.03,
+    "output": 0.18
   },
   {
     "model": "qwen/qwen4-35b-a3b:batch",
@@ -13275,8 +13275,8 @@
     "model": "thinkingmachines/inkling-2-small",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.075,
-    "output": 0.25
+    "input": 0.095,
+    "output": 0.75
   },
   {
     "model": "thinkingmachines/inkling-2-small:free",
