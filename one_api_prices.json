@@ -469,6 +469,13 @@
     "output": 0.25
   },
   {
+    "model": "accounts/fireworks/models/drex",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 0.0175,
+    "output": 0
+  },
+  {
     "model": "accounts/fireworks/models/ember-1",
     "type": "tokens",
     "channel_type": 1,
@@ -2623,6 +2630,13 @@
     "channel_type": 1,
     "input": 0.3125,
     "output": 1.0625
+  },
+  {
+    "model": "accounts/fireworks/routers/muse-spark-open-ultrafast",
+    "type": "tokens",
+    "channel_type": 1,
+    "input": 1.5625,
+    "output": 5.3125
   },
   {
     "model": "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
@@ -8018,8 +8032,8 @@
     "model": "amazon/ergo-1.0:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.25,
-    "output": 0.6685
+    "input": 0.2335,
+    "output": 0.683
   },
   {
     "model": "amazon/ergo-1.0:tee",
@@ -9327,15 +9341,15 @@
     "model": "deepseek/deepseek-v4.1-flash-1214",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0075,
-    "output": 0.03
+    "input": 0.15,
+    "output": 0.6
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:batch",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.019,
-    "output": 0.0675
+    "input": 0.025,
+    "output": 0.075
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -9992,8 +10006,8 @@
     "model": "google/gemma-4-26b-a4b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.031875,
-    "output": 0.095625
+    "input": 0.0375,
+    "output": 0.1125
   },
   {
     "model": "google/gemma-4-26b-a4b-it:free",
@@ -10013,8 +10027,8 @@
     "model": "google/gemma-4-31b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0415,
-    "output": 0.0695
+    "input": 0.0395,
+    "output": 0.066
   },
   {
     "model": "google/gemma-4-31b-it:free",
@@ -13205,8 +13219,8 @@
     "model": "tencent/hy4-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0175,
-    "output": 0.07025
+    "input": 0.025,
+    "output": 0.1
   },
   {
     "model": "tencent/hy4-preview",
@@ -13961,8 +13975,8 @@
     "model": "~deepseek/deepseek-flash-latest",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0075,
-    "output": 0.03
+    "input": 0.15,
+    "output": 0.6
   },
   {
     "model": "~deepseek/deepseek-flash-latest:tee",
