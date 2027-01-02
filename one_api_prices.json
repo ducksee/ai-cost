@@ -9369,8 +9369,8 @@
     "model": "deepseek/deepseek-v4.1-flash",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.065,
-    "output": 0.295
+    "input": 0.025,
+    "output": 0.12
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017",
@@ -10083,8 +10083,8 @@
     "model": "google/gemma-4-31b-it",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.0295,
-    "output": 0.049
+    "input": 0.0415,
+    "output": 0.07
   },
   {
     "model": "google/gemma-4-31b-it:free",
@@ -10489,8 +10489,8 @@
     "model": "meta-llama/llama-3.1-8b-instruct",
     "type": "tokens",
     "channel_type": 20,
-    "input": 0.025,
-    "output": 0.04
+    "input": 0.01,
+    "output": 0.02
   },
   {
     "model": "meta-llama/llama-3.2-1b-instruct",
