@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2027-01-01T06:56:33.648035+00:00",
+  "generatedAt": "2027-01-02T06:18:30.733711+00:00",
   "models": [
     {
       "id": "aion-labs/aion-3.5",
@@ -4344,10 +4344,10 @@
       ],
       "providerID": "gemini",
       "family": "gemini-3",
-      "inputCostPerMillionUSD": 0.75,
-      "outputCostPerMillionUSD": 3.75,
-      "cacheReadCostPerMillionUSD": 0.075,
-      "cacheWriteCostPerMillionUSD": 0.041667,
+      "inputCostPerMillionUSD": 1.5,
+      "outputCostPerMillionUSD": 7.5,
+      "cacheReadCostPerMillionUSD": 0.15,
+      "cacheWriteCostPerMillionUSD": 0.083333,
       "notes": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=65536, reasoning_output_pricing",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI",
@@ -4355,11 +4355,11 @@
         "schemaVersion": 1,
         "unit": "usd_per_1m_tokens",
         "base": {
-          "input": 0.75,
-          "output": 3.75,
-          "cacheRead": 0.075,
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.15,
           "cacheWrite": {
-            "default": 0.041667
+            "default": 0.083333
           }
         },
         "modifiers": [
@@ -4403,10 +4403,10 @@
       ],
       "providerID": "gemini",
       "family": "gemini-3",
-      "inputCostPerMillionUSD": 0.375,
-      "outputCostPerMillionUSD": 1.875,
-      "cacheReadCostPerMillionUSD": 0.0375,
-      "cacheWriteCostPerMillionUSD": 0.041667,
+      "inputCostPerMillionUSD": 0.75,
+      "outputCostPerMillionUSD": 3.75,
+      "cacheReadCostPerMillionUSD": 0.075,
+      "cacheWriteCostPerMillionUSD": 0.083333,
       "notes": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and... · context=1048576",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
@@ -4426,10 +4426,10 @@
       ],
       "providerID": "gemini",
       "family": "gemini-3",
-      "inputCostPerMillionUSD": 0.75,
-      "outputCostPerMillionUSD": 3.75,
-      "cacheReadCostPerMillionUSD": 0.075,
-      "cacheWriteCostPerMillionUSD": 0.041667,
+      "inputCostPerMillionUSD": 1.5,
+      "outputCostPerMillionUSD": 7.5,
+      "cacheReadCostPerMillionUSD": 0.15,
+      "cacheWriteCostPerMillionUSD": 0.083333,
       "notes": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step... · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=65536, reasoning_output_pricing",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI",
@@ -4437,11 +4437,11 @@
         "schemaVersion": 1,
         "unit": "usd_per_1m_tokens",
         "base": {
-          "input": 0.75,
-          "output": 3.75,
-          "cacheRead": 0.075,
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.15,
           "cacheWrite": {
-            "default": 0.041667
+            "default": 0.083333
           }
         },
         "modifiers": [
@@ -4485,10 +4485,10 @@
       ],
       "providerID": "gemini",
       "family": "gemini-3",
-      "inputCostPerMillionUSD": 0.375,
-      "outputCostPerMillionUSD": 1.875,
-      "cacheReadCostPerMillionUSD": 0.0375,
-      "cacheWriteCostPerMillionUSD": 0.041667,
+      "inputCostPerMillionUSD": 0.75,
+      "outputCostPerMillionUSD": 3.75,
+      "cacheReadCostPerMillionUSD": 0.075,
+      "cacheWriteCostPerMillionUSD": 0.083333,
       "notes": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step... · context=1048576",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
@@ -4508,10 +4508,10 @@
       ],
       "providerID": "gemini",
       "family": "gemini-3",
-      "inputCostPerMillionUSD": 0.75,
-      "outputCostPerMillionUSD": 3.75,
-      "cacheReadCostPerMillionUSD": 0.075,
-      "cacheWriteCostPerMillionUSD": 0.041667,
+      "inputCostPerMillionUSD": 1.5,
+      "outputCostPerMillionUSD": 7.5,
+      "cacheReadCostPerMillionUSD": 0.15,
+      "cacheWriteCostPerMillionUSD": 0.083333,
       "notes": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning. · context=1048576 · LiteLLM supports_prompt_caching, supports_reasoning, supports_vision, supports_function_calling, max_input=1048576, max_output=65536, reasoning_output_pricing",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI",
@@ -4519,11 +4519,11 @@
         "schemaVersion": 1,
         "unit": "usd_per_1m_tokens",
         "base": {
-          "input": 0.75,
-          "output": 3.75,
-          "cacheRead": 0.075,
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.15,
           "cacheWrite": {
-            "default": 0.041667
+            "default": 0.083333
           }
         },
         "modifiers": [
@@ -4567,10 +4567,10 @@
       ],
       "providerID": "gemini",
       "family": "gemini-3",
-      "inputCostPerMillionUSD": 0.375,
-      "outputCostPerMillionUSD": 1.875,
-      "cacheReadCostPerMillionUSD": 0.0375,
-      "cacheWriteCostPerMillionUSD": 0.041667,
+      "inputCostPerMillionUSD": 0.75,
+      "outputCostPerMillionUSD": 3.75,
+      "cacheReadCostPerMillionUSD": 0.075,
+      "cacheWriteCostPerMillionUSD": 0.083333,
       "notes": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning. · context=1048576",
       "brandAssetName": "gemini",
       "organizationName": "Gemini CLI"
@@ -5261,9 +5261,9 @@
       ],
       "providerID": "gemini",
       "family": "gemma-4",
-      "inputCostPerMillionUSD": 0.079,
-      "outputCostPerMillionUSD": 0.132,
-      "cacheReadCostPerMillionUSD": 0.039,
+      "inputCostPerMillionUSD": 0.059,
+      "outputCostPerMillionUSD": 0.098,
+      "cacheReadCostPerMillionUSD": 0.029,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function... · context=262144 · LiteLLM supports_reasoning, supports_vision, supports_function_calling, max_input=262144, max_output=32768",
       "brandAssetName": "gemini",
@@ -13011,7 +13011,7 @@
       "family": "mistral-medium",
       "inputCostPerMillionUSD": 0.75,
       "outputCostPerMillionUSD": 3.75,
-      "cacheReadCostPerMillionUSD": null,
+      "cacheReadCostPerMillionUSD": 0.075,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Mistral Medium 3.5 is a dense 128B instruction-following model from Mistral AI. It supports text and image inputs with text output, and is designed for agentic workflows, coding, and complex... · context=262144",
       "brandAssetName": "mistral",
@@ -15101,8 +15101,8 @@
       ],
       "providerID": "qwen",
       "family": "qwen3-coder",
-      "inputCostPerMillionUSD": 0.07,
-      "outputCostPerMillionUSD": 0.28,
+      "inputCostPerMillionUSD": 0.15,
+      "outputCostPerMillionUSD": 0.6,
       "cacheReadCostPerMillionUSD": null,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use.  · context=262144 · LiteLLM max_input=262144, max_output=262144",
@@ -16201,6 +16201,22 @@
       "notes": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16. · context=131072 · LiteLLM supports_prompt_caching, supports_function_calling, max_input=131072, max_output=131072"
     },
     {
+      "id": "river/river-1-base",
+      "displayName": "River-1 Base",
+      "aliases": [
+        "river/river-1-base",
+        "river/river-1-base-20261231",
+        "river-1-base"
+      ],
+      "providerID": "river",
+      "family": "river-1",
+      "inputCostPerMillionUSD": 0.5,
+      "outputCostPerMillionUSD": 2.5,
+      "cacheReadCostPerMillionUSD": 0.05,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow... · context=1048576"
+    },
+    {
       "id": "sakana/sakana-namazu",
       "displayName": "Sakana Namazu",
       "aliases": [
@@ -16369,6 +16385,23 @@
       "cacheReadCostPerMillionUSD": 0.25,
       "cacheWriteCostPerMillionUSD": null,
       "notes": "Skyfall 36B v2 is an enhanced iteration of Mistral Small 2501, specifically fine-tuned for improved creativity, nuanced writing, role-playing, and coherent storytelling. · context=32768"
+    },
+    {
+      "id": "upstage/solar-mini4",
+      "displayName": "Solar Mini 4",
+      "aliases": [
+        "upstage/solar-mini4",
+        "upstage/solar-mini4-20260922",
+        "solar-mini-4",
+        "solar-mini4"
+      ],
+      "providerID": "upstage",
+      "family": "solar-mini4",
+      "inputCostPerMillionUSD": 0.05,
+      "outputCostPerMillionUSD": 0.2,
+      "cacheReadCostPerMillionUSD": 0.005,
+      "cacheWriteCostPerMillionUSD": null,
+      "notes": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response... · context=524288"
     },
     {
       "id": "upstage/solar-mini-4-5",
